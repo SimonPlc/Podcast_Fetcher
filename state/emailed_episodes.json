@@ -6276,6 +6276,50 @@
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/ae8e06da-4095-4c0f-8fdb-b4c0013c37f4/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
       "watch": []
     },
+    "af825374-ec12-11f1-b8cb-c340b75d2432": {
+      "feed_name": "Monetary Matters",
+      "implications": "For a rates/credit book, the tradeable signal is a 12-month long-duration call (10yr yield -~200bp) and an expectation that credit spreads widen into 2027-28, with specific caution flagged on data-center/AI-linked private credit and European bank balance-sheet risk \u2014 both worth monitoring for repo collateral and counterparty exposure, though nothing here touches repo/funding plumbing directly.",
+      "key_claims": [
+        "Zulauf: 10-year US Treasury yield topped near 5.25-5.5%, with ~200bp of downside expected over the next 12 months",
+        "Zulauf: S&P technology sector (ex the six largest companies) has had ~100%+ earnings growth and ~60% net profit margins over the last 12 months, which he calls unsustainable",
+        "Zulauf: credit spreads have started widening and will keep widening until a cycle low in late 2027 or early 2028",
+        "Zulauf: expects a 2027 decline of S&P -30% and Nasdaq -50% within 3-4 months after a possible Q1 bounce to new highs (S&P ~8,500)",
+        "Zulauf: US banks finance ~20% of the economy via balance sheets versus ~80% securitized, roughly the reverse in Europe, making him bearish on European banks specifically",
+        "Zulauf: bearish on copper, sees it potentially falling to $3 from current levels after topping near $6",
+        "Bank of America survey cited: global fund manager tech overweight has fallen from 37% to 12%, described as the biggest downgrade/liquidation swing in over 20 years"
+      ],
+      "kind": "podcast",
+      "one_liner": "Veteran macro strategist Felix Zulauf lays out a 12-month bullish Treasury call (10yr down ~200bp) and a bearish credit/bank view tied to an AI-bubble unwind, wrapped in a long equity-market narrative.",
+      "published": "2026-11-29T16:34:00+00:00",
+      "recap": "Felix Zulauf of Zulauf Consulting reviews his prior calls (S&P rally to 7,500, then a 10-15% correction into year-end, now largely played out) and argues the AI/semiconductor boom is an earnings bubble, not a valuation bubble, citing roughly 100% earnings growth and 60% net margins in mega-cap tech as unsustainable. He expects a year-end bottom, a Q1 bounce (possibly to new highs, S&P 8,500) as aggressive managers who have de-risked out of tech are forced back in for performance reasons, followed by a much larger, faster crash in 2027 (S&P -30%, Nasdaq -50%) as AI capacity additions in 2028 pressure chip prices and earnings. On rates, he called the 10-year yield top near 5.25-5.5% and expects roughly 200bp of downside over 12 months, arguing the 2-year yield (above Fed funds) shows the market has already tightened, making Fed hikes largely irrelevant. He expects credit spreads to keep widening into a 2027/28 cycle low, flags risky private-credit loans to data centers/AI as a vulnerability, and is bearish on banks generally, especially European banks given their much heavier reliance on balance-sheet (versus securitized) financing versus the US. He also expects a sharply weaker dollar in 2027 as reserve-currency dynamics shift (citing Russian asset confiscation and the Saudi treasury episode) and sovereign wealth fund flows reverse out of US tech, plus bearish copper and a near-term gold buy opportunity after overshooting his downside target.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "Treasuries",
+        "Fed",
+        "credit spreads",
+        "banks",
+        "private credit",
+        "dollar",
+        "gold",
+        "macro"
+      ],
+      "terms": [
+        "VIX -- CBOE Volatility Index, a measure of expected S&P 500 volatility derived from options prices",
+        "MACD -- Moving Average Convergence Divergence, a technical momentum indicator",
+        "MSCI World -- a global equity index tracking developed-market stocks across countries"
+      ],
+      "tier": "plumbing",
+      "title": "Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
+      "url": "https://traffic.megaphone.fm/EWWMN2152551059.mp3",
+      "watch": [
+        "Credit spread widening pace into year-end and through 2026-27",
+        "Private credit / leveraged loan performance tied to data center and AI capex",
+        "10-year Treasury yield direction relative to the 5.25-5.5% cited top",
+        "European bank balance-sheet stress indicators"
+      ]
+    },
     "b14958d0-c5ff-11f1-8f57-2f07bb232ad3": {
       "feed_name": "Monetary Matters",
       "kind": "podcast",
