@@ -39,6 +39,49 @@
         "10-year yield trajectory toward Whalen's 5-5.5% call as a read on mortgage-spread widening"
       ]
     },
+    "8b7267f4-b377-48b8-b2b6-06f261d054f0": {
+      "feed_name": "Eurodollar University",
+      "implications": "For a repo/rates desk, this is a reminder to watch CRE/multifamily exposure and CCC-spread widening as credit-cycle stress indicators, and to note the front-end curve (6M-2Y) flattening as a signal of growing market unease about future Fed policy; not a near-term funding-market catalyst but useful context for credit and collateral risk appetite.",
+      "key_claims": [
+        "United Fidelity Bank had about $5.9B in assets and $5.4B in deposits; FDIC's deposit insurance fund is expected to incur about $1.83B in losses from the takeover (host, citing FDIC notice)",
+        "First Citizens agreed to assume only $4.5B of the $5.4B in deposits and $3.1B of the loan book, at a steep discount (host analysis)",
+        "Multifamily CRE non-accrual loans at United Fidelity rose from $121M at Q2 2026 to $2.1B at Q3 2026 per FDIC call reports (host analysis)",
+        "The bank's portfolio included $3.05B in multifamily CRE loans and roughly $1B in direct/indirect real estate placements, out of nearly $6B total assets (host analysis)",
+        "CCC credit spreads have risen above 1,400bp, a level the host calls 'rare company' (host claim)"
+      ],
+      "kind": "podcast",
+      "one_liner": "A $6B multifamily-CRE bank failure (United Fidelity, sold to First Citizens at steep discount) is another credit-cycle cockroach signaling deteriorating bank asset quality and flattening front-end yield curve, relevant to funding/credit positioning even though it's not money-market plumbing per se.",
+      "published": "2026-11-29T12:00:00+00:00",
+      "recap": "The host covers the FDIC-announced failure of United Fidelity Bank (~$6B assets, ~$5.4B deposits), the largest US bank failure since First Republic in 2023, taken over by First Citizens at a steep discount. The OCC cited unsound/unsafe practices tied to credit underwriting. The FDIC's deposit insurance fund is expected to absorb roughly $1.83B in losses, and First Citizens only assumed $4.5B of the $5.4B in deposits and $3.1B of the loan book, implying large write-downs on the rest. Using call reports, the host shows non-accrual multifamily CRE loans jumped from $121M at Q2-end to $2.1B at Q3-end 2026 -- a sudden collapse in a loan book concentrated in affordable-housing multifamily lending, originated via a 2021 tie-up with California's International City Bank at the peak of the credit bubble. The host frames this as a one-off badly-run bank but also a genuine credit-cycle 'cockroach' consistent with Tricolor, First Brands, and other recent stress signals (CarMart bankruptcy, a CMBS debt wipeout with ~90% loss rates, restaurant franchisee bankruptcies), tied to a K-shaped economy where affordable-housing borrowers are increasingly unable to pay. The host links this to rising CCC credit spreads (above 1,400bp) and a flattening 6-month-to-2-year Treasury curve, arguing markets are pricing growing risk that could eventually constrain Fed rate-hike plans and pressure AI-linked credit and equity valuations.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "bank failure",
+        "CRE",
+        "multifamily",
+        "credit cycle",
+        "FDIC",
+        "yield curve",
+        "CCC spreads",
+        "First Citizens"
+      ],
+      "terms": [
+        "CRE -- commercial real estate",
+        "non-accrual loan -- a loan on which the lender has stopped recognizing interest income because repayment is doubtful",
+        "CMBS -- commercial mortgage-backed securities",
+        "OCC -- Office of the Comptroller of the Currency",
+        "FDIC -- Federal Deposit Insurance Corporation"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: A Bank Just Failed\u2026 What You Must Know",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/bc303a62/1f5edaf3.mp3",
+      "watch": [
+        "Market/bank-stock reaction Monday to the United Fidelity failure",
+        "Further FDIC/OCC disclosures on United Fidelity's loan book and any fraud findings",
+        "Continued CCC credit spread widening and CRE/multifamily non-accrual trends at other regional banks",
+        "6-month to 2-year Treasury curve flattening/inversion dynamics"
+      ]
+    },
     "c9653137-068a-4cf4-97fc-b2bb2b3b0aed": {
       "feed_name": "Eurodollar University",
       "implications": "For a repo/rates desk this is a thesis piece, not a trade catalyst: the claimed pre-inversion front-end flattening (6m-2y) and falling TIPS breakevens are worth checking against actual curve data as a sentiment gauge on AI-linked credit risk, and Chinese bank retrenchment (falling total social financing, bid for govvies over loans) is a leading indicator for broader global credit-market risk aversion that could eventually show up in USD funding and credit spreads.",
