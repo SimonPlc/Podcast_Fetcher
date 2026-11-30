@@ -942,6 +942,46 @@
       "title": "What Everyone Gets Wrong About the Economic Problems in Europe",
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/201de292-b347-44a2-8ad4-b4dc016defab/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83"
     },
+    "22191774-c2bd-45cf-9ecf-0cfaf566e400": {
+      "feed_name": "Eurodollar University",
+      "implications": "No direct repo/funding content, but the vendor-financing and bank-reluctance narrative is an early qualitative signal worth tracking for leveraged-finance and private-credit exposure to data-center/AI borrowers, and a reversing wealth effect plus weakening low-end consumer could eventually feed into HY/leveraged loan spread and credit-cycle positioning.",
+      "key_claims": [
+        "Data center capital expenditures rose from $23bn (Q3 2024, seasonally adjusted annual rate) to $51.6bn (Q3 2026), more than doubling with most growth in the last two quarters (speaker claim)",
+        "Manufacturing capital expenditures fell from $157.7bn (Q3 2024) to $99.5bn (Q3 2026) (speaker claim)",
+        "Inventory stockpiling contributed roughly 1.67 percentage points to the Q3 GDP growth rate (speaker claim)",
+        "Data center construction swung GDP contribution from -0.25pp in Q1 2026 to +0.25pp in Q3 2026, a half-point swing (speaker claim)",
+        "SoftBank stock fell from about $26-27 to under $10 per share over a couple of months (speaker claim)",
+        "NASDAQ was cited as down nearly 20% since October, nearing bear-market territory (speaker claim)"
+      ],
+      "kind": "podcast",
+      "one_liner": "A macro podcast argues the AI capex boom is being propped up by Nvidia/Broadcom vendor financing and SoftBank-style leverage, and that a weakening K-shaped consumer plus a slowing credit cycle could unwind both the AI trade and the wealth effect.",
+      "published": "2026-11-30T12:00:00+00:00",
+      "recap": "The hosts use Norse Atlantic Airways' bankruptcy as a lens on a broader K-shaped consumer economy: lower- and middle-income households are pulling back sharply (cited alongside weak restaurant spending and Walmart trade-down data), while wealthier households have been spending off stock-market wealth gains. They argue Q3 GDP's strong ~4% print was driven by temporary factors - panic buying/front-loaded spending, fastest federal spending pace since COVID, and roughly 1.67 points of GDP from inventory stockpiling - rather than durable demand, and that AI-related data center capex (now $51.6bn annualized vs $23bn in Q3 2024, versus manufacturing capex falling from $157.7bn to $99.5bn) is doing most of the real work propping up growth. The core argument is a credit-cycle one: Nvidia and Broadcom are allegedly running a 'vendor financing' scheme - lending/backing deals so undercapitalized AI/data-center buyers can purchase chips - which the hosts compare to Nortel-era dot-com financing. They tie Jensen Huang's temporary departure and a CFO-led pushback on 'arranged deals' to market panic, framing Nvidia as having become a de facto 'lender of last resort' for the AI trade, with banks reportedly growing reluctant to fund data-center projects amid depreciating assets, permitting pushback, and uncertain revenue timelines. SoftBank's stock drop (from ~$26-27 to under $10) is cited as an early signal of credit-market skepticism toward AI-linked leverage. They conclude the US economy now has no backup growth driver if the AI capex cycle and consumer wealth effect both falter together.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "credit cycle",
+        "vendor financing",
+        "AI capex",
+        "consumer spending",
+        "SoftBank",
+        "leveraged finance",
+        "macro"
+      ],
+      "terms": [
+        "GDP -- Gross Domestic Product, the total value of goods and services produced",
+        "HY -- High Yield, sub-investment-grade corporate debt"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: Another Airline Just Went BANKRUPT.",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/c03c578c/46fabc29.mp3",
+      "watch": [
+        "Bank willingness to extend financing to data-center/AI infrastructure borrowers",
+        "SoftBank and other AI-linked leveraged names' credit spreads/equity as a sentiment proxy",
+        "Q4 US consumer spending and holiday retail trends for K-shaped divergence",
+        "Nvidia/Broadcom vendor-financing deal disclosures and scrutiny"
+      ]
+    },
     "23f3d17b-bbd7-4917-88a4-e2225279f5a1": {
       "attempts": 1,
       "feed_name": "Eurodollar University",
@@ -6411,6 +6451,51 @@
       "tier": "macro",
       "title": "America\u2019s AI Boom Is Squeezing Main Street | Weekly Roundup",
       "url": "https://traffic.megaphone.fm/BWG1401826184.mp3"
+    },
+    "b2c45f75-e505-4ed7-907a-b50f008fd686": {
+      "feed_name": "The Credit Edge",
+      "implications": "For a rates/credit financing desk, the key read-through is technical: the AI-driven hyperscaler issuance tsunami is a persistent supply overhang widening IG spreads and crowding out lower-rated credit, while CCC/leveraged-loan dispersion and the BoE's private-credit repo facility are early signals of where collateral and funding stress could surface if sentiment turns; otherwise this is largely background color on credit market structure rather than an immediate trade catalyst.",
+      "key_claims": [
+        "Hyperscaler/data-center bond issuance has grown from about $17bn a couple of years ago to $130-140bn last year to nearly $400bn this year globally (James Turner/Ian, JPMorgan)",
+        "Private credit secondaries transaction volume roughly doubled from about $15bn last year to about $30bn this year (Andrew Davies, CVC)",
+        "The CCC-BBB spread differential in Europe is at its widest in five to ten years, comparable to sovereign-crisis levels (Gordon Kerr, KBRA)",
+        "European bank non-performing loans are at all-time lows near 2% with cost of risk around 30bp, supporting the case for further AT1 spread tightening (Mark Stacey, RBC)",
+        "A prior Bank of England private-credit stress exercise found firms assumed repo availability that banks might not provide under stress, prompting the BoE to introduce a contingency repo facility (Michela Barileti, Standard Life/Aegon)",
+        "Blackstone invested $3.1bn alongside Canadian pension funds in Mitsubishi's LNG Canada project and raised $13bn for European direct lending (Victoria Chant, Blackstone)"
+      ],
+      "kind": "podcast",
+      "one_liner": "A sprawling Bloomberg Global Credit Forum wrap touching private credit systemic-risk testing, the AI-financing supply wave, leveraged-loan bifurcation, and AT1/bank-capital dynamics \u2014 dense background for a credit desk even without a single trade call.",
+      "published": "2026-11-30T12:00:00+00:00",
+      "recap": "This is a multi-guest roundup from Bloomberg's Global Credit Forum 2026. Private credit executives (Ares, PGIM) discuss the Bank of England's systemic stress test of private credit, noting it examines interconnectedness across the whole system rather than individual firms, and that a prior exercise prompted the BoE to stand up a contingency repo facility after finding managers had assumed repo availability that banks might not provide in stress. Default rates are described as normalizing rather than deteriorating, with portfolios showing resilience amid full employment and strong GDP growth. AI financing dominates: infrastructure investors (HIG) and credit managers (KKR, JPMorgan, Aegon) describe hyperscaler bond issuance scaling from roughly $17bn a few years ago to $130-140bn last year to nearly $400bn this year, pushing spreads wider even for high-quality issuers while penalizing lower-rated issuers further down the capital structure with double-digit coupons. Leveraged loan markets show sharp bifurcation: liked issuers trade fine while any earnings miss gets punished hard, with CCC-rated credit notably underperforming BB/B while sector dispersion (telecoms, building materials, chemicals) widens. AT1 specialists (Algebras, RBC) debate Swiss capital rules on UBS subsidiary backing and argue bank AT1 spreads could tighten further given stronger bank fundamentals and record-low non-performing loans. Blackstone discusses growing corporate capital solutions and a $3.1bn Mitsubishi LNG Canada deal, and CVC flags private credit secondaries volume doubling to roughly $30bn.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "private credit",
+        "AI financing",
+        "hyperscaler issuance",
+        "leveraged loans",
+        "AT1",
+        "CLO",
+        "BDC",
+        "bank capital",
+        "credit spreads",
+        "CCC"
+      ],
+      "terms": [
+        "AT1 -- Additional Tier 1, a contingent convertible bank capital instrument that absorbs losses",
+        "CET1 -- Common Equity Tier 1, the core bank regulatory capital ratio",
+        "BDC -- Business Development Company, a vehicle that lends to private/middle-market companies",
+        "CLO -- Collateralized Loan Obligation, a securitization backed by a pool of leveraged loans"
+      ],
+      "tier": "credit",
+      "title": "Credit Executives Warn AI Discipline is Critical",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/b2c45f75-e505-4ed7-907a-b50f008fd686/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+      "watch": [
+        "Outcome/publication of the Bank of England's private credit system-wide stress test results",
+        "Pace of hyperscaler/data-center bond and loan issuance into 2027-28 and its effect on IG/HY spreads",
+        "Swiss parliament's final decision on AT1/subsidiary capitalization rules",
+        "CCC-rated credit default and refinancing outcomes as rates stay higher for longer"
+      ]
     },
     "b324a08e-dea3-42b2-813d-fec5b475d2bb": {
       "feed_name": "Eurodollar University",
