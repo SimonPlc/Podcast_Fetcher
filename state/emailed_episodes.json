@@ -1418,6 +1418,34 @@
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/ee4336cb-155f-4488-90e0-b1400134e40e/3185c85c-664e-438d-90c4-b4c20100cec0/audio.mp3?utm_source=Podcast&in_playlist=77e6a3a7-290d-4a82-8164-b14001353ef2",
       "watch": []
     },
+    "3300c717-256d-40b0-80b8-b50d012d7d86": {
+      "feed_name": "Odd Lots",
+      "implications": "Background, not actionable for a HK-based repo/credit trader -- this is a geopolitics and equity-market narrative with only a passing, non-specific reference to funding costs rising as interest rates normalize, and no discussion of repo, collateral, central bank balance sheets, or credit/structured products.",
+      "key_claims": [
+        "Gave: China's trade surplus has risen from roughly $250bn/year when 2018 chip restrictions began to an estimated $1.3tn this year.",
+        "Gave: China's births fell from about 18 million/year a decade ago to 7.92 million last year, the lowest since 1850.",
+        "Gave: Oil crack spreads have fallen from about $70 to $30 after China reopened refined product exports following the Shenzhen US-Russia-China energy communique.",
+        "Gave: China imported oil into Shanghai at roughly $125/barrel after the 'Lindsey Graham laws' threatened sanctions on Russian oil importers, versus a usual ceiling near $100."
+      ],
+      "kind": "podcast",
+      "one_liner": "A geopolitics/AI-trade discussion on NVIDIA, US-China chip policy and China's economy with no direct repo, rates, or credit content, though the closing riff on welfare-state funding costs touches rates tangentially.",
+      "published": "2026-11-30T09:00:00+00:00",
+      "recap": "Odd Lots hosts Tracy Alloway and Joe Weisenthal speak with Louis-Vincent Gave of Gavekal about the Jensen Huang NVIDIA board saga and its place at the intersection of AI, markets, and US-China relations. Gave argues the episode shows the US has become more 'Chinese' in its disregard for rule of law and due process, and that it reveals a split within the US government between China hawks (Rubio, Bessent) wanting maximal restriction and a faction wanting to make China dependent on US chip technology. He contends Trump's reversal on Huang reflects that US policymakers will always protect equity markets, especially now that equities as a share of GDP and capital-gains tax reliance are at record highs. He describes China's own K-shaped economy (strong industry, weak consumer) and argues 2018 chip restrictions backfired by pushing China to dominate EVs, batteries, and cheap manufacturing, citing its trade surplus rising from $250bn to $1.3tn. He frames 2026 Chinese policy tightening (anti-corruption, anti-vanity-spending, retroactive tax crackdowns) as driven by energy-security concerns post-sanctions on Russia/Iran/Venezuela and by pre-Party-Congress discipline ahead of Xi's 2027 fourth term. He links the China-Russia-US Shenzhen meeting's energy-flow language to a drop in crack spreads. The conversation closes on collapsing East Asian birth rates and a broader thesis that protecting domestic industry raises inflation and funding costs, forcing welfare states to choose between industrial protection and cheaper Chinese imports.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "China",
+        "AI",
+        "equities",
+        "geopolitics",
+        "macro"
+      ],
+      "terms": [],
+      "tier": "plumbing",
+      "title": "Louis-Vincent Gave on the New State of US-China Relations",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/3300c717-256d-40b0-80b8-b50d012d7d86/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": []
+    },
     "33032ac5-8420-4e54-bc38-7402d5c3195b": {
       "feed_name": "Top Traders Unplugged",
       "implications": "Background, not actionable for a repo/credit book \u2014 the content is about systematic equity/trend strategy construction and CTA performance attribution, with only indirect relevance via the equity-bond correlation and inflation-regime discussion that touches rates positioning more broadly.",
@@ -7618,6 +7646,47 @@
         "BOJ follow-through (or lack thereof) on further hikes and yen intervention",
         "Oil price trajectory tied to the Iran/Middle East conflict as the key driver of global front-end rates",
         "October FOMC meeting for a possible formal bear-market call from the strategist"
+      ]
+    },
+    "e11832bc-3b93-4931-b4ea-996246cb7e5b": {
+      "feed_name": "Macro Musings",
+      "implications": "Background, not actionable for a repo/credit desk \u2014 this is about sanctions policy, correspondent-banking plumbing, and dollar reserve-currency debates rather than repo, funding, or credit markets, though it's useful context on how US financial leverage and the dollar's international role could evolve.",
+      "key_claims": [
+        "Neyman/Matvos paper: 90% of EM/developing-economy banks with correspondent relationships have dollar correspondents, 88% euro, 62% British pound, 34% Chinese yuan",
+        "Top 10 banks account for roughly 75-77% of page-rank centrality in the dollar correspondent network",
+        "Total Western (US/UK/EU) sanctioned-entity count rose from about 200 to 350 over roughly four to five years, a 75-80% increase",
+        "By the data through 2026, Russia and Belarus rank as the first and second most isolated banking sectors out of ~110 emerging/developing economies, versus near-median rankings in 2021",
+        "No dollar correspondent relationships exist for Iranian banks in the dataset from 2021 onward",
+        "Dollar stablecoins are estimated at roughly $300 billion outstanding"
+      ],
+      "kind": "podcast",
+      "one_liner": "A deep dive into correspondent banking and financial sanctions explains the plumbing behind dollar dominance, but it's a payments/geopolitics story with little direct bearing on repo, funding markets, or credit.",
+      "published": "2026-11-30T10:00:00+00:00",
+      "recap": "David Beckworth interviews Brent Neyman, a University of Chicago economist and former Treasury deputy undersecretary for international finance (2022-25), about a new paper with Gregor Matvos on financial sanctions and the correspondent banking network. Neyman explains correspondent banking as the system of bank-to-bank accounts (e.g., foreign banks holding dollar accounts at JPMorgan or Citi) that lets cross-border payments settle via a chain of interbank 'hops,' with SWIFT merely the messaging layer. Using LexisNexis Risk Solution data, the paper shows dollar and euro correspondent relationships dominate emerging-market banking (90% and 88% of banks respectively, versus 34% for the yuan), and that the networks are extremely concentrated, with the top ten banks capturing roughly 75-77% of page-rank centrality in the dollar network. Studying sanctions on Belarus, Russia, Myanmar and Kyrgyzstan, they find designated banks lose correspondent access even in non-US currencies, and crucially that non-sanctioned banks in heavily sanctioned economies also lose Western correspondent access and pivot toward yuan relationships \u2014 making Russia and Belarus the most 'isolated' banking sectors in their 110-country sample by 2026. Despite this, they find no broad shift away from the dollar in non-sanctioned economies, challenging dollar-decline narratives. The conversation closes on stablecoins, CBDCs, and China's cross-border payment ambitions (mBridge, e-CNY) as potential long-run threats to the correspondent-banking-based sanctions toolkit, and on Neyman's view that one dominant global currency is not an inevitable equilibrium.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "correspondent banking",
+        "sanctions",
+        "dollar dominance",
+        "SWIFT",
+        "stablecoins",
+        "RMB internationalization",
+        "OFAC"
+      ],
+      "terms": [
+        "OFAC -- Office of Foreign Assets Control, the US Treasury office that administers and enforces sanctions",
+        "SWIFT -- Society for Worldwide Interbank Financial Telecommunication, the standardized messaging network banks use to instruct cross-border payments",
+        "CIPS -- China's Cross-Border Interbank Payment System for RMB clearing",
+        "mBridge -- a multi-central-bank-digital-currency project (referred to in the transcript as 'Enbridge') aimed at facilitating cross-border wholesale payments"
+      ],
+      "tier": "plumbing",
+      "title": "Brent Neiman on Financial Sanctions, Correspondent Banking, and the Dollar",
+      "url": "https://traffic.libsyn.com/secure/macromusings/MM-571-BrentNeiman-Podcast.mp3?dest-id=865793",
+      "watch": [
+        "Further EU/UK coordination with OFAC on sanctions designations",
+        "Progress of RMB cross-border payment infrastructure (CIPS, mBridge, e-CNY) relative to Western correspondent networks",
+        "Regulatory treatment of dollar stablecoins (e.g., Genius Act framework) as a potential substitute for correspondent banking"
       ]
     },
     "e15e7ba0-774d-42b6-adeb-f5cbec92754a": {
