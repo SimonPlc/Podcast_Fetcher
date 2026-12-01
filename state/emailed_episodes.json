@@ -4378,6 +4378,15 @@
       "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b08925e28826f4c5b6186ae/media.mp3",
       "watch": []
     },
+    "6b0f1cc8a251010def54f31a": {
+      "feed_name": "Unhedged",
+      "kind": "podcast",
+      "published": "2026-12-01T21:00:00+00:00",
+      "status": "failed",
+      "tier": "credit",
+      "title": "Will Kevin Warsh ruin Christmas?",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b0f1cc8a251010def54f31a/media.mp3"
+    },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a legal-industry structural story with no money-market, rates, or credit market relevance for the reader's book.",
@@ -9056,6 +9065,33 @@
         "Share of HY market trading at distressed levels as a leading indicator versus still-low headline default rates",
         "How Fed chair Kevin Warsh's departure from forward guidance/dot plots and Treasury's active yield-curve management evolve and feed into duration/FX positioning"
       ]
+    },
+    "marketmatters.podbean.com/7604e349-fc29-3262-9a01-879d2bf4b72e": {
+      "feed_name": "Making Sense (J.P. Morgan)",
+      "implications": "Background, not actionable -- this is industrial/workforce policy commentary with no bearing on repo, funding markets, rates, or credit positioning.",
+      "key_claims": [
+        "Ryan: U.S. defense spending is roughly $1 trillion annually, which he calls 'a low number by today's standards'",
+        "Ryan: the retiree population is set to rise from 40 million to 77 million as Boomers retire, driving a skilled-labor shortage",
+        "Ryan: AI-driven labor market disruption will unfold over single-digit years (four to five), versus the roughly 80 years the Industrial Revolution took"
+      ],
+      "kind": "podcast",
+      "one_liner": "Paul Ryan discusses supply-chain resilience, AI-driven workforce disruption, and public-private investment in national security -- no repo, rates, or credit content at all.",
+      "published": "2026-12-01T18:45:00+00:00",
+      "recap": "Former House Speaker Paul Ryan, now a partner at Solomere Capital, discusses economic and national security resilience as the final installment of an SRI series. He argues COVID exposed dangerous fragility in critical supply chains (e.g. antibiotic precursors) and that shoring up resilience is one of the few genuinely bipartisan issues in Washington, driven by shared concern about competition with China and the stress-testing of democratic systems globally. He contends private capital can be leveraged many times over government spending (he cites defense budgets around a trillion dollars) but only if government provides clear, durable, bipartisan demand signals -- partisan policy doesn't attract lasting private investment. Ryan then discusses workforce themes: Solomere's investment in StratoTech, the largest U.S. welding school, as a response to a looming skilled-labor shortage as Baby Boomers retire (he cites a rise from 40 million to 77 million retirees) after decades of steering students toward four-year degrees instead of trades. He chairs a commission studying how AI will displace middle-tier white-collar jobs faster than prior industrial transitions (he estimates single-digit years versus the roughly 80-year Industrial Revolution), and argues the social safety net, designed a century ago, needs redesign to retrain displaced workers quickly. He closes optimistic that AI-driven productivity gains will lift wages and living standards and help solve problems in healthcare, energy, and fusion, provided downside risks like cyber vulnerability are managed.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "supply-chain",
+        "industrial-policy",
+        "AI",
+        "workforce",
+        "off-topic"
+      ],
+      "terms": [],
+      "tier": "quant",
+      "title": "Former Speaker of the House Paul Ryan\u00a0on the future of US economic resiliency",
+      "url": "https://mcdn.podbean.com/mf/web/gdj9hde48fi7ihw8/SRI_Episode_6_John_Paul_Final71boc.mp3",
+      "watch": []
     },
     "marketmatters.podbean.com/93ac6a2f-aaa3-3aef-9fcd-a1b009df1285": {
       "feed_name": "Making Sense (J.P. Morgan)",
