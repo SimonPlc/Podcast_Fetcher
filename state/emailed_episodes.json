@@ -6247,6 +6247,49 @@
         "30-year Treasury yield reaction if it breaks below ~5.05-5.1%"
       ]
     },
+    "aa54e371-4d41-4772-b411-d0eb907d3e26": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "Background, not actionable for repo/rates positioning -- the private credit growth, securitization-without-accountability dynamics, and predicted PE/private-credit firm failure are a loose read-through to credit and structured-credit risk appetite (CLO/private-credit stress, CMBS office exposure) but offer no money-market, funding, or central-bank angle.",
+      "key_claims": [
+        "Bymel: non-QM mortgages now account for almost 50% of new US residential mortgage originations",
+        "Bymel: profit margins for residential fix-and-flip investors are at their lowest since 2006",
+        "Bymel: pandemic-era mortgage forbearance/loss-mitigation flexibility ended October 1, 2025, with foreclosure enforcement activity rising since around January of this year",
+        "Bymel: housing units per capita in the US are no different today than in 2008, undercutting the 'housing shortage' narrative",
+        "Bymel: predicts a major private equity or private credit firm failure within roughly a year that will pose systemic risk and spill over into real estate"
+      ],
+      "kind": "podcast",
+      "one_liner": "A distressed-mortgage investor's US housing/CRE reckoning thesis touches private credit risk but offers little for a repo/rates desk beyond background color.",
+      "published": "2026-12-01T11:00:00+00:00",
+      "recap": "Julia La Roche interviews Bill Bymel, CEO of First Lien Capital, a distressed mortgage investor since the mid-2000s. Bymel argues the US is not repeating 2008 but faces a smaller, parallel 'reckoning' centered on the non-QM mortgage market, which he says now makes up nearly half of new residential originations. He focuses on RTL (residential transition loan) and DSCR loans -- rebranded hard-money/bridge loans -- originated by inexperienced lenders with high LTVs, then sold to wholesale buyers, insurers, or securitized, with originators bearing no downside accountability, echoing pre-2008 mortgage dynamics. He expects distress concentrated in investment real estate rather than owner-occupied housing: office (structurally impaired by remote work), multifamily (overbuilt, with deals underwritten to cap rates and leverage assumptions that no longer pencil now that rates are higher), and Florida condos (hit by post-GFC reserve-requirement rollbacks, special assessments, and insurance costs). He attributes the delayed reckoning to pandemic-era forbearance/loss-mitigation policies (which lapsed in October 2025, with foreclosure enforcement now rising) and accounting flexibility (TDR, CECL) that let banks mask CRE distress. He dismisses the 'housing shortage' narrative, citing flat per-capita housing units since 2008, and instead calls it a demand/allocation problem exacerbated by unaffordable all-in (PITI plus insurance/tax) costs. He predicts a major private equity or private credit firm failure will trigger the broader reset, with real estate as a downstream casualty, and argues investors should rotate away from private equity toward family offices.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "private credit",
+        "CRE",
+        "non-QM",
+        "RTL loans",
+        "housing",
+        "distressed debt"
+      ],
+      "terms": [
+        "RTL -- Residential Transition Loan, a rebranded hard-money/bridge construction loan",
+        "DSCR loan -- Debt Service Coverage Ratio loan, underwritten to a property's income rather than borrower income",
+        "Non-QM -- Non-Qualified Mortgage, a loan that doesn't meet CFPB qualified-mortgage standards",
+        "TDR -- Troubled Debt Restructuring, an accounting classification allowing lenders to modify distressed loan terms without immediately recognizing full distress",
+        "CECL -- Current Expected Credit Loss, the accounting standard for forward-looking loan loss provisioning",
+        "GSE -- Government-Sponsored Enterprise (Fannie Mae/Freddie Mac)",
+        "LTV -- Loan-to-Value ratio",
+        "PITI -- Principal, Interest, Taxes, and Insurance, the components of a mortgage payment"
+      ],
+      "tier": "broad",
+      "title": "#439 Debt Doctor Bill Bymel: Extend and Pretend Is Over \u2014 Why a Real Estate Reckoning Is Coming",
+      "url": "https://traffic.megaphone.fm/APO7773111831.mp3",
+      "watch": [
+        "Any high-profile private equity or private credit firm distress/failure he flags as the reckoning trigger",
+        "US CRE (office, multifamily) delinquency and foreclosure enforcement data following the October 2025 end of pandemic-era mortgage forbearance",
+        "Non-QM/RTL mortgage securitization performance as a leading indicator for broader private credit stress"
+      ]
+    },
     "ac7406bd-0582-4820-af93-b4c100274867": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a retail-operations and loss-prevention story with no bearing on repo, funding markets, rates, or credit.",
