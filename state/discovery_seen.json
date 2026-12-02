@@ -20,6 +20,11 @@
       "name": "Mind the Markets",
       "term": "SOFR"
     },
+    "https://anchor.fm/s/1055060a8/podcast/rss": {
+      "feed_url": "https://anchor.fm/s/1055060a8/podcast/rss",
+      "name": "The Credit Clubhouse",
+      "term": "structured credit"
+    },
     "https://anchor.fm/s/109cbf138/podcast/rss": {
       "feed_url": "https://anchor.fm/s/109cbf138/podcast/rss",
       "name": "Gordon Kerr's Credit Compass: Navigating European Credit Markets",
@@ -90,6 +95,11 @@
       "name": "Notes on the Week Ahead",
       "term": "interest rates"
     },
+    "https://feed.podbean.com/themasterinvestorpodcast/feed.xml": {
+      "feed_url": "https://feed.podbean.com/TheMasterInvestorPodcast/feed.xml",
+      "name": "The Master Investor Podcast with Wilfred Frost",
+      "term": "interest rates"
+    },
     "https://feeds.acast.com/public/shows/69baf105723e626074167196": {
       "feed_url": "https://feeds.acast.com/public/shows/69baf105723e626074167196",
       "name": "Excalibur Fixed Income Podden",
@@ -129,6 +139,11 @@
       "feed_url": "https://feeds.megaphone.fm/macrohorizons",
       "name": "Macro Horizons",
       "term": "SOFR"
+    },
+    "https://feeds.redcircle.com/9507222a-a73f-4e9a-993a-3d79d59e6131": {
+      "feed_url": "https://feeds.redcircle.com/9507222a-a73f-4e9a-993a-3d79d59e6131",
+      "name": "The Peter Schiff Show Podcast",
+      "term": "interest rates"
     },
     "https://feeds.schwab.com/oninvesting": {
       "feed_url": "https://feeds.schwab.com/oninvesting",
@@ -225,9 +240,19 @@
       "name": "Interest Rates with Mates",
       "term": "interest rates"
     },
+    "https://rss.buzzsprout.com/2666660.rss": {
+      "feed_url": "https://rss.buzzsprout.com/2666660.rss",
+      "name": "Brett Chappell on The DESK - Engineering for the Evolving Fixed Income Market",
+      "term": "fixed income"
+    },
     "https://rss.buzzsprout.com/982150.rss": {
       "feed_url": "https://rss.buzzsprout.com/982150.rss",
       "name": "The REGIS-TR RoundUp",
+      "term": "repo market"
+    },
+    "https://rss.libsyn.com/shows/122061/destinations/716373.xml": {
+      "feed_url": "https://rss.libsyn.com/shows/122061/destinations/716373.xml",
+      "name": "Trading Perspectives: An Economic Podcast",
       "term": "repo market"
     },
     "https://rss.libsyn.com/shows/130590/destinations/793427.xml": {
@@ -259,6 +284,16 @@
       "feed_url": "https://video-api.shdsvc.dowjones.io/api/podcasts/feed/take%20on%20the%20week",
       "name": "WSJ's Take On the Week",
       "term": "interest rates"
+    },
+    "https://www.omnycontent.com/d/playlist/32b71747-6282-467f-a657-a8db009910fb/c40f1483-d30d-4c9e-baa0-a8e30063b2c7/e57cec88-ba52-4b04-bc32-aa6500b4c946/podcast.rss": {
+      "feed_url": "https://www.omnycontent.com/d/playlist/32b71747-6282-467f-a657-a8db009910fb/c40f1483-d30d-4c9e-baa0-a8e30063b2c7/e57cec88-ba52-4b04-bc32-aa6500b4c946/podcast.rss",
+      "name": "The Investor's Guide to Asia",
+      "term": "bond market"
+    },
+    "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/3311b8ea-e32a-4caf-8057-b0c900843bd1/aee0ad30-1f2e-4f10-a322-b0c90084dba2/podcast.rss": {
+      "feed_url": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/3311b8ea-e32a-4caf-8057-b0c900843bd1/aee0ad30-1f2e-4f10-a322-b0c90084dba2/podcast.rss",
+      "name": "US Markets Wrap",
+      "term": "money markets"
     },
     "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/3441857d-10f0-47c5-991f-ae3c0021f233/9040f928-9636-419d-8ac6-ae3c0021f241/podcast.rss": {
       "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/3441857d-10f0-47c5-991f-ae3c0021f233/9040f928-9636-419d-8ac6-ae3c0021f241/podcast.rss",
