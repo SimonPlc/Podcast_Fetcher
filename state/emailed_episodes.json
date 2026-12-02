@@ -3126,6 +3126,45 @@
       "title": "Austan Goolsbee Is Worried the Economy Is Overheating",
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/5d168bda-ebfd-485d-a948-b4b4011d13e0/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83"
     },
+    "5da262cd-95b7-44cb-a55d-19bc218681b6": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "Background, not actionable for repo/financing desks directly, though the R-star-at-5%/further-hiking call and debt-sustainability warning (R>G risk of self-fulfilling Treasury yield jumps) are relevant context for rates positioning and term-premium risk.",
+      "key_claims": [
+        "Posen: the Fed will hike another 100-125bp from here, versus 70-75bp priced by markets/FOMC majority",
+        "Posen: R-star is now closer to 5%, up from prior assumptions, due to AI capital demand and fiscal deterioration",
+        "Posen: US federal debt dynamics have turned dangerous as R (interest rate) has risen to meet or exceed G (growth rate) for the first time in a long time",
+        "Posen: probability of a Fed/ECB-tightening-driven recession is elevated at ~25% in Europe and ~30-35% in the US, though still below what markets price",
+        "Posen: Social Security trust fund is nominally projected to run out around 2032-2033, a likely political catalyst for fiscal reform near 2029-2030"
+      ],
+      "kind": "podcast",
+      "one_liner": "A broad US macro/politics/Fed-governance discussion with Peterson Institute's Adam Posen that's mostly rates-tangential (Fed hikes, R-star, debt sustainability) but offers little new on repo/funding plumbing or credit specifically.",
+      "published": "2026-12-02T05:00:00+00:00",
+      "recap": "Adam Posen of the Peterson Institute argues the Fed, now under Chair Warsh, will hike another 100-125bp from current levels, more than markets and the FOMC majority expect (70-75bp priced), because the neutral rate (R-star) has risen to roughly 5%, driven by AI-related capital competition and fiscal deterioration. He contends the Fed previously misjudged how tight policy was, missing that private credit growth and strong balance sheets weakened monetary transmission, and that this partly explains why last year's shock (the Iran war) proved more inflationary than expected. He criticizes Warsh's abandonment of forecast-based forward guidance and frameworks, arguing it undermines FOMC accountability and raises the signal-to-noise problem as regional presidents (e.g., John Williams) make contradictory statements. On fiscal policy, Posen says the US has crossed into a genuinely worrying debt sustainability zone as R (long bond yields) has converged with or exceeded G (growth), unlike in the past, raising the odds of self-fulfilling bond market jumps (as seen in France, UK, Japan); he nonetheless expects a bipartisan fiscal correction around 2029-2030. He dismisses Warsh's interest in monetary aggregates as econometrically discredited, downplays the Fed's new internal task forces as mostly incremental (except possibly data/AI mischief), and sees limited near-term economic impact from the Democrats' midterm gains, aside from possible Canada-tariff relief.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "rates",
+        "R-star",
+        "fiscal",
+        "monetary policy",
+        "FOMC",
+        "balance sheet"
+      ],
+      "terms": [
+        "R-star -- the neutral real interest rate consistent with stable inflation and output at potential",
+        "QT -- quantitative tightening, the Fed shrinking its balance sheet by letting securities roll off",
+        "R minus G -- the gap between a government's borrowing rate and its economic growth rate, used to assess debt sustainability"
+      ],
+      "tier": "quant",
+      "title": "GM110: The Debt Warning Is Becoming Reality ft. Adam Posen",
+      "url": "https://episodes.captivate.fm/episode/5da262cd-95b7-44cb-a55d-19bc218681b6.mp3",
+      "watch": [
+        "FOMC decisions through June on whether the Fed hikes the additional ~50bp+ beyond current market pricing",
+        "Fed communications/data/balance-sheet task force outputs for any shift in QT or Treasury market plumbing guidance",
+        "Treasury yield reaction to fiscal news given Posen's view that R is now near/above G"
+      ]
+    },
     "5f718510-6aee-4234-8f78-309c17074b01": {
       "feed_name": "The Julia La Roche Show",
       "implications": "Background, not actionable for a repo/financing desk \u2014 this is a retail-oriented macro/asset-allocation conversation about gold, energy equities and long-bond avoidance, with only a passing, non-technical mention of Treasury buybacks and no discussion of repo, funding markets, or credit.",
