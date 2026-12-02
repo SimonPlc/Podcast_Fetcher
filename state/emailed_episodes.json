@@ -3384,6 +3384,28 @@
         "BOJ policy commentary on yen weakness and Japanese carry-trade repatriation"
       ]
     },
+    "61128470-e36b-11f1-92b3-7b4009f339b0": {
+      "feed_name": "Goldman Sachs Exchanges",
+      "implications": "background, not actionable -- this is an internal talent/HR and AI-adoption discussion with no bearing on repo, funding, rates, or credit markets.",
+      "key_claims": [],
+      "kind": "podcast",
+      "one_liner": "A Goldman Sachs HR/engineering discussion on AI's impact on talent, hiring, and culture, with no content on rates, credit, or funding markets.",
+      "published": "2026-12-02T13:00:00+00:00",
+      "recap": "This Goldman Sachs Exchanges episode features George Lee (co-head of the Goldman Sachs Global Institute) hosting a conversation with Marco Argenti (Chief Information Officer) and Jack Arthur (Global Head of Human Capital Management) about how AI is reshaping work inside the firm. Argenti describes how AI adoption started with developers using copilots for code completion and has evolved into agentic workflows, collapsing the traditional roles of product manager and developer: humans now focus on the 'why' and 'what' while agents execute the 'how,' with developers acting as mentors or supervisors to swarms of AI agents. He frames AI as a 'compression algorithm for time,' enabling much faster iteration cycles and more opportunities to exercise judgment. Arthur discusses how hiring criteria are shifting away from resumes toward curiosity, adaptability, and communication skills, and stresses that Goldman's apprenticeship model remains central even as AI automates mechanical tasks, with human accountability for outcomes remaining non-negotiable. Both discuss embedding firm culture and 'engineering tenets' into AI systems via prompts and instructions, while maintaining that genuine culture remains a human trait. They conclude optimistically, calling the AI transition primarily an 'opportunity,' coining the term 'disruptunity' to describe the mix of disruption and opportunity ahead. The conversation is entirely about internal talent strategy, training, and culture rather than markets.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "AI",
+        "workforce",
+        "corporate-culture",
+        "off-topic"
+      ],
+      "terms": [],
+      "tier": "broad",
+      "title": "How AI Is Reshaping the Workplace at Goldman Sachs",
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD6332108386.mp3",
+      "watch": []
+    },
     "61dba7c2-e043-11f1-b5cb-174ca1513211": {
       "feed_name": "Monetary Matters",
       "implications": "Background, not actionable -- this is equity market-structure and small-cap capital-formation content with no repo, funding, rates, or credit angle relevant to the reader's book.",
@@ -8720,6 +8742,15 @@
       "tier": "plumbing",
       "title": "Paul Tudor Jones Just Issued a Terrifying Warning for 2027",
       "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/1ba322bd/95e1e6f9.mp3"
+    },
+    "fd4e15df-3f6d-4274-bb3c-39a932b38cec": {
+      "feed_name": "Eurodollar University",
+      "kind": "podcast",
+      "published": "2026-12-02T12:00:00+00:00",
+      "status": "failed",
+      "tier": "plumbing",
+      "title": "BREAKING A Major Subprime Auto Lender Just Went Bankrupt",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/544c22b3/63fd03c9.mp3"
     },
     "fe4550bd-8ca4-47f4-9ba0-c17aa1038245": {
       "feed_name": "Macro Hive Conversations",
