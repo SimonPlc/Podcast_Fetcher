@@ -4573,6 +4573,34 @@
       "title": "Kirkland & Ellis Sees More Distressed Lenders Flipping Company Boards",
       "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/74c40eda-7687-4cd4-a36f-b4d601465d88/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894"
     },
+    "76e38c11-d351-4bd9-84f7-b51400902c9d": {
+      "feed_name": "Asia Centric",
+      "implications": "Background, not actionable -- this is a retail equity-flows and consumer fintech story with no direct bearing on repo, funding, collateral, rates policy, or credit/structured credit markets, aside from a passing, non-quantified mention of hyperscaler bond issuance and GPU-backed loans.",
+      "key_claims": [
+        "Korean retail investors have funneled over $20 billion into U.S. equities this year amid a KOSPI drawdown, per the episode.",
+        "Yi Chi Sun estimates KOSPI returned roughly 2% annualized from end-2014 to roughly 2024, versus over 10% annualized for the S&P 500 over the same period.",
+        "As of this summer, Korean individuals together owned about 2% of Tesla, making them roughly the fifth or sixth largest holder group after Elon Musk, Vanguard, and BlackRock, per Yi Chi Sun.",
+        "Nasdaq data cited in the episode shows about 80% of U.S. overnight trading comes from Asia-Pacific, with around half of that from Korea.",
+        "Yi Chi Sun notes hyperscaler bond issuance this year has been about three times larger than last year, partly to finance AI infrastructure."
+      ],
+      "kind": "podcast",
+      "one_liner": "Profile of Korean retail investors flooding into U.S. equities via Toss Securities has no repo/rates/credit financing content relevant to a HK bank financing/repo trader.",
+      "published": "2026-12-02T21:05:00+00:00",
+      "recap": "This Bloomberg Intelligence Asia Centric episode interviews Yi Chi Sun, an analyst at Toss Securities (Korea's leading platform for retail investors trading overseas stocks), about why Korean retail investors have poured over $20 billion into U.S. equities this year. She attributes the trend to three factors: the post-COVID boom in mobile trading and investor education, over a decade of weak KOSPI returns (roughly 2% annualized from 2014-2024 versus 10%+ for the S&P 500), and the rise of U.S. big tech names like Nvidia capturing Korean investors' imagination. She pushes back on the idea that Koreans are broadly risk-seeking, noting Bank of Korea survey data showing ~90% of households still prefer bank deposits, and that trading activity is concentrated among a small cohort of very active traders (the top 10% of crypto traders account for ~90% of volume). She discusses Korean investors' large Tesla holdings (~2% of shares outstanding), the popularity of Samsung/SK Hynix single-stock ETFs tied to AI conviction, and emerging themes like AI financing (hyperscaler bond issuance, GPU-backed loans) and U.S. regional growth hubs (Texas, Florida, Georgia) benefiting regional banks. She also discusses the potential benefits to Asian retail participation from U.S. exchanges extending trading hours, and recounts her own career move from equity analyst (NH Investment, Morgan Stanley) to retail-focused research at Toss.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "retail-flows",
+        "equities",
+        "Korea",
+        "market-structure"
+      ],
+      "terms": [],
+      "tier": "asia",
+      "title": "Why Korean Retail Traders Are Hooked on US Stocks",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/992d604b-06ca-40cb-88b2-af6c016f5aa0/76e38c11-d351-4bd9-84f7-b51400902c9d/audio.mp3?utm_source=Podcast&in_playlist=75a9f17c-2ff1-42c9-9a27-af6c016fae89",
+      "watch": []
+    },
     "7752021d-3540-447c-9a17-b4d000d6df3e": {
       "feed_name": "Money Stuff: The Podcast",
       "implications": "Background, not actionable \u2014 no relevance to repo/funding, rates, or credit markets.",
@@ -6945,6 +6973,36 @@
         "Whether the Fed begins publishing or referencing Divisia monetary aggregates",
         "Signs of reserve supply reduction (SRF/discount window usage trends) as reserve demand falls"
       ]
+    },
+    "bcab21fc-ee88-11f1-acc5-b3d8b086dbcc": {
+      "feed_name": "Monetary Matters",
+      "implications": "background, not actionable -- this is a pure long-short equity/factor-investing discussion (short overvalued AI/retail names, long mega-cap tech, Tesla-SpaceX merger arb) with no repo, funding, rates, or credit content bearing on a HK bank financing/repo book.",
+      "key_claims": [
+        "Claire Brown (Aristides Capital): Goldman's highly-shorted stock index fell from ~350 to ~225 (roughly -33%) this year before bouncing.",
+        "Brown: a wave of large unprofitable-company IPOs (SpaceX, Anthropic, possibly OpenAI) and subsequent lock-up unlocks is expected to bring significant net equity issuance by Q1/Q2 2027, a classic signal that speculative manias end.",
+        "Brown: her fund has cut position sizes and 'degrossed' considerably after a profitable but not spectacular year shorting low-quality U.S. equity.",
+        "Brown: her short-threshold market cap has risen from ~$40 million a decade ago to ~$800 million today, reflecting how much larger overvalued 'junk' companies have become.",
+        "Brown is short Tesla and SpaceX, expecting a rumored stock-for-stock Tesla/SpaceX merger announcement to be a 'sell the news' event; she is long Alphabet and Amazon as reasonably-valued AI/data-center beneficiaries."
+      ],
+      "kind": "podcast",
+      "one_liner": "A long-short equity hedge fund CIO discusses factor volatility, shorting overvalued AI/retail-favorite stocks, and the Tesla-SpaceX merger speculation -- almost entirely equity-centric with no repo, rates, or credit content relevant to a financing/repo trader's book.",
+      "published": "2026-12-02T21:00:00+00:00",
+      "recap": "Max interviews Claire Brown, CIO of Aristides Capital, about navigating an unusually volatile 2026 equity market. Brown describes extreme factor volatility (momentum, quality, highly-shorted and high-retail-sentiment baskets) comparable to the August 2007 quant crisis, driven partly by retail speculation (citing Robinhood's large options market share) and partly by institutional thematic bets reminiscent of the dot-com-era Janus 20 fund. She argues mid-2026 was a 'generational opportunity' to short low-quality U.S. equity -- companies with weak revenue growth, thin margins, frequent share dilution and untrustworthy management -- citing a short in a company called 'SoC' that collapsed from $30 to $1 amid a Defense Production Act intervention. She flags a coming wave of equity issuance (SpaceX, Anthropic, OpenAI IPOs and unlocks) as a classic mania-ending signal, but now favors covering shorts given an oversold bounce (Goldman highly-shorted index down ~33% peak to trough). She is short Tesla and SpaceX ahead of a rumored stock-for-stock merger, expecting a 'sell the news' fade, and long Alphabet and Amazon as cheap quality AI beneficiaries. Other threads cover AI-driven crowding and edge decay in quant strategies, skepticism on AI-pharma speculation, and why Bitcoin's 'digital gold' narrative and quantum-computing-cracks-encryption fears have left crypto with 'terrible vibes.'",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "equities",
+        "long-short",
+        "factor-investing",
+        "AI-bubble",
+        "retail-trading",
+        "off-topic"
+      ],
+      "terms": [],
+      "tier": "plumbing",
+      "title": "The Generational Opportunity to Short Low-Quality US Stocks Isn\u2019t Over | Claire Brown",
+      "url": "https://traffic.megaphone.fm/EWWMN3433802034.mp3",
+      "watch": []
     },
     "bcc22dff-b144-40ae-8f68-b4ab00f28c30": {
       "feed_name": "Odd Lots",
