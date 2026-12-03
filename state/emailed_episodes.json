@@ -8691,6 +8691,50 @@
       "title": "Nate Soares on How AI Really Could Kill Us All",
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/f6fd1a43-7c77-47c2-ae42-b4e0016e2d9b/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83"
     },
+    "f7024aea-3458-4dc2-b9d1-b7d71020e8bc": {
+      "feed_name": "Eurodollar University",
+      "implications": "For a repo/rates and credit desk, this is a useful cross-market early-warning set: watch whether IG/HY spreads and CDS on AI-linked issuers (Amazon, hyperscalers) start reflecting the same caution the Korean swap curve and Chinese govvies are showing, and whether convertible issuance from well-rated tech names becomes a recurring financing channel rather than opportunistic.",
+      "key_claims": [
+        "Bank of Korea raised its policy rate 25bp to 3.25% and raised its 2026 growth forecast from 2.9% to 4.1% (per the Bank of Korea / Governor Shin Hyun-song)",
+        "Korean semiconductor exports rose 265% y/y to $63bn in November; annual exports exceeded $1 trillion for the first time",
+        "Korea's 2-year swap rate rose above the 10-year for the first time in two years; since mid-September the 10-year swap fell ~70bp vs. +40bp for the 2-year",
+        "Korean private consumption contracted 0.2% in Q3",
+        "US data center construction spending exceeded $100bn annualized in October, up 8% m/m and ~94% y/y, while non-data-center construction spending fell 3.5% y/y",
+        "Amazon is raising $13bn (plus a $2bn option) via convertible senior notes due 2030, paired with cap call transactions",
+        "China's 10-year government bond yield fell to ~1.56%, a record low in data back to 2002; the 7-year fell to 1.38%, also a record low"
+      ],
+      "kind": "podcast",
+      "one_liner": "South Korea's inverted swap curve, record-low Chinese government bond yields, and Amazon's $13bn convertible note raise are credit-market signals that the AI capex boom is running into financing constraints, not just an equity story.",
+      "published": "2026-12-03T12:00:00+00:00",
+      "recap": "The piece argues that skepticism about the durability of the AI boom is showing up first in credit and rates markets rather than equities. The Bank of Korea raised its policy rate to 3.25%, upgraded 2026 growth to 4.1% from 2.9%, and flagged further hikes, citing a semiconductor export boom (shipments up 265% y/y to $63bn in November, annual exports topping $1 trillion). Yet Korea's swap curve has inverted for the first time in two years, with the 2-year rate above the 10-year, driven mainly by a roughly 70bp rally in 10-year swaps since mid-September versus a 40bp rise in 2-years. The host reads this as the market pricing eventual cuts and doubting that export/investment strength will translate into durable domestic demand (private consumption fell 0.2% in Q3). The discussion widens to other financing signals: US data center construction spending passed $100bn annualized in October (+8% m/m, +94% y/y) while non-data-center construction fell 3.5% y/y; Amazon is raising $13bn (plus a $2bn greenshoe) via 2030 convertible notes with capped calls, which the host frames as capital-intensive AI buildout straining even the largest balance sheets; and China's 10-year government bond yield hit a record low near 1.56% (7-year at 1.38%), reflecting weak growth/inflation expectations and bank de-risking into government bonds. The throughline: AI is now a debt-financing story, and credit/rates markets across Korea, the US and China are increasingly skeptical even as equity narratives and headline capex stay strong.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "swaps",
+        "Bank of Korea",
+        "China bonds",
+        "credit",
+        "convertible debt",
+        "AI financing",
+        "curve inversion"
+      ],
+      "terms": [
+        "OIS/swap curve inversion -- when shorter-maturity swap rates trade above longer-maturity rates, signaling expectations of future rate cuts or growth slowdown",
+        "convertible senior notes -- corporate bonds that can be converted into the issuer's equity, typically at a lower coupon in exchange for that optionality",
+        "cap call transaction -- a derivative overlay purchased alongside a convertible bond issuance to reduce share dilution if the notes convert"
+      ],
+      "tier": "plumbing",
+      "title": "South Korea Just Sent a MASSIVE Warning About the AI Bubble",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/779009c3/a4813d93.mp3",
+      "watch": [
+        "Further Korean swap curve moves and any BOK rate action vs. market pricing",
+        "Spread/CDS behavior on hyperscaler and AI-infrastructure credits (Amazon, etc.)",
+        "Pace and terms of further convertible/debt issuance from AI capex-heavy companies",
+        "US data center vs. ex-data-center construction spending divergence",
+        "China 10y/7y government bond yields for further record lows"
+      ]
+    },
     "f722623a-bd67-4af3-b5e4-db0ce09730cf": {
       "feed_name": "Eurodollar University",
       "implications": "No direct trade catalyst -- the buyback sizes ($2-4bn) are immaterial to funding or curve positioning -- but the off-the-run illiquidity and March 2020 dealer-capacity mechanics described are core repo/collateral-market plumbing worth having fresh in mind when assessing future Treasury market stress or repo dislocations.",
@@ -8809,6 +8853,44 @@
       "tier": "plumbing",
       "title": "Paul Tudor Jones Just Issued a Terrifying Warning for 2027",
       "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/1ba322bd/95e1e6f9.mp3"
+    },
+    "fc287737-e58d-4342-82d6-bf106b5e49a8": {
+      "feed_name": "Cloud 9fin",
+      "implications": "Background, not actionable for a repo/rates book -- it's useful color on private-credit/leveraged-finance credit quality trends and AI-related sector risk that could eventually feed into broader credit spread or CLO/private-credit fund stress narratives, but it has no direct repo, funding, or central-bank policy content.",
+      "key_claims": [
+        "Garrett Steven (Napier Park/First Eagle): most SaaS companies' maturity walls are pushed out to roughly 2027-2028 due to multi-year contracts, despite market focus on AI risk to software credit",
+        "Steven: deal-flow optimism ('the dam will break') has recurred every year for the past four years without fully materializing",
+        "Steven: average holding periods for private-credit investments have lengthened from 2-3 years pre-COVID to 5-6+ years now",
+        "Steven: sub-$500mm deal segment has been relatively resilient, while the $500mm-$2bn segment has shown more quarter-to-quarter volatility",
+        "Steven: his firm prefers to concede on yield rather than take on added credit risk, prioritizing credit quality and documentation/covenant protections",
+        "Steven: expects 2027 to be a stronger exit year as 2019-2021 vintage investments approach maturity, with deal volume already picking up since September 2026"
+      ],
+      "kind": "podcast",
+      "one_liner": "A direct-lending/private-credit veteran lays out how lower-middle-market underwriting is adapting to AI disruption risk and a four-years-running deal-flow drought -- useful credit-cycle color but no repo, funding, or rates content.",
+      "published": "2026-12-03T10:47:44+00:00",
+      "recap": "Cloud9fin hosts interview Garrett Steven, head of direct lending origination at Napier Park Global Capital (a First Eagle Investments company, formerly THL Credit), about the state of lower-middle-market direct lending. Steven, a former restructuring banker, describes his firm's 'cradle to grave' underwriting style: assessing sponsor, management, and industry fundamentals alongside leverage and free cash flow to judge counterparty and structural risk before setting terms. On 2026, he says expected M&A/deal-flow recovery again failed to materialize, partly due to a 'SaaSpocalypse' -- stress in the BDC/private-credit market over AI's potential to impair software company cash flows. He notes most SaaS maturity walls sit in 2027-2028 given multi-year contracts, and flags that AI disruption risk extends well beyond pure software into tech-adjacent services (marketing, data aggregation). He favors business services (landscaping, plumbing, electrical, HVAC contracting) as relatively AI-insulated, though exposed to consumer spending and project-vs-maintenance revenue mix; some of these indirectly benefit from data-center buildout demand. He's cautious on data-center-linked credits generally because the length of the AI capex growth cycle is unknown, and selectively engages aerospace/defense. On market structure, deal volumes under $500mm have been resilient while the $500mm-$2bn range is volatile quarter to quarter; holding periods have stretched from 2-3 years pre-COVID to 5-6+ years now. He expects 2027 to be a stronger exit year as 2019-2021 vintage investments approach maturity, with volumes already picking up since September. His firm prioritizes credit quality and documentation protections over chasing yield in a competitive, dry-powder-heavy market.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "private credit",
+        "direct lending",
+        "leveraged finance",
+        "credit",
+        "lower middle market",
+        "AI disruption",
+        "BDC"
+      ],
+      "terms": [
+        "BDC -- business development company, a vehicle used by private-credit managers to originate and hold direct loans"
+      ],
+      "tier": "credit",
+      "title": "Where lower middle market lenders are finding value",
+      "url": "https://media.transistor.fm/ff2074d9/2700d7e1.mp3",
+      "watch": [
+        "Whether 2027 brings the private-credit exit/deal-flow pickup Steven expects as 2019-2021 vintages mature",
+        "SaaS and AI-exposed credit maturity walls concentrated in 2027-2028",
+        "Further Fed rate moves and their effect on upper-middle-market ($500mm-$2bn+) leverage and financial engineering"
+      ]
     },
     "fd4e15df-3f6d-4274-bb3c-39a932b38cec": {
       "feed_name": "Eurodollar University",
