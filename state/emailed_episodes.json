@@ -4960,6 +4960,52 @@
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/7d156235-f387-442d-92d2-b4ba0105ac94/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
       "watch": []
     },
+    "7d64537b-2e81-4775-8303-b515014a15c4": {
+      "feed_name": "The Credit Edge",
+      "implications": "For a repo/rates desk this is mostly background on the credit side of the book: it sharpens the case for discounting single-B/CCC-heavy CLO tranches and private-credit BDC marks, and reinforces caution on collateral quality in any repo or financing lines backed by leveraged loans, HY paper, or CLO equity given the flagged PIK-masking and single-B concentration risk; it is not a rates or funding-market catalyst itself.",
+      "key_claims": [
+        "Green: CCC-rated bonds are having their worst run since 2022, when the Fed last started hiking rates",
+        "Green: roughly 15% of deals are being renegotiated via PIK-type terms to mask what would historically be classified as defaults \u2014 a level she sees as too high",
+        "Green: single-B loans now make up close to 30% of CLO collateral versus a historical share about a third of that (~10%)",
+        "A Bloomberg credit conference audience poll put expected 2027 default rates at 4-6%, which Green argues is too narrow a definition given PIK-masked stress",
+        "Pearlstone's strategy: buy loans/bonds at 60-80 cents and work with sponsors on haircuts/recapitalizations, targeting 20%+ returns",
+        "Green: France, Germany and the UK are the top three jurisdictions in a corporate distress index she previously ran, with chemicals accounting for about 15% of Europe's distressed universe"
+      ],
+      "kind": "podcast",
+      "one_liner": "A distressed-debt PM at Pearlstone Alternative details the October CCC 'meltdown,' argues PIK loans are masking a hidden default cycle, and flags single-B CLO concentration and system-wide leverage as the next risk \u2014 core credit-cycle content for a credit/structured-credit book.",
+      "published": "2026-12-03T20:07:52+00:00",
+      "recap": "Bloomberg's Credit Edge hosts Evelina Green, founder/CIO of Pearlstone Alternative (ex-Goldman, ex-CQS), to unpack the late-October 'total meltdown' in CCC bonds and loans. She describes a liquidity vacuum rather than a single trigger: rising rates finally catching up with credit, French political turmoil hitting European sovereigns, a flood of AI-related debt issuance overwhelming demand, and private-credit marking concerns all converging at once. Since then, the panic has quieted but prices haven't recovered \u2014 a prolonged soft patch she views as more damaging than a sharp sell-off. She argues current default statistics (market consensus 4-6% for next year) understate real stress because PIK ('payment-in-kind') amendments are masking what used to be classified as defaults, particularly in private credit; she estimates roughly 15% of deals are being renegotiated this way, which she calls too high. She highlights single-B loans now near 30% of CLO collateral versus a historical ~10%, calling this the real risk, not CCCs. Unlike past cycles, dispersion is unusually high: weaker credits are under heavy pressure while broader high-yield remains resilient on technicals (no outflows), creating a fundamentals-vs-technicals tug of war. She sees opportunity in senior-secured loans and distressed-for-control-lite situations where sponsors recapitalize rather than exit, and warns that system-wide leverage \u2014 including in retail equity accounts \u2014 has built up unchecked through a long cycle-free period and could amplify any correction.",
+      "score": 5,
+      "status": "ok",
+      "tags": [
+        "distressed debt",
+        "credit cycle",
+        "CCC",
+        "CLO",
+        "private credit",
+        "PIK",
+        "leverage",
+        "Europe sovereign",
+        "high yield",
+        "special situations"
+      ],
+      "terms": [
+        "CCC -- the lowest tier of speculative-grade (junk) credit ratings, denoting the highest default risk among rated issuers",
+        "PIK -- payment-in-kind, where interest or dividends accrue as additional debt/securities instead of being paid in cash",
+        "CLO -- collateralized loan obligation, a securitization backed by a pool of leveraged loans",
+        "BDC -- business development company, a vehicle that lends to and invests in mid-sized private companies, common in private credit",
+        "LME -- liability management exercise, a negotiated restructuring of debt terms outside of formal bankruptcy"
+      ],
+      "tier": "credit",
+      "title": "Distress Slaps European Investors in Face, Says Pearlstone\u2019s Green",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/7d64537b-2e81-4775-8303-b515014a15c4/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+      "watch": [
+        "CLO single-B bucket concentration and any trigger of CCC-bucket breaches forcing forced selling",
+        "Frequency/scale of PIK amendments in private credit as a hidden-default indicator",
+        "High-yield fund flows (watch for the first real outflow wave) as the technical support underpinning broader spreads",
+        "French sovereign and broader European political risk feeding into corporate credit repricing"
+      ]
+    },
     "7e54e293-bd9b-46d2-968a-6bd866e2bda3": {
       "feed_name": "Eurodollar University",
       "kind": "podcast",
