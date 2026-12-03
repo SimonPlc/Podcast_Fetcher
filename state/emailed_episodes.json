@@ -6035,6 +6035,28 @@
       "url": "https://mcdn.podbean.com/mf/web/d8u29x8jgm29372q/CP_podcast_1_-_The_Basics_bfsic.mp3",
       "watch": []
     },
+    "ICMA.podbean.com/eb4c79fd-335e-3a83-8a62-f8e9d0ed41e4": {
+      "feed_name": "ICMA Podcast",
+      "implications": "Background, not actionable -- this is a career/soft-skills piece with no repo, rates, credit, or market-structure content relevant to the reader's book.",
+      "key_claims": [],
+      "kind": "podcast",
+      "one_liner": "An ICMA Future Leaders podcast about a tennis-themed finance memoir/metaphor book has no repo, rates, or credit content and offers no actionable or educational market insight for this reader.",
+      "published": "2026-12-03T16:45:56+00:00",
+      "recap": "This ICMA Future Leaders podcast features Tia Harding interviewing Alberto Zaffignani, Chair of ICMA's Italian Regional Committee and a 35+ year veteran of Italian financial markets (Banco di Roma, Chase Manhattan, JPMorgan, RBS, Natixis), about his book 'The Match and the Market: Learning Finance Through Tennis.' Zaffignani explains how he uses tennis as a metaphor for investing concepts: the serve represents the autonomy of deciding when and how much risk to take; cross-court shots (lower risk, higher percentage) map to liquid assets like government bonds and blue-chips, while down-the-line shots (higher risk/reward) map to emerging-market high-yield and small caps. He discusses the psychology of trading and competition -- how overconfidence during winning streaks can flip into panic (a 'Minsky moment'), and how pre-shot/pre-trade rituals (citing Nadal's bottle-alignment ritual and his own habit of wearing a specific tie on bond mandates) help maintain emotional control. He draws parallels between tennis coaches and financial advisors, arguing both should challenge rather than reassure clients, and between doubles tennis and trading-desk teamwork, emphasizing that trust means being able to disagree constructively, not always agreeing. He closes with advice to future capital-markets professionals to cultivate genuine passion and curiosity rather than mere enthusiasm, especially as technology, AI, and digital assets reshape the industry. The entire discussion is anecdotal and motivational, with no mention of specific markets, rates, credit, or current conditions.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "career",
+        "soft-skills",
+        "ICMA",
+        "off-topic"
+      ],
+      "terms": [],
+      "tier": "plumbing",
+      "title": "ICMA Future Leaders: The Match and the Markets: Learning finance through tennis",
+      "url": "https://mcdn.podbean.com/mf/web/hd3b6pqqz734hs9c/IFL_tennis_podcast_v37jh4a.mp3",
+      "watch": []
+    },
     "a12a9081-0f03-4073-b09e-6ddee4a031e6": {
       "feed_name": "Eurodollar University",
       "implications": "For a repo/financing desk, this is a warning signal on private credit and BDC collateral quality (non-accruals, NAV marks, potential margining/haircut implications for lending against BDC or private-credit-linked paper) and on IG issuance flows, since hyperscaler supply crowding the dollar market and pushing issuers into EUR/GBP/NZD could widen basis and cross-currency funding dynamics worth monitoring, though none of this is a direct near-term repo/rates catalyst.",
