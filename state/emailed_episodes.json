@@ -3393,6 +3393,32 @@
         "BOJ policy commentary on yen weakness and Japanese carry-trade repatriation"
       ]
     },
+    "60fd1a38-ed9b-11f1-8d37-bf2deaa5be95": {
+      "feed_name": "Goldman Sachs Exchanges",
+      "implications": "background, not actionable -- this is a wealth-management retirement retrospective on equity strategy and asset allocation philosophy with no discussion of repo, funding, collateral, central bank balance sheets, rates policy, or credit/structured credit relevant to this trader's book.",
+      "key_claims": [
+        "Mussavar-Rahmani: S&P 500 market cap moved from about $67 trillion at its October peak to just under $60 trillion at the trough",
+        "Mussavar-Rahmani: estimated Russian war fatalities are 400,000-450,000, about four times total US fatalities across its entire post-WWII history",
+        "Mussavar-Rahmani: 2026 corporate earnings growth has been 'just under 30 percent' for the year"
+      ],
+      "kind": "podcast",
+      "one_liner": "A farewell interview about career reflections, investment philosophy, and 'stay invested in US equities' framing -- no money-market, rates, or credit content for a repo/financing desk.",
+      "published": "2026-12-04T05:00:00+00:00",
+      "recap": "This Goldman Sachs Exchanges episode is a retirement send-off for Sharmeen Mussavar-Rahmani, outgoing CIO of wealth management and head of the Investment Strategy Group (ISG), after nearly 34 years at the firm. Host Allison Nathan walks through her career arc: joining as a lateral partner hire from Fidelity in 1993, building out the fixed income and strategic partnerships business, and later founding ISG for private wealth clients. The bulk of the conversation covers her long-standing investment themes -- 'stay invested' (specifically in US equities, not emerging markets), 'US preeminence,' and 'US resilience' -- and the philosophy behind them: markets are driven by recurring cycles of fear and greed, are not always rational or efficient, and investors should maintain a strategic asset allocation while only making small tactical tilts when they have high conviction. She discusses why she has long excluded commodities and crypto from strategic (though not tactical) allocations, citing weak spot-return characteristics for commodities and crypto being pure speculation. She also addresses geopolitics (Russia-Ukraine casualties, Iran-US tensions, tariffs) arguing markets have shown resilience despite these shocks, and closes with reflections on curiosity and integrity as the key traits for a long investing career, as she hands ISG leadership to successors.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "equities",
+        "wealth-management",
+        "career",
+        "asset-allocation"
+      ],
+      "terms": [],
+      "tier": "broad",
+      "title": "The Importance of Staying Invested Through Market Cycles",
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD8795851790.mp3",
+      "watch": []
+    },
     "61128470-e36b-11f1-92b3-7b4009f339b0": {
       "feed_name": "Goldman Sachs Exchanges",
       "implications": "background, not actionable -- this is an internal talent/HR and AI-adoption discussion with no bearing on repo, funding, rates, or credit markets.",
