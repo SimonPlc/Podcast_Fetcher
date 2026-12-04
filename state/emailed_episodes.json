@@ -1544,6 +1544,51 @@
       "url": "https://traffic.megaphone.fm/EWWMN1884537645.mp3",
       "watch": []
     },
+    "33c130c5-0a3a-44a9-a79b-9c91a2adfec0": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "The Oracle/SpaceX ratings-vs-spread disconnect and the alleged insurance-company ratings-arbitrage mechanism are directly relevant to credit/structured credit books trading IG vs HY basis and CLO/CDO-equity exposure; the fiscal/debt-ceiling and 'too many bonds' thesis supports a higher-for-longer long-end rates stance and bears watching for term-premium and repo-collateral supply implications.",
+      "key_claims": [
+        "Gundlach: Oracle bonds rated triple-B-minus trade like single-B-minus credit within days of issuance; SpaceX's triple-B rating trades more like double-B",
+        "Gundlach: 98.4% of US federal tax receipts now go to interest expense plus entitlements combined, versus 50-75% before 2020",
+        "National debt is $40.9T against a debt ceiling of $41.1T; deficit is running near $3T annualized in fiscal 2027 versus $2T last year",
+        "A 14-year private-markets investor's total return was 2%/year in distributions; a 14-year-old CDO-equity ETF returned 1%/year",
+        "Equal-weighted S&P 500 is up ~15% year-to-date versus roughly single-digit/~8% for the cap-weighted S&P 500",
+        "Gundlach's 7-year-average-nominal-GDP-plus-German-Bund model (R\u00b2=0.93) implies the 10-year Treasury should be around 4.7%, versus ~5% currently",
+        "2023 average junk-bond yield to no-default assumption was 3.5%, illustrating how low base rates had suppressed historical default rates via refinancing -- a mechanism Gundlach says no longer works at current rates"
+      ],
+      "kind": "podcast",
+      "one_liner": "Gundlach flags a widening gap between investment-grade ratings and junk-like market pricing on AI-linked credit (Oracle, SpaceX), a possible insurance-company ratings-arbitrage mechanism behind it, and a worsening US debt/deficit backdrop pushing him toward higher-for-longer long rates.",
+      "published": "2026-12-04T11:00:00+00:00",
+      "recap": "Jeffrey Gundlach (DoubleLine) tells Julia La Roche that AI enthusiasm has peaked and is rolling over into fear, evidenced by AI-adjacent bonds trading far wider than their assigned ratings: SpaceX's triple-B paper behaves like double-B, and Oracle's triple-B-minus bonds trade like single-B-minus credit within days of issuance. He suspects some alternative rating agencies are paid by investors (possibly insurance companies) rather than issuers, letting insurers hold junk-quality risk while booking investment-grade capital charges \u2014 a workaround he says undermines the purpose of ratings-based capital rules. Either spreads must tighten or ratings must be cut. He pairs this with a fiscal warning: 98.4% of federal tax receipts now go to interest expense plus entitlements (versus 50-75% pre-2020), the debt ($40.9T) is about to overtake the new debt ceiling ($41.1T), and the deficit is running near $3T annualized. He cites Lacy Hunt's shift to bearish-bonds (oversupply vs. savings) as validating his own framework, and predicts continued higher long-term yields even as he expects a 25bp Fed cut next week and headline CPI possibly falling toward 2.1% by mid-2027. He also debunks private-credit/private-equity return claims (a 14-year private-markets client earned only 2%/year; a 14-year-old CDO-equity ETF returned 1%/year), discusses historical junk-bond refinancing dynamics that could push recession defaults higher than past cycles, and details his conservative allocation (equal-weighted S&P over cap-weighted, rising gold weighting, dry-powder bond funds).",
+      "score": 5,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "ratings arbitrage",
+        "CLO/CDO equity",
+        "private credit",
+        "Fed",
+        "Treasury supply",
+        "CAPE",
+        "gold",
+        "SOFR"
+      ],
+      "terms": [
+        "CAPE ratio -- Shiller cyclically-adjusted price-to-earnings ratio, smoothing S&P 500 earnings over 10 years to gauge valuation",
+        "SOFR -- Secured Overnight Financing Rate, the US repo-based benchmark that replaced LIBOR",
+        "BDC -- Business Development Company, a closed-end fund structure that extends/holds credit to mid-market companies, often used in private credit",
+        "CMO -- Collateralized Mortgage Obligation, a structured mortgage-backed security divided into tranches"
+      ],
+      "tier": "broad",
+      "title": "#440 Jeffrey Gundlach: Too Many Bonds, Fishy Ratings, the Bull Case for Gold & Markets' Biggest Danger",
+      "url": "https://traffic.megaphone.fm/APO5039613535.mp3",
+      "watch": [
+        "Whether rating agencies downgrade Oracle/SpaceX-type AI-linked issuers or spreads instead retrace tighter",
+        "US debt ceiling breach timing given $40.9T debt vs $41.1T ceiling and ~$3T annualized deficit",
+        "FOMC decision next week (Gundlach expects 25bp, not 50bp) and subsequent headline CPI prints",
+        "Further BDC/private-credit NAV marks and CLO-equity ETF performance as a read on private-market return claims"
+      ]
+    },
     "347f3cb2-0047-4bc7-9907-5ac24e43affa": {
       "feed_name": "Macro Hive Conversations",
       "implications": "background, not actionable -- this is a meta episode about AI productivity tooling with no discussion of repo, funding, rates, credit, or any market-moving content relevant to a financing/repo trader's book.",
@@ -6303,6 +6348,35 @@
         "Bank of America / Goldman Sachs equity and credit performance relative to data-center financing exposure",
         "Whether the Fed actually delivers another hike or holds given stated leverage concerns"
       ]
+    },
+    "a4c1302b-0970-4e48-8538-234d352ac275": {
+      "feed_name": "Eurodollar University",
+      "implications": "Background, not actionable -- this is a demographic/trade-growth narrative with no repo, funding, collateral, credit spread, or central-bank policy specifics for a financing/credit desk to position against, though the broader thesis (persistently weak global growth/demand) is a soft input into longer-term views on disinflation and credit risk appetite.",
+      "key_claims": [
+        "World Bank projects 1.2 billion people in emerging economies will reach working age over the next 15 years, but only about 400 million new jobs are expected to be created, leaving an 800 million job deficit (World Bank).",
+        "Eurozone unemployment rose to 6.6% from 6.5% in September, versus 6.3% a year earlier (October 2025), a three-year high.",
+        "Germany and France unemployment rates each rose 0.3 percentage points over the past year; Italy rose from 5.7% to 6.5%; Spain rose by a smaller amount; the Netherlands was little changed."
+      ],
+      "kind": "podcast",
+      "one_liner": "A macro essay on the World Bank's 800-million-job deficit forecast and Europe's 'silent depression' is broad background on weak global growth, with no direct repo, funding, credit, or rates-market content.",
+      "published": "2026-12-04T12:00:00+00:00",
+      "recap": "The host (an Eurodollar University-style macro commentary) highlights a new World Bank estimate: developing economies will add roughly 1.2 billion working-age people over the next 15 years but create only about 400 million new jobs, leaving an 800 million job shortfall. The World Bank itself warns this gap threatens poverty, prosperity, migration, and political stability. The host frames this as evidence of a 'silent depression' -- not a sharp recession with mass layoffs, but a prolonged failure to generate enough growth, investment, and trade to absorb new workers. Eurozone unemployment ticking up from 6.3% to 6.6% year-on-year (Germany and France up 0.3pp, Italy from 5.7% to 6.5%) is cited as a live example: no collapse, just steadily weakening hiring, vacancies, and wage growth, with real wages still lagging inflation after the 2021-22 supply shock. The piece argues this traces back to a post-2008 structural break in global trade and the 'eurodollar system,' which starves developing economies of financing and demand. China's slowing property/construction sector and weak household demand are blamed for reduced commodity and export absorption, compounding the problem. The host ties slow growth to rising migration and political instability/populism in rich and poor countries alike, arguing official data (headline GDP, unemployment) mask deteriorating living standards. It closes with a plug for the host's 'Eurodollar University Live' conference in February 2027.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "macro",
+        "labor-market",
+        "World-Bank",
+        "Europe",
+        "China",
+        "growth",
+        "migration"
+      ],
+      "terms": [],
+      "tier": "plumbing",
+      "title": "The World Bank Just Issued a Chilling Warning About the Global Economy",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/32bb84f7/5582e95c.mp3",
+      "watch": []
     },
     "a55f3031-7b10-4295-8ca2-2170433f7ee3": {
       "feed_name": "Top Traders Unplugged",

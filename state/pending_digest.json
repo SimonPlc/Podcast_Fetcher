@@ -1,3 +1,49 @@
 {
-  "queued": {}
+  "queued": {
+    "33c130c5-0a3a-44a9-a79b-9c91a2adfec0": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "The Oracle/SpaceX ratings-vs-spread disconnect and the alleged insurance-company ratings-arbitrage mechanism are directly relevant to credit/structured credit books trading IG vs HY basis and CLO/CDO-equity exposure; the fiscal/debt-ceiling and 'too many bonds' thesis supports a higher-for-longer long-end rates stance and bears watching for term-premium and repo-collateral supply implications.",
+      "key_claims": [
+        "Gundlach: Oracle bonds rated triple-B-minus trade like single-B-minus credit within days of issuance; SpaceX's triple-B rating trades more like double-B",
+        "Gundlach: 98.4% of US federal tax receipts now go to interest expense plus entitlements combined, versus 50-75% before 2020",
+        "National debt is $40.9T against a debt ceiling of $41.1T; deficit is running near $3T annualized in fiscal 2027 versus $2T last year",
+        "A 14-year private-markets investor's total return was 2%/year in distributions; a 14-year-old CDO-equity ETF returned 1%/year",
+        "Equal-weighted S&P 500 is up ~15% year-to-date versus roughly single-digit/~8% for the cap-weighted S&P 500",
+        "Gundlach's 7-year-average-nominal-GDP-plus-German-Bund model (R\u00b2=0.93) implies the 10-year Treasury should be around 4.7%, versus ~5% currently",
+        "2023 average junk-bond yield to no-default assumption was 3.5%, illustrating how low base rates had suppressed historical default rates via refinancing -- a mechanism Gundlach says no longer works at current rates"
+      ],
+      "kind": "podcast",
+      "one_liner": "Gundlach flags a widening gap between investment-grade ratings and junk-like market pricing on AI-linked credit (Oracle, SpaceX), a possible insurance-company ratings-arbitrage mechanism behind it, and a worsening US debt/deficit backdrop pushing him toward higher-for-longer long rates.",
+      "published": "2026-12-04T11:00:00+00:00",
+      "recap": "Jeffrey Gundlach (DoubleLine) tells Julia La Roche that AI enthusiasm has peaked and is rolling over into fear, evidenced by AI-adjacent bonds trading far wider than their assigned ratings: SpaceX's triple-B paper behaves like double-B, and Oracle's triple-B-minus bonds trade like single-B-minus credit within days of issuance. He suspects some alternative rating agencies are paid by investors (possibly insurance companies) rather than issuers, letting insurers hold junk-quality risk while booking investment-grade capital charges \u2014 a workaround he says undermines the purpose of ratings-based capital rules. Either spreads must tighten or ratings must be cut. He pairs this with a fiscal warning: 98.4% of federal tax receipts now go to interest expense plus entitlements (versus 50-75% pre-2020), the debt ($40.9T) is about to overtake the new debt ceiling ($41.1T), and the deficit is running near $3T annualized. He cites Lacy Hunt's shift to bearish-bonds (oversupply vs. savings) as validating his own framework, and predicts continued higher long-term yields even as he expects a 25bp Fed cut next week and headline CPI possibly falling toward 2.1% by mid-2027. He also debunks private-credit/private-equity return claims (a 14-year private-markets client earned only 2%/year; a 14-year-old CDO-equity ETF returned 1%/year), discusses historical junk-bond refinancing dynamics that could push recession defaults higher than past cycles, and details his conservative allocation (equal-weighted S&P over cap-weighted, rising gold weighting, dry-powder bond funds).",
+      "score": 5,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "ratings arbitrage",
+        "CLO/CDO equity",
+        "private credit",
+        "Fed",
+        "Treasury supply",
+        "CAPE",
+        "gold",
+        "SOFR"
+      ],
+      "terms": [
+        "CAPE ratio -- Shiller cyclically-adjusted price-to-earnings ratio, smoothing S&P 500 earnings over 10 years to gauge valuation",
+        "SOFR -- Secured Overnight Financing Rate, the US repo-based benchmark that replaced LIBOR",
+        "BDC -- Business Development Company, a closed-end fund structure that extends/holds credit to mid-market companies, often used in private credit",
+        "CMO -- Collateralized Mortgage Obligation, a structured mortgage-backed security divided into tranches"
+      ],
+      "tier": "broad",
+      "title": "#440 Jeffrey Gundlach: Too Many Bonds, Fishy Ratings, the Bull Case for Gold & Markets' Biggest Danger",
+      "url": "https://traffic.megaphone.fm/APO5039613535.mp3",
+      "watch": [
+        "Whether rating agencies downgrade Oracle/SpaceX-type AI-linked issuers or spreads instead retrace tighter",
+        "US debt ceiling breach timing given $40.9T debt vs $41.1T ceiling and ~$3T annualized deficit",
+        "FOMC decision next week (Gundlach expects 25bp, not 50bp) and subsequent headline CPI prints",
+        "Further BDC/private-credit NAV marks and CLO-equity ETF performance as a read on private-market return claims"
+      ]
+    }
+  }
 }
