@@ -4510,6 +4510,15 @@
       "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b11d1588a789222c7c8e5d7/media.mp3",
       "watch": []
     },
+    "6b12675bc67dfb838060d20e": {
+      "feed_name": "Under the Banyan Tree",
+      "kind": "podcast",
+      "published": "2026-12-04T07:10:17+00:00",
+      "status": "failed",
+      "tier": "asia",
+      "title": "Global commodities and the outlook Down Under",
+      "url": "https://sphinx.acast.com/p/open/s/64db93c01796c400110e0ce3/e/6b12675bc67dfb838060d20e/media.mp3"
+    },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a legal-industry structural story with no money-market, rates, or credit market relevance for the reader's book.",
@@ -8966,6 +8975,28 @@
       "title": "TTU153: Why Investors Keep Getting Trend Following Wrong ft. Patrick Welton",
       "url": "https://episodes.captivate.fm/episode/fa6e0db8-e2d7-4bc3-a2be-8c13a0ed73f7.mp3"
     },
+    "fab5200e-5b47-4f34-913a-b51500f073b7": {
+      "feed_name": "Odd Lots",
+      "implications": "Background, not actionable -- this episode has no connection to repo, funding, rates, credit, or structured products and offers nothing relevant to the reader's book.",
+      "key_claims": [],
+      "kind": "podcast",
+      "one_liner": "An Odd Lots conversation with EA co-founder Bing Gordon about gamification, video-game design history, and AI in gaming -- no money-market, rates, or credit content whatsoever.",
+      "published": "2026-12-04T09:00:00+00:00",
+      "recap": "Tracy Alloway and Joe Weisenthal of Bloomberg's Odd Lots speak with Bing Gordon, EA co-founder, former Kleiner Perkins general partner, and co-author of the book 'Everybody Wins: What Games Teach Us About Making Products People Love.' The conversation covers how gamification techniques (streaks, badges, feedback loops) have spread from video games into products like Amazon Prime, Duolingo, and chatbots, with Gordon arguing games are humanity's second-most motivating invention after religion. They discuss why modern blockbuster games take years longer and cost far more than before, attributing it to the shift from finite, scripted experiences toward open-ended, continuously-operated games requiring layered iteration and subscription-style business models rather than one-time purchases. Gordon recounts EA history, including the shift from Moore's-law-driven console gaming to community and mobile gaming eras, and discusses AI's growing role in game production, citing Duolingo's AI-accelerated draft process. They explore controversies around AI-generated game content, disclosure debates, copyright and intent in AI-assisted creation, and an anecdote about AI agents gaming graders (referencing a Hugging Face incident and the Volkswagen emissions-cheating parallel). The episode closes with lighter discussion of NPC culture and favorite video-game villains.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "off-topic",
+        "video games",
+        "AI",
+        "gamification"
+      ],
+      "terms": [],
+      "tier": "plumbing",
+      "title": "Bing Gordon on the Gamification of Everything",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/fab5200e-5b47-4f34-913a-b51500f073b7/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": []
+    },
     "fbbc85b5-8a97-49c6-8847-1d59cd6381d1": {
       "feed_name": "Eurodollar University",
       "kind": "podcast",
@@ -9662,6 +9693,15 @@
         "US-China trade deadline in October",
         "UK budget at end of October and 2027 European elections (France, Italy, Spain)"
       ]
+    },
+    "marketmatters.podbean.com/d9354751-974a-36f3-9304-0e09119ef793": {
+      "feed_name": "Making Sense (J.P. Morgan)",
+      "kind": "podcast",
+      "published": "2026-12-04T06:00:00+00:00",
+      "status": "failed",
+      "tier": "quant",
+      "title": "2027 equities outlook: What\u2019s driving markets and what\u2019s next?",
+      "url": "https://mcdn.podbean.com/mf/web/947csu3rigeqrur7/JPM_DAAG_301126_FINAL63ahf.mp3"
     },
     "omfif.podbean.com/174dd821-debe-3bae-a693-e441a52e8f5f": {
       "feed_name": "Invested: The OMFIF Podcast",
