@@ -4457,6 +4457,33 @@
       "title": "Will Kevin Warsh ruin Christmas?",
       "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b0f1cc8a251010def54f31a/media.mp3"
     },
+    "6b11d1588a789222c7c8e5d7": {
+      "feed_name": "Unhedged",
+      "implications": "background, not actionable",
+      "key_claims": [
+        "Bitcoin fell about 13% on the day, to a little over $50,000, amid the NSA cryptographic-threat warning (Katie Martin).",
+        "Berkshire Hathaway's cumulative outperformance of the S&P 500 since 1965 exceeds six million percentage points, but it has only barely beaten the index over the last 20 years and has not outperformed over the last decade (Robert Armstrong).",
+        "Buffett's roughly $150bn Apple investment was cited as his most famous large tech bet (Robert Armstrong)."
+      ],
+      "kind": "podcast",
+      "one_liner": "A tribute-and-chat episode on Warren Buffett's death and an AI/encryption scare story, with no repo, rates, or credit content relevant to a financing desk.",
+      "published": "2026-12-03T21:00:00+00:00",
+      "recap": "This FT Unhedged episode opens with a tangent on a reported AI/encryption threat: several tech firms (Apple, Google, Anthropic, OpenAI) urged action after the NSA warned of a 'significant threat to cryptographic systems.' Hosts Katie Martin and Robert Armstrong debate whether this is a genuine warning or self-serving 'warketing' from an industry with an incentive to sell security products, noting Bitcoin fell roughly 13% that day amid the scare. The bulk of the episode is a retrospective on Warren Buffett, who died this week at 96. Armstrong, who met Buffett, argues his investing edge came from a brilliantly structured, tax-efficient, no-dividend vehicle (Berkshire Hathaway) and genuine personal trustworthiness that lowered his cost of capital, but notes Berkshire's performance has only roughly matched the S&P 500 over the last 10-20 years because at its size it effectively is the market. They discuss his famous 2018 'rat poison squared' line on Bitcoin and a 2011 comparison of gold's opportunity cost, his large but selective tech exposure (notably a ~$150bn Apple position), and the tension between his folksy public image, honed partly via Dale Carnegie-style PR skill, and controversies around Berkshire's energy, mobile-home, and truck-stop businesses and his tax-minimizing corporate structure despite advocating higher taxes on the rich. The show closes with a lighthearted 'Long Short' segment unrelated to markets.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "Buffett",
+        "Berkshire Hathaway",
+        "Bitcoin",
+        "equities",
+        "off-topic"
+      ],
+      "terms": [],
+      "tier": "credit",
+      "title": "Warren Buffett: Great guy or PR genius?",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b11d1588a789222c7c8e5d7/media.mp3",
+      "watch": []
+    },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a legal-industry structural story with no money-market, rates, or credit market relevance for the reader's book.",
