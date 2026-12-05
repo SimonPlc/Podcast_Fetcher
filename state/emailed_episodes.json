@@ -2780,6 +2780,34 @@
         "Anthropic's cost of capital given its high-double-B credit profile as it scales compute purchases"
       ]
     },
+    "546da203-2c14-4527-ae89-9c63736b1dfe": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "Background, not actionable -- this is a promotional/philosophical conversation about managed futures and trend-following methodology with no mention of repo, funding, SOFR/OIS, central bank balance sheets, credit, or securitization, so it has no bearing on a repo/financing or credit desk's positioning.",
+      "key_claims": [
+        "SG CTA Index down 2.81% in November, up 10.67% YTD; SG Trend Index down 2.93% in November, up 11.06% YTD (per Niels Kaastrup-Larsen)",
+        "S&P 500 Total Return Index down 3% in November but up 8.41% YTD, versus World Government Bonds down 0.51% in November and down almost 2% YTD (per Niels Kaastrup-Larsen)",
+        "Rich Brennan argues volatility is the release of previously accumulated risk, not the risk itself, using an earthquake analogy",
+        "The book outlines an eight-step process for trend-following system development, from market universe definition through robustness testing to portfolio implementation"
+      ],
+      "kind": "podcast",
+      "one_liner": "Promotional discussion of a trend-following book launch and systematic-trading philosophy, with no money-market, rates, or credit content relevant to a repo/financing desk.",
+      "published": "2026-12-05T05:00:00+00:00",
+      "recap": "Hosts Niels Kaastrup-Larsen and Rich Brennan use their weekly Systematic Investors segment to discuss their forthcoming book, 'The Trend Following Manifesto: Building Robust Portfolios for an Uncertain World,' rather than the usual markets review. After a brief rundown of November CTA/trend index performance (modestly down versus equities, still ahead year-to-date), they explore the philosophy behind trend following: the 'line' (fixed position size with trailing stops) versus the 'dial' (dynamically adjusted exposure) approaches they each use; why trends persist despite market efficiency (markets as complex adaptive systems with feedback loops, inelastic-markets microstructure); the concept of 'outlier hunting' \u2014 designing systems to capture rare large trades rather than optimize average-trade performance; and a reframing of risk versus volatility, arguing volatility is the release of risk that accumulated unseen (echoing Dave Dredge's 'warehoused risk' concept), with low-volatility periods breeding leverage and fragility. They also cover compounding asymmetry ('geometry of wealth'), diversification across systems and time horizons (not just markets), an eight-step portfolio construction process, manager due-diligence advice for allocators, and common criticisms of trend following (long underperformance stretches, whipsaws, capacity limits, AI's unclear impact). The episode closes with book details: a launch-list signup for an early discount, a print-only release, and a thank-you to contributors including Dave Dredge, Katie Kaminsky, and Harry Krishnan.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "trend-following",
+        "CTA",
+        "systematic",
+        "risk-management",
+        "book-launch"
+      ],
+      "terms": [],
+      "tier": "quant",
+      "title": "SI429: The Trend Following Manifesto ft. Richard Brennan",
+      "url": "https://episodes.captivate.fm/episode/546da203-2c14-4527-ae89-9c63736b1dfe.mp3",
+      "watch": []
+    },
     "55675f73-8d68-49cf-b1f6-22dc52dbf2f6": {
       "feed_name": "Top Traders Unplugged",
       "implications": "Background, not actionable -- this is a CTA/trend-following and quant-methodology discussion with no mention of repo, funding, credit, or rates markets; relevant only as adjacent color on systematic strategy design and how CTAs are positioned amid recent volatility.",
