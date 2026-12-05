@@ -334,6 +334,30 @@
       "title": "Where Chinese Exports Are Gaining the Most Market Share",
       "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD3207274747.mp3"
     },
+    "10320526-ef64-11f1-b31a-dfb1b219562e": {
+      "feed_name": "Forward Guidance",
+      "implications": "background, not actionable",
+      "key_claims": [
+        "Host is leaving full-time employment at Blockworks to join a family office.",
+        "Forward Guidance will go on hiatus for December and resume with a new cadence in January 2027.",
+        "Co-host Quinn will continue on the show alongside the host's new fund role."
+      ],
+      "kind": "podcast",
+      "one_liner": "A podcast host's personal announcement about a job change and holiday hiatus, with no market, rates, or credit content.",
+      "published": "2026-12-04T15:51:00+00:00",
+      "recap": "The host of the podcast \"Forward Guidance\" uses this segment to announce a personal career update rather than discuss markets. He says he is leaving his full-time role at Blockworks to join a family office, stepping into the fund world. He clarifies that despite this move, he will continue hosting Forward Guidance going forward, with more details on the new structure to be shared in the new year. The show will go on a short hiatus through December while he sorts out logistics tied to the new arrangement and show cadence, but he confirms the program will resume in January 2027. His co-host Quinn will remain on the show, so the regular roundup episodes will continue alongside his new fund-world job. He thanks listeners and guests for their support over the past year, expresses gratitude for the show's growth, and signs off wishing everyone a good rest of the holiday season, promising more updates in January.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "off-topic",
+        "programming-note"
+      ],
+      "terms": [],
+      "tier": "macro",
+      "title": "An Update on the Future of Forward Guidance",
+      "url": "https://traffic.megaphone.fm/BWG6399881548.mp3",
+      "watch": []
+    },
     "10cb7e00-5ebd-45b7-9ff6-b4d5007f943e": {
       "feed_name": "Asia Centric",
       "kind": "podcast",
@@ -419,6 +443,33 @@
       "tier": "plumbing",
       "title": "Too Much Compute: Why This Top Hedge Fund Manager Believes AI is Heading for a Massive Oversupply | David Orr",
       "url": "https://traffic.megaphone.fm/EWWMN9590552135.mp3",
+      "watch": []
+    },
+    "13080be5-577e-4bf2-8360-b5160116a72a": {
+      "feed_name": "Money Stuff: The Podcast",
+      "implications": "Background, not actionable -- nothing here touches repo, funding, collateral, SOFR/OIS, central bank policy, or credit/structured products; the SEC's overnight naked-shorting exemption and 24-hour trading discussion are tangential market-structure color with no direct repo/rates/credit implication for the reader's book.",
+      "key_claims": [
+        "Kalshi's entertainment prediction-market trading volume hit $813 million by September 25, 2025, up from ~$300 million in all of 2025 and $43 million in 2024 (ad-read figure, not podcast content).",
+        "The SEC granted a one-year temporary exemption allowing market makers to short stock overnight without first locating borrowable shares, to accommodate extended/24-hour trading hours.",
+        "The SEC this week suggested investment managers can decline to vote proxies altogether, or use 'mirror voting' (voting in proportion to other shareholders' votes) instead of substantive engagement."
+      ],
+      "kind": "podcast",
+      "one_liner": "A lighthearted Money Stuff episode on Buffett anecdotes, law-firm conflicting-out tactics, naked-shorting rules, and proxy voting -- entertaining but with no direct repo/rates/credit trading relevance.",
+      "published": "2026-12-04T18:11:12+00:00",
+      "recap": "This episode of the Money Stuff podcast (hosts Matt Levine and guest host Mary Childs) covers several light, anecdote-driven topics rather than hard market analysis. They open with reflections on Warren Buffett's death and investment philosophy, discussing his famous S&P 500/gold-cube line, his shift from 'cigar butt' value investing to buying quality businesses, and the Brian Moynihan/Bank of America bathtub phone-call story from the financial crisis. They then discuss 'conflicting out' in the legal world: Joe Flom's famous practice of collecting retainers from companies just so he couldn't represent hostile acquirers against them, and a current FT story about Vitamin Well (owned by PE firm EQT/Cinven) trying to bar creditors from hiring Gibson Dunn, a law firm known for aggressive creditor advocacy -- which backfired as a PR win for Gibson Dunn. Levine draws on his banking background to explain why dealmakers prefer certain law firms. The hosts then discuss whether stock markets should trade 24/7, noting the SEC's temporary one-year exemption letting market makers short stock overnight without first locating borrowable shares (addressing the mismatch between 24-hour trading ambitions and the less-developed overnight stock-loan market), drawing an analogy to physical-delivery quirks in commodities futures (citing a recent LME aluminum squeeze). They close discussing an SEC proposal letting asset managers skip proxy voting or use 'mirror voting' (voting proportionally to other shareholders) instead of engaging substantively.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "naked-shorting",
+        "SEC",
+        "proxy-voting",
+        "market-structure",
+        "Buffett"
+      ],
+      "terms": [],
+      "tier": "credit",
+      "title": "Alpha Never Sleeps",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/ee4336cb-155f-4488-90e0-b1400134e40e/13080be5-577e-4bf2-8360-b5160116a72a/audio.mp3?utm_source=Podcast&in_playlist=77e6a3a7-290d-4a82-8164-b14001353ef2",
       "watch": []
     },
     "13324dee-91c7-423d-a521-b4c101382449": {
@@ -7515,6 +7566,27 @@
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/cac23723-26f1-4df3-b177-b50d011072f1/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
       "watch": []
     },
+    "cac5561d-30ad-410e-9a40-e676fbd98821": {
+      "feed_name": "Macro Hive Conversations",
+      "implications": "Background, not actionable -- this is a psychology/culture discussion with no bearing on repo, funding, rates, or credit markets and offers nothing for financing or trading positioning.",
+      "key_claims": [],
+      "kind": "podcast",
+      "one_liner": "A developmental psychology discussion on boys' social development, 'social health,' and AI-friendship dynamics with zero connection to repo, rates, or credit markets.",
+      "published": "2026-12-04T17:09:00+00:00",
+      "recap": "This Macrohive Conversations episode features Bilal Hafiz interviewing Niobe Way, an NYU professor of developmental psychology, about her research into boys' and young men's emotional development and her concept of a pervasive 'anti-social culture.' Way argues that humans are born naturally caring, cooperative, and curious, but that modern culture -- particularly post-WWII and accelerating with 1980s economic deregulation and rising income inequality -- suppresses these traits by valuing 'hard' stereotypically masculine traits (independence, stoicism, wealth accumulation) over 'soft' ones (emotional expression, connection), despite both being universal human capacities rather than gendered ones. She links this to a 'crisis of connection' in adolescent boys around age 15-16, rising male suicide rates, and loneliness statistics. She discusses her 'listening with curiosity' methodology, used with parents, teachers, and CEOs, and a new 'social health' policy initiative with the state of California. The conversation touches on finance-sector anecdotes (a financier admitting deals are made through trusted friendships but hiding this to avoid looking 'soft'), critiques of Jensen Huang/NVIDIA-style toxic leadership culture, AI's role in replacing human connection, and advice for new graduates struggling to find finance jobs, suggesting they pursue 'socially healthy' career paths instead.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "off-topic",
+        "psychology",
+        "not-markets"
+      ],
+      "terms": [],
+      "tier": "macro",
+      "title": "Ep. 387: Niobe Way on Masculinity, the Crisis of Connection, and Nurturing Social Health",
+      "url": "https://traffic.libsyn.com/secure/macrohive/MH_w_WAY_.mp3?dest-id=1929056",
+      "watch": []
+    },
     "cb320557-3e95-4758-a395-588405337a43": {
       "feed_name": "Eurodollar University",
       "implications": "For a repo/financing desk this is mostly background on private-credit and structured-credit stress rather than a money-market catalyst, but the bank bridge-to-bond-market financing for the $22bn AI chip deal and insurer affiliated-loan cleanups are worth tracking as potential sources of primary IG issuance and collateral/counterparty risk; rising PIK usage and stressed maturity extensions are useful early-warning signals for CLO/leveraged-loan collateral quality.",
@@ -8383,6 +8455,49 @@
         "Pace of Fed balance-sheet runoff/reinvestment policy",
         "Treasury General Account drawdown and any operation-twist-style long-end buying by Treasury",
         "Credit spread widening as an early signal, per Pinto's own model"
+      ]
+    },
+    "e39a1af4-eff8-11f1-9ab7-37ef430696e7": {
+      "feed_name": "The Macro Trading Floor",
+      "implications": "The core signal for a repo/rates trader is the Fed-hawkish-surprise thesis (dot plot of 3-4 hikes, January-hike risk) and the explicit framing of AI capex ($800bn debt/equity-funded, ~4% of GDP) as a private-credit absorption problem that could pressure earnings and credit spreads if financial conditions tighten further \u2014 worth tracking FOMC outcome and AI-related issuance/spread reaction, but the FX positioning and crypto content itself is not directly actionable for financing/collateral books.",
+      "key_claims": [
+        "Donnelly: dollar momentum reads 7-8/10 across major pairs while speculative positioning sits only -3 to +3, an unusually wide divergence",
+        "Peccatiello: the January FOMC meeting alone is priced at just 18-19bp of a hike",
+        "Peccatiello: US unemployment is 4.1%, job-openings-to-unemployed ratio is ~1.1-1.2, core inflation ~130bp above target -- basis for expecting a hawkish dot plot (3-4 hikes, median 3)",
+        "Peccatiello: total AI capex ecosystem funding needed next year is estimated at $1.7 trillion, with ~$800bn debt/equity funded by private markets -- comparable to the US government's net annual issuance and ~4% of GDP, near the dot-com peak's ~5% of GDP",
+        "Peccatiello: EUR/USD could trade to 1.05 if the Fed signals a credible path to a 5% terminal rate",
+        "Donnelly: Bitcoin's 'probability of going to zero' has risen from roughly 2% to about 10% amid post-quantum encryption warnings from the NSA, White House and Cloudflare"
+      ],
+      "kind": "podcast",
+      "one_liner": "FX-focused Fed-policy debate (hawkish FOMC, dollar positioning anomaly) matters mainly for its read on rate-hike odds and a striking data point on how much private credit capacity the AI capex boom is absorbing.",
+      "published": "2026-12-04T15:39:00+00:00",
+      "recap": "Peccatiello and Donnelly debate an unusual divergence Donnelly's AMFX data shows: dollar momentum is very strong (7-8/10 across pairs) while speculative positioning remains flat or even contrarian, rather than aligned with the trend. They attribute this to non-price-sensitive EUR selling (Sanofi's ~$41bn M&A with a \u20ac10bn leg, Yankee bond issuance hedged back into dollars same-day, real-money rebalancing from equity weakness) plus a reflexive dynamic where the Fed talks hawkish, markets tighten financial conditions, the Fed doesn't follow through, and conditions re-loosen in a repeating cycle. Both expect the FOMC to deliver a hawkish surprise next week \u2014 Peccatiello cites a 4.1% unemployment rate, a job-openings-to-unemployed ratio above 1, and core PCE ~130bp above target as justifying a dot plot showing three-to-four hikes for next year, which he thinks could push EUR/USD toward 1.05. Donnelly reassesses his earlier dovish lean (comparing wrongly to 2018-19) and leans toward going long dollars into the FOMC. They discuss a skew-conditioned RSI/options framework from Donnelly's book, used to argue trending dollar pairs (USD/CHF, USD/CAD, AUD) can keep extending despite overbought readings. Separately, they flag that AI capex will require ~$1.7tn next year, with ~$800bn debt/equity funded by private markets \u2014 comparable to US Treasury net issuance and ~4% of GDP (near dot-com-era peak) \u2014 warning this could pressure earnings if financial conditions tighten. They close discussing Bitcoin's selloff on post-quantum encryption fears (NSA/White House/Cloudflare warnings), framing it as a rising 'probability of zero' event distinct from risk-asset correlation.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "FOMC",
+        "rates",
+        "dollar",
+        "FX positioning",
+        "AI capex",
+        "credit issuance",
+        "crypto",
+        "quantum risk"
+      ],
+      "terms": [
+        "FCI -- Financial Conditions Index, a composite gauge of how loose or tight borrowing/market conditions are",
+        "PCE -- Personal Consumption Expenditures price index, the Fed's preferred inflation gauge",
+        "RSI -- Relative Strength Index, a momentum oscillator used in technical analysis",
+        "dot plot -- the Fed's published chart of individual policymakers' interest-rate projections"
+      ],
+      "tier": "macro",
+      "title": "What If The Fed Is Very Hawkish Next Week?",
+      "url": "https://traffic.megaphone.fm/ALFINVESTMENTSTRATEGYBV4036661292.mp3",
+      "watch": [
+        "Outcome of next week's FOMC: dot plot hike count, Waller's tone, any January-hike signal",
+        "Reaction in credit spreads/issuance appetite if AI-related debt/equity funding ($800bn) faces demand stress",
+        "Whether equity drawdown (growth-scare threshold, e.g. ~8-10%) forces the Fed to walk back hawkishness"
       ]
     },
     "e426b829-e22f-4759-b9cc-b4d70116d973": {

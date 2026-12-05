@@ -44,6 +44,49 @@
         "FOMC decision next week (Gundlach expects 25bp, not 50bp) and subsequent headline CPI prints",
         "Further BDC/private-credit NAV marks and CLO-equity ETF performance as a read on private-market return claims"
       ]
+    },
+    "e39a1af4-eff8-11f1-9ab7-37ef430696e7": {
+      "feed_name": "The Macro Trading Floor",
+      "implications": "The core signal for a repo/rates trader is the Fed-hawkish-surprise thesis (dot plot of 3-4 hikes, January-hike risk) and the explicit framing of AI capex ($800bn debt/equity-funded, ~4% of GDP) as a private-credit absorption problem that could pressure earnings and credit spreads if financial conditions tighten further \u2014 worth tracking FOMC outcome and AI-related issuance/spread reaction, but the FX positioning and crypto content itself is not directly actionable for financing/collateral books.",
+      "key_claims": [
+        "Donnelly: dollar momentum reads 7-8/10 across major pairs while speculative positioning sits only -3 to +3, an unusually wide divergence",
+        "Peccatiello: the January FOMC meeting alone is priced at just 18-19bp of a hike",
+        "Peccatiello: US unemployment is 4.1%, job-openings-to-unemployed ratio is ~1.1-1.2, core inflation ~130bp above target -- basis for expecting a hawkish dot plot (3-4 hikes, median 3)",
+        "Peccatiello: total AI capex ecosystem funding needed next year is estimated at $1.7 trillion, with ~$800bn debt/equity funded by private markets -- comparable to the US government's net annual issuance and ~4% of GDP, near the dot-com peak's ~5% of GDP",
+        "Peccatiello: EUR/USD could trade to 1.05 if the Fed signals a credible path to a 5% terminal rate",
+        "Donnelly: Bitcoin's 'probability of going to zero' has risen from roughly 2% to about 10% amid post-quantum encryption warnings from the NSA, White House and Cloudflare"
+      ],
+      "kind": "podcast",
+      "one_liner": "FX-focused Fed-policy debate (hawkish FOMC, dollar positioning anomaly) matters mainly for its read on rate-hike odds and a striking data point on how much private credit capacity the AI capex boom is absorbing.",
+      "published": "2026-12-04T15:39:00+00:00",
+      "recap": "Peccatiello and Donnelly debate an unusual divergence Donnelly's AMFX data shows: dollar momentum is very strong (7-8/10 across pairs) while speculative positioning remains flat or even contrarian, rather than aligned with the trend. They attribute this to non-price-sensitive EUR selling (Sanofi's ~$41bn M&A with a \u20ac10bn leg, Yankee bond issuance hedged back into dollars same-day, real-money rebalancing from equity weakness) plus a reflexive dynamic where the Fed talks hawkish, markets tighten financial conditions, the Fed doesn't follow through, and conditions re-loosen in a repeating cycle. Both expect the FOMC to deliver a hawkish surprise next week \u2014 Peccatiello cites a 4.1% unemployment rate, a job-openings-to-unemployed ratio above 1, and core PCE ~130bp above target as justifying a dot plot showing three-to-four hikes for next year, which he thinks could push EUR/USD toward 1.05. Donnelly reassesses his earlier dovish lean (comparing wrongly to 2018-19) and leans toward going long dollars into the FOMC. They discuss a skew-conditioned RSI/options framework from Donnelly's book, used to argue trending dollar pairs (USD/CHF, USD/CAD, AUD) can keep extending despite overbought readings. Separately, they flag that AI capex will require ~$1.7tn next year, with ~$800bn debt/equity funded by private markets \u2014 comparable to US Treasury net issuance and ~4% of GDP (near dot-com-era peak) \u2014 warning this could pressure earnings if financial conditions tighten. They close discussing Bitcoin's selloff on post-quantum encryption fears (NSA/White House/Cloudflare warnings), framing it as a rising 'probability of zero' event distinct from risk-asset correlation.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "FOMC",
+        "rates",
+        "dollar",
+        "FX positioning",
+        "AI capex",
+        "credit issuance",
+        "crypto",
+        "quantum risk"
+      ],
+      "terms": [
+        "FCI -- Financial Conditions Index, a composite gauge of how loose or tight borrowing/market conditions are",
+        "PCE -- Personal Consumption Expenditures price index, the Fed's preferred inflation gauge",
+        "RSI -- Relative Strength Index, a momentum oscillator used in technical analysis",
+        "dot plot -- the Fed's published chart of individual policymakers' interest-rate projections"
+      ],
+      "tier": "macro",
+      "title": "What If The Fed Is Very Hawkish Next Week?",
+      "url": "https://traffic.megaphone.fm/ALFINVESTMENTSTRATEGYBV4036661292.mp3",
+      "watch": [
+        "Outcome of next week's FOMC: dot plot hike count, Waller's tone, any January-hike signal",
+        "Reaction in credit spreads/issuance appetite if AI-related debt/equity funding ($800bn) faces demand stress",
+        "Whether equity drawdown (growth-scare threshold, e.g. ~8-10%) forces the Fed to walk back hawkishness"
+      ]
     }
   }
 }
