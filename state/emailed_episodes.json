@@ -9183,6 +9183,54 @@
       "title": "UGO13: How Much Longer Can AI Carry the Market ft. Christian Mueller-Glissmann",
       "url": "https://episodes.captivate.fm/episode/f7ca5200-c3c9-4a47-b986-756cf8db9024.mp3"
     },
+    "fa40e5e5-1e9d-43c3-84e5-d96bd3785043": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "The Ginnie Mae servicer-advance mechanics, the ~700bp refinancing gap on COVID-era multifamily paper, and the flagged growth in bank lending to NBFIs/private credit funds are the pieces most relevant to a credit/rates book \u2014 worth watching for spread widening in agency MBS servicing names and in bank exposure to non-bank lenders; the gold and home-sales-volume commentary is background, not actionable for this desk.",
+      "key_claims": [
+        "United Fidelity Bank Corp charged off about 10% of total loans before being sold to First Citizens Bank (Whalen)",
+        "Loans priced with ~2% coupons during COVID versus deposits now costing the bank close to 4% (Whalen)",
+        "2% coupon Ginnie Mae securities were trading in the mid-70s at time of recording (Whalen)",
+        "The 7-year part of the yield curve has moved roughly 700 basis points since the COVID-era lows (Whalen)",
+        "Bank-owned multifamily exposure is roughly $500 billion, with another $2 trillion of multifamily backed by HUD/Fannie Mae/Freddie Mac (Whalen)",
+        "On a ~$3 trillion Ginnie Mae book with 5% serious delinquency, servicers must advance roughly $9 billion per month to MBS investors (Whalen)",
+        "U.S. national debt is $40.92 trillion, with $9 trillion of T-bills to roll next year (Whalen, citing Adam Josephson)",
+        "Refinance share of mortgage volume is about 30% currently and could fall to around 20% next year (Whalen)",
+        "Bank balance sheets are increasingly growing exposure to non-bank financial institutions/private equity funds, which Whalen flags as a credit risk to watch"
+      ],
+      "kind": "podcast",
+      "one_liner": "Chris Whalen frames the Black Friday seizure of United Fidelity Bank Corp as proof that multifamily CRE is 'the new subprime,' and ties it directly to rate-reset risk, Ginnie Mae servicer-advance strain, and rising NBFI exposure on bank balance sheets ahead of next week's FOMC.",
+      "published": "2026-12-05T11:00:00+00:00",
+      "recap": "Chris Whalen and Julia discuss the OCC's surprise Black Friday seizure of United Fidelity Bank Corp, sold to First Citizens, after the bank charged off roughly 10% of its loans tied to an affiliated low-income multifamily developer. The loans carried HUD guarantees (low credit risk) but were priced near 2% coupons during COVID, while the bank was paying close to 4% on deposits \u2014 an inverted economics problem, not a credit one. Whalen argues this illustrates a broader structural problem: multifamily real estate, especially in politically 'progressive' Northeast markets like New York, cannot reprice rents to offset inflation, leaving landlords squeezed between fixed income and rising costs. He cites a roughly 700bp move in the seven-year part of the curve since 2021 as an unbridgeable refinancing gap, noting Ginnie Mae 2% coupons now trade in the mid-70s. He estimates $500bn of bank-owned multifamily exposure plus $2 trillion backed by HUD/Fannie/Freddie, and flags that Ginnie Mae servicers must advance roughly $9bn/month on delinquent government-guaranteed MBS, a strain that could worsen with lower refinance volumes. He also highlights bank balance-sheet growth concentrated in loans to non-bank financial institutions/private equity funds as a credit risk to watch, and previews the FOMC meeting next week under Fed Chair Kevin Warsh, warning the Fed risks repeating Powell's 2018 pivot if it ignores fiscal/duration stress. Side discussion covers gold (near $3,750, called a buying opportunity, Gundlach's rebalancing rule cited) and declining mortgage/refinance transaction volumes into 2027.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "bank failure",
+        "multifamily/CRE",
+        "Ginnie Mae",
+        "Fed/FOMC",
+        "credit",
+        "mortgage finance",
+        "NBFI/private credit",
+        "gold"
+      ],
+      "terms": [
+        "OCC -- Office of the Comptroller of the Currency, the federal bank regulator that seized United Fidelity Bank Corp",
+        "HUD -- U.S. Department of Housing and Urban Development, which guarantees certain multifamily/low-income housing loans",
+        "FDIC -- Federal Deposit Insurance Corporation, which still owns multifamily real estate seized from the failed Signature Bank",
+        "FOMC -- Federal Open Market Committee, the Fed body setting the policy rate",
+        "Ginnie Mae -- Government National Mortgage Association, which guarantees MBS backed by FHA/VA/HUD loans"
+      ],
+      "tier": "broad",
+      "title": "#441 Chris Whalen: Multifamily Is the New Subprime, Where the 10-Year Breaks Things & Gold Near a Bottom",
+      "url": "https://traffic.megaphone.fm/APO4233326708.mp3",
+      "watch": [
+        "Further regional bank failures tied to COVID-era fixed-rate multifamily/CRE loans with large deposit-cost mismatches",
+        "FOMC decision and Kevin Warsh's commentary on fiscal vs. monetary drivers of inflation",
+        "Ginnie Mae servicer advance volumes and delinquency trends on the ~$3T book",
+        "Bank balance-sheet growth in lending to non-bank financial institutions/private equity funds",
+        "$9 trillion in T-bill rollovers in the coming year and any weak Treasury auction results"
+      ]
+    },
     "fa6e0db8-e2d7-4bc3-a2be-8c13a0ed73f7": {
       "feed_name": "Top Traders Unplugged",
       "kind": "podcast",
