@@ -2726,6 +2726,88 @@
         "Use of unrestricted-subsidiary drop-downs and partial exchange offers as negotiating tactics in upcoming leveraged loan maturities"
       ]
     },
+    "524f3f04-f0ff-11f1-bb8e-835a1f913c67": {
+      "feed_name": "Monetary Matters",
+      "implications": "Background, not actionable for the reader's repo/rates/credit book; the one point with tangential relevance is the recurring discussion of how GPU/data-center capacity gets financed (IG-client requirements, long-dated reserve contracts needed to secure debt, counterparty risk in bilateral deals versus margined futures), which maps loosely onto the private-credit/ABS financing of AI infrastructure the reader may see show up in structured credit flow.",
+      "key_claims": [
+        "Carmen Lee: Asia on-demand GPU rental prices trade 10-15% below US prices currently, a regional not global phenomenon",
+        "Lee: Silicon Data's global normalized rental price index has not declined and in some cases risen",
+        "Lee: Compute Exchange's first double-sided GPU auction cleared B200 at $5/GPU/hour and B300 at $6.50/GPU/hour for one-year contracts starting April 1, 2027, with 20% down payment and 70+ registered bidders",
+        "Lee: closed-source LLM token prices are roughly 7-8x more expensive than open-source token prices, versus a 2-3x pricing gap between hyperscaler and neocloud GPU rental rates",
+        "Lee: open-source model token costs are roughly flat versus a year ago (~33 cents/million tokens) while closed-source token costs are about 84% higher than a year ago despite a recent pullback"
+      ],
+      "kind": "podcast",
+      "one_liner": "A deep dive into GPU/compute rental and token pricing markets with scattered financing color (counterparty risk, hedging via futures, neocloud financing) but no direct repo, rates, or credit-market content.",
+      "published": "2026-12-05T22:57:00+00:00",
+      "recap": "Carmen Lee of Silicon Data and Compute Exchange addresses a report that NVIDIA GPU rental rates fell sharply in Southeast Asia, tied to new US export rules restricting Southeast Asian data centers from reselling compute to Chinese clients. She argues the 10-15% regional discount is a localized phenomenon, not a global trend: Silicon Data's globally normalized index shows rental prices steady or rising. She distinguishes one-off bilateral transaction prices (meaningful only to the two counterparties) from liquid, standardized benchmarks. Silicon Data/Compute Exchange just ran the first double-sided GPU auction (B200 at $5/hr, B300 at $6.50/hr, one-year forward contracts starting April 2027, 20% down payment, 70+ KYC'd participants), showing resilient demand. She walks through GPU/token pricing term structure (last year's downward-sloping curve now flattening/contango), financing challenges for Southeast Asian neoclouds versus hyperscalers, counterparty risk versus exchange-margined futures, and the emerging physically-delivered futures market modeled on commodities (airlines hedging fuel as an analogy). She also covers token pricing indices, showing open-source model token costs roughly flat year-over-year while closed-source models remain ~7-8x more expensive, explaining why an aggregate token-price index looks bearish even though closed-model pricing power is intact. She closes with DRAM/HBM-proxy memory price data showing a modest recent pullback after a strong 2026 rally.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "AI-compute",
+        "GPU-pricing",
+        "data-center-financing",
+        "neoclouds",
+        "commodity-markets",
+        "memory-prices"
+      ],
+      "terms": [
+        "SLA -- service level agreement",
+        "KYC/KYB -- know-your-customer / know-your-business verification",
+        "HBM -- high bandwidth memory",
+        "DRAM -- dynamic random access memory"
+      ],
+      "tier": "plumbing",
+      "title": "GPU Prices Continue To Rise, Despite Headwinds From Southeast Asia: The Real Data, with Carmen Li of Silicon Data",
+      "url": "https://traffic.megaphone.fm/EWWMN1043046421.mp3",
+      "watch": [
+        "Whether BIS rules on Southeast Asian resale-to-China compute get finalized and their severity",
+        "Silicon Data's planned move to monthly then weekly GPU auctions starting January, as a forward-curve signal",
+        "Growth of physically-delivered GPU futures and listed contracts (e.g. at CME) as a hedging tool for neocloud financing"
+      ]
+    },
+    "5284d508-a2e7-4e6a-b1b4-cf7badc973b4": {
+      "feed_name": "Eurodollar University",
+      "implications": "If this read is right, a growth-scare/demand-destruction narrative alongside continued near-term Fed hikes supports steepener positioning (long front-end, bearish/defensive on back-end duration) and argues for caution on credit spread tightening tied to AI capex and leveraged-finance exposure, though the 'Fed hikes next week' framing should be checked against actual consensus before acting on it.",
+      "key_claims": [
+        "Host: November payrolls came in at -6k versus consensus of roughly +60k",
+        "Host: October's initial +165k (or +160k) was revised down to roughly +140k; September was revised from ~60k down to near zero",
+        "Host: three of the last five months and five of the last seven months showed negative or near-zero payroll growth",
+        "Host: copper fell roughly 20% from its peak in the recent sell-off",
+        "Host: Christopher Waller reportedly floated a 50bp December hike to push market rates back toward restrictive territory after the October-November bond rally",
+        "Host's forecast: the Fed hikes rates at next week's FOMC meeting despite the weak jobs data, because policy is driven by inflation-forecast uncertainty and R-star uncertainty, not by labor-market data"
+      ],
+      "kind": "podcast",
+      "one_liner": "A rates/macro commentator argues weak November payrolls and a broad commodity sell-off confirm a persistent 'flat-ish' labor market trend, yet he still expects the Fed to hike next week because its decision is driven by inflation-uncertainty hedging (via R-star) rather than actual labor data.",
+      "published": "2026-12-06T00:03:34+00:00",
+      "recap": "The host argues that November's weak payroll report (-6k, with downward revisions to September and October) should not have been a surprise, since commodity markets -- copper, silver, aluminum, iron and steel -- had already sold off sharply ahead of the data, signaling a broad-based growth scare rather than an AI-specific story. He frames the labor market as moving in 'mini cycles': short bursts of hiring driven by tariff frontloading or energy-shock-related inventory stockpiling, which get revised away or paid back, while the underlying trend remains a flat/weak baseline reminiscent of 2025. He ties this to the household survey, noting labor-force participation rises temporarily when hiring picks up and falls back when it doesn't, consistent with a cyclical rather than structural explanation for participation. On Fed policy, he argues the FOMC is not truly data-dependent: because officials are uncertain about both the inflation outlook and the unobservable neutral rate (R-star, per NY Fed/John Williams estimates), they prefer to hike as 'insurance' against being caught underestimating inflation again (as in 2022), as long as the unemployment rate itself still looks benign. He expects a hike next week despite the weak jobs data, framing the steep-front/flat-back yield curve as the market pricing both near-term hikes and medium-term demand destruction. He also warns the AI capital-expenditure boom is a credit story vulnerable to a deteriorating macro backdrop, and closes with promotion for a December 20 webinar and a February conference.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "FOMC",
+        "rates",
+        "payrolls",
+        "R-star",
+        "yield curve",
+        "commodities",
+        "growth scare",
+        "credit cycle"
+      ],
+      "terms": [
+        "R-star -- the theoretical natural/neutral rate of interest at which policy is neither accommodative nor restrictive",
+        "FOMC -- Federal Open Market Committee, the Fed body that sets the policy rate",
+        "JOLTS -- Job Openings and Labor Turnover Survey, a BLS data series tracking hiring, openings and quits"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: U.S. Job Growth Turns Negative, And The Fed Wants To Raise Rates!",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/8a855c0d/13db883a.mp3",
+      "watch": [
+        "December FOMC decision and statement language on labor vs. inflation risk",
+        "Further payroll benchmark revisions",
+        "Copper/silver/industrial metals price action for confirmation or reversal of the growth-scare move",
+        "JOLTS hiring rate and labor force participation in upcoming releases"
+      ]
+    },
     "52b31e33-08b2-4ea7-a5d0-b4b9014b34d9": {
       "feed_name": "Odd Lots",
       "kind": "podcast",

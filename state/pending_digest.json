@@ -45,6 +45,49 @@
         "Further BDC/private-credit NAV marks and CLO-equity ETF performance as a read on private-market return claims"
       ]
     },
+    "5284d508-a2e7-4e6a-b1b4-cf7badc973b4": {
+      "feed_name": "Eurodollar University",
+      "implications": "If this read is right, a growth-scare/demand-destruction narrative alongside continued near-term Fed hikes supports steepener positioning (long front-end, bearish/defensive on back-end duration) and argues for caution on credit spread tightening tied to AI capex and leveraged-finance exposure, though the 'Fed hikes next week' framing should be checked against actual consensus before acting on it.",
+      "key_claims": [
+        "Host: November payrolls came in at -6k versus consensus of roughly +60k",
+        "Host: October's initial +165k (or +160k) was revised down to roughly +140k; September was revised from ~60k down to near zero",
+        "Host: three of the last five months and five of the last seven months showed negative or near-zero payroll growth",
+        "Host: copper fell roughly 20% from its peak in the recent sell-off",
+        "Host: Christopher Waller reportedly floated a 50bp December hike to push market rates back toward restrictive territory after the October-November bond rally",
+        "Host's forecast: the Fed hikes rates at next week's FOMC meeting despite the weak jobs data, because policy is driven by inflation-forecast uncertainty and R-star uncertainty, not by labor-market data"
+      ],
+      "kind": "podcast",
+      "one_liner": "A rates/macro commentator argues weak November payrolls and a broad commodity sell-off confirm a persistent 'flat-ish' labor market trend, yet he still expects the Fed to hike next week because its decision is driven by inflation-uncertainty hedging (via R-star) rather than actual labor data.",
+      "published": "2026-12-06T00:03:34+00:00",
+      "recap": "The host argues that November's weak payroll report (-6k, with downward revisions to September and October) should not have been a surprise, since commodity markets -- copper, silver, aluminum, iron and steel -- had already sold off sharply ahead of the data, signaling a broad-based growth scare rather than an AI-specific story. He frames the labor market as moving in 'mini cycles': short bursts of hiring driven by tariff frontloading or energy-shock-related inventory stockpiling, which get revised away or paid back, while the underlying trend remains a flat/weak baseline reminiscent of 2025. He ties this to the household survey, noting labor-force participation rises temporarily when hiring picks up and falls back when it doesn't, consistent with a cyclical rather than structural explanation for participation. On Fed policy, he argues the FOMC is not truly data-dependent: because officials are uncertain about both the inflation outlook and the unobservable neutral rate (R-star, per NY Fed/John Williams estimates), they prefer to hike as 'insurance' against being caught underestimating inflation again (as in 2022), as long as the unemployment rate itself still looks benign. He expects a hike next week despite the weak jobs data, framing the steep-front/flat-back yield curve as the market pricing both near-term hikes and medium-term demand destruction. He also warns the AI capital-expenditure boom is a credit story vulnerable to a deteriorating macro backdrop, and closes with promotion for a December 20 webinar and a February conference.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "FOMC",
+        "rates",
+        "payrolls",
+        "R-star",
+        "yield curve",
+        "commodities",
+        "growth scare",
+        "credit cycle"
+      ],
+      "terms": [
+        "R-star -- the theoretical natural/neutral rate of interest at which policy is neither accommodative nor restrictive",
+        "FOMC -- Federal Open Market Committee, the Fed body that sets the policy rate",
+        "JOLTS -- Job Openings and Labor Turnover Survey, a BLS data series tracking hiring, openings and quits"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: U.S. Job Growth Turns Negative, And The Fed Wants To Raise Rates!",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/8a855c0d/13db883a.mp3",
+      "watch": [
+        "December FOMC decision and statement language on labor vs. inflation risk",
+        "Further payroll benchmark revisions",
+        "Copper/silver/industrial metals price action for confirmation or reversal of the growth-scare move",
+        "JOLTS hiring rate and labor force participation in upcoming releases"
+      ]
+    },
     "e39a1af4-eff8-11f1-9ab7-37ef430696e7": {
       "feed_name": "The Macro Trading Floor",
       "implications": "The core signal for a repo/rates trader is the Fed-hawkish-surprise thesis (dot plot of 3-4 hikes, January-hike risk) and the explicit framing of AI capex ($800bn debt/equity-funded, ~4% of GDP) as a private-credit absorption problem that could pressure earnings and credit spreads if financial conditions tighten further \u2014 worth tracking FOMC outcome and AI-related issuance/spread reaction, but the FX positioning and crypto content itself is not directly actionable for financing/collateral books.",
