@@ -38,6 +38,54 @@
         "Further growth in STEP-labeled ECP outstanding and any extension of STEP-like eligibility criteria to other short-term instruments",
         "Progress on CP market automation/tokenization (same-day settlement, automated ISIN generation) over the next 2-3 years"
       ]
+    },
+    "marketmatters.podbean.com/e71bc6ab-050f-33b4-870e-eaaec602bfb1": {
+      "feed_name": "Making Sense (J.P. Morgan)",
+      "implications": "The desk should price in continued front-end hiking risk (Fed +75bp, ECB/BOE/BOJ all still tightening) through Q1 2027 with term-premium upside from Treasury supply as the key tail risk to watch into summer; on credit, the ~$450bn hyperscaler issuance wave and the flagged 200bp leveraged-loan/HY default gap argue for staying up-in-quality and monitoring CCC-vs-BB spread divergence as the live signal for whether stress is contained or migrating up the capital structure.",
+      "key_claims": [
+        "Jay Berry: Fed to hike an additional 75bp by end-Q1 2027 before pausing; ECB +50bp and BOE +25bp by end-March 2027; BOJ +100bp through 2027; RBA on hold then cutting in H2 2027",
+        "Jay Berry: 10-year UST to rise to 5.1% by end-Q1 2027, settling near 4.95% by year-end; 10-year Bund to 2.9% end-2027; 10-year JGB to 3.10% by end-2027",
+        "Jay Berry: US Treasury faces a funding gap of ~$2tn over FY27-28 (~$4tn through FY30), raising risk of higher auction sizes and term premium",
+        "Stephen Dulake: ~$450bn of hyperscaler-related debt issuance expected in 2027, up ~50% versus 2026; leveraged loan default rates forecast ~200bp above high-yield bond defaults",
+        "Mislav Matejka: just two companies account for roughly half of consensus 2027 S&P 500 earnings growth",
+        "Mira Chinden: three more Fed hikes expected to push US yield spreads to the widest since the 1980s, supporting the dollar toward 1.05-1.07 EUR/USD",
+        "Joe Lupton: global and US growth expected to step down ~0.5pp in 2027 but remain above potential, with growth drivers rotating from wealth effects/fiscal stimulus to labor income"
+      ],
+      "kind": "podcast",
+      "one_liner": "JPMorgan's 2027 year-ahead roundtable sets a house view of continued Fed/ECB/BOE/BOJ hiking into Q1, a Treasury supply/term-premium risk building for H2, and credit dispersion driven by a 50% jump in hyperscaler bond issuance -- all directly load-bearing for a rates and credit book.",
+      "published": "2026-12-07T16:15:39+00:00",
+      "recap": "This JPMorgan Making Sense episode gathers strategists across asset classes for a 2027 outlook. Joe Lupton (economics) frames the year as strong growth, sticky inflation, higher rates, with the growth driver rotating from wealth effects/fiscal support to labor income, which he argues sustains core inflation pressure. Mislav Matejka (equities) sees fresh highs without sole reliance on AI, flagging two companies driving half of consensus 2027 S&P earnings growth as a concentration risk. Jay Berry (rates) expects the Fed to hike another 75bp by end-Q1 2027 before pausing, with ECB +50bp and BOE +25bp by end-March, BOJ +100bp through 2027, and RBA on hold then cutting in H2; he sees 10-year UST rising to 5.1% by end-Q1 before drifting back near 4.95% by year-end, a flatter 2s5s curve, Bunds outperforming (2.9% by end-2027), and JGBs rising to 3.10%. He flags Treasury's ~$2tn FY27-28 funding gap and possible larger auction sizes next summer as a term-premium risk reminiscent of 2023. Mira Chinden (FX) expects dollar yield exceptionalism to intensify, EUR/USD toward 1.05-1.07. Greg Shearer (commodities) sees oil surplus widening, gold recovering to $4,500 by end-2027, copper toward $11,000/ton. Stephen Dulake (credit) highlights ~$450bn of hyperscaler-related issuance in 2027 (+50% YoY) and forecasts leveraged loan default rates 200bp above high-yield bonds amid software refinancing stress. Saad Siddiqui (EM) and Fabio Bassi (cross-asset) round out with EM and credit/rates-as-stress-gauges framing.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "rates",
+        "central banks",
+        "credit spreads",
+        "hyperscaler issuance",
+        "leveraged loans",
+        "Treasury supply",
+        "term premium",
+        "FX",
+        "EM",
+        "year-ahead outlook"
+      ],
+      "terms": [
+        "PCE -- Personal Consumption Expenditures price index, the Fed's preferred inflation gauge",
+        "JGB -- Japanese Government Bond",
+        "CCC/BB -- high-yield credit rating tiers (CCC lowest quality, BB highest within high yield)",
+        "2s5s curve -- the yield spread between 2-year and 5-year government bonds"
+      ],
+      "tier": "quant",
+      "title": "2027 market outlook: Resilient markets, evolving risks",
+      "url": "https://mcdn.podbean.com/mf/web/9re636hf3wdrkcg2/MS_Global_Research_Outlook_Finalags7c.mp3",
+      "watch": [
+        "Fed commentary on pace of further hikes and any discussion of a higher terminal rate",
+        "US Treasury forward guidance on auction size increases expected next summer",
+        "Hyperscaler/AI capex bond issuance cadence and software refinancing discussions building into 2028",
+        "CCC vs BB (and IG) spread divergence as a gauge of whether credit stress stays contained to weak borrowers",
+        "BOJ pace of normalization (100bp projected through 2027) and JGB yield levels"
+      ]
     }
   }
 }
