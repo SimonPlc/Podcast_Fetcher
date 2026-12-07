@@ -18,6 +18,9 @@
     "0f8a91e8cc724aeafa44ebeed45a3559d5e09d49d25679c4bed3baf6419939db": {
       "feed_name": "NY Fed Liberty Street Economics"
     },
+    "105285780b98b831f5d75097ed64df96826df0cf7b2b27f5f922492c799c7f0d": {
+      "feed_name": "Apollo Academy"
+    },
     "1253b76124d8040fa4c4f0e71600163c0875e94a6b0a3531c3829e951f761494": {
       "feed_name": "Net Interest"
     },
@@ -68,6 +71,9 @@
     },
     "38f0b8d886587d0a73b7b116dc940be9b90a6b4cf0b8dfacd009e621326a8f4c": {
       "feed_name": "BoE Bank Underground"
+    },
+    "3a0299fa11b72075493e2a505adf7e68f086d43df9694dbbfa19d28f4a6a82f6": {
+      "feed_name": "Apollo Academy"
     },
     "401c37da846d025b5f75d4530cfddecb453f6fdfd43046bd9b4e34b4b51f41ef": {
       "feed_name": "BoE Bank Underground"
@@ -120,6 +126,9 @@
     "6bac1d51c85d4bb2a42bd6a724e8f9337f17c3394a466578af312076a4b5b4da": {
       "feed_name": "Bank Policy Institute"
     },
+    "72ac136031878df74ccbcf5835ca411dacc0fa35cd2dba912f89bcecb4487d9b": {
+      "feed_name": "Bank Policy Institute"
+    },
     "7551d712f02118401ad52e9636cf9a1b7051bbac6a9e32e9ff915642205c4138": {
       "feed_name": "BoE Bank Underground"
     },
@@ -134,6 +143,9 @@
     },
     "7a9fe599a9f9ff3654e8e322d9d37f6ce4a260b783e6cd06d4e354b29cd5d7ca": {
       "feed_name": "NY Fed Liberty Street Economics"
+    },
+    "7ea6607ab878d99e8811376b473bac63584db4eb8c1717de3f9d6d1e3ec2296e": {
+      "feed_name": "Concoda"
     },
     "801a8f5a967ec2be35e2f47aa0c78f1ea1665a440ac39b039ee58ca989af07d4": {
       "feed_name": "Bank Policy Institute"
@@ -186,6 +198,12 @@
     "a5195facef08570ea462edec1ec0a6b53e80533aa5fd5d1069bbf74ea631a356": {
       "feed_name": "NY Fed Liberty Street Economics"
     },
+    "b4f67b6883ead27d731e7a7ba1e0569715536c5befbb313776f9274816520c7e": {
+      "feed_name": "Net Interest"
+    },
+    "b61a64afab4e3e07fef86d7e611b93f22e7d69dba48f6ea362f4f90f634e4e41": {
+      "feed_name": "Apollo Academy"
+    },
     "b687e1358e7dfdd4e0167a8f6dbe4c0bcc54e59084e918893aa590b02ce157d6": {
       "feed_name": "Bank Policy Institute"
     },
@@ -204,6 +222,9 @@
     "cc22443468f14d407b6a84ecbdb324c81ba1b3e65fe44a2b7496fd2906e8369a": {
       "feed_name": "BoE Bank Underground"
     },
+    "cc431777b51eb714420c15152ebbc857e8a1066fab2ab8a7db466396d82defb9": {
+      "feed_name": "Apollo Academy"
+    },
     "ccf64cc27333a1c0899fd5d33942db8e9d8cd48054c6773d83d386704f3b7ec2": {
       "feed_name": "Bank Policy Institute"
     },
@@ -212,6 +233,9 @@
     },
     "d3bd0742b3da02f3c47d7950674712ffbff3a27a75afafd5a103bbed0ea67a8a": {
       "feed_name": "Bank Policy Institute"
+    },
+    "d6b88cd8403b971c9b1ca2b4a1e30e83c828ad6424c6512da9d62be5e66ccc1a": {
+      "feed_name": "FT Alphaville (Substack)"
     },
     "da3be26cb090e9a1d4bfd871e9a8fd1ccadf994e8095f3ccbd5d16d61c4d1897": {
       "feed_name": "BoE Bank Underground"
