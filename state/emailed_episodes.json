@@ -1132,6 +1132,15 @@
       "title": "Why Investors Are Mispricing China in a G2 World",
       "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/992d604b-06ca-40cb-88b2-af6c016f5aa0/254a0aba-f4b6-40f3-b868-b4c700dfd772/audio.mp3?utm_source=Podcast&in_playlist=75a9f17c-2ff1-42c9-9a27-af6c016fae89"
     },
+    "286e821c-2407-41ff-888c-b51900416d42": {
+      "feed_name": "Odd Lots",
+      "kind": "podcast",
+      "published": "2026-12-07T09:00:00+00:00",
+      "status": "failed",
+      "tier": "plumbing",
+      "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/286e821c-2407-41ff-888c-b51900416d42/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83"
+    },
     "28f60a0d-65a7-4e8f-8814-b4ce00a1a007": {
       "feed_name": "Asia Centric",
       "implications": "Background, not actionable -- this is a private wealth management industry piece about AUM growth, headcount and client asset allocation trends, with no direct read-through to repo/funding markets, rates policy, or credit/structured credit positioning.",
@@ -6202,6 +6211,45 @@
       "title": "Hunting for Value in Mining Stocks Amid Soaring Metals Prices | Freddy Brick | Muddy Waters Capital",
       "url": "https://traffic.megaphone.fm/EWWMN3352251052.mp3",
       "watch": []
+    },
+    "ICMA.podbean.com/19c40bd0-286e-3c44-bbba-11e3f0850fbe": {
+      "feed_name": "ICMA Podcast",
+      "implications": "For an HK-based financing/repo desk, this is mostly structural background rather than a trade catalyst, but it reinforces that STEP-labeled ECP is increasingly the preferred collateral/counterparty class for central-bank liquidity support, and that dealer CP balance sheet capacity (and thus secondary liquidity) still tightens predictably around quarter/year-end and in stress -- a pattern directly analogous to repo/funding desk seasonality the reader already manages.",
+      "key_claims": [
+        "George McKenzie: French NEU CP (new CP) market is about \u20ac345bn outstanding and all of it is STEP-labeled",
+        "George McKenzie: total STEP-labeled market was about \u20ac564bn as of end-August, up from under \u20ac50bn before COVID (an increase of roughly \u20ac200-250bn since COVID)",
+        "George McKenzie: dealers typically hold/trade roughly $250-500mm of secondary CP on their books daily, but reduce willingness to warehouse paper in stress or around reporting period-ends",
+        "Josh Huddleston: CP market access remained open through COVID but only at elevated pricing, while the UK LDI crisis was rates/gilt-specific and did not materially impair UK bank CP issuance",
+        "Geeta Sharma: money market funds entered COVID lockdowns already holding elevated overnight/weekly liquidity, which limited forced selling despite redemption pressure"
+      ],
+      "kind": "podcast",
+      "one_liner": "ICMA panel on commercial paper market plumbing -- primary access, secondary liquidity depth, dealer balance-sheet constraints, crisis behavior, and the STEP label's growing role as a de facto central-bank eligibility filter -- is core money-market background for a funding desk.",
+      "published": "2026-12-07T09:45:40+00:00",
+      "recap": "ICMA's Commercial Paper Committee hosts a roundtable with an issuer (Ferrovie dello Stato's Claudia Pieroni), a bank treasury issuer (Lloyds' Josh Huddleston), a money-market fund investor (BlackRock's Geeta Sharma), and a dealer (Rabobank's George McKenzie) covering CP market plumbing end to end. On primary issuance, panelists agree access is fast and relationship-driven: dealers coach new issuers on pricing, tenor and investor preferences, and execution in size can be done quickly once programs and dealer relationships are established. On secondary markets, CP is largely buy-to-hold -- money market funds manage liquidity via overnight/weekly liquidity ladders rather than active trading -- but a real secondary market exists, negotiated bilaterally rather than on-screen, with George estimating $250-500mm trading daily through dealer books. Post-GFC capital/liquidity rules have made dealers more selective about warehousing CP, especially around quarter/year-end reporting dates, and dealers pull back from holding paper in stress. Looking at COVID and the UK LDI crisis, CP market access held up for issuers but at much higher prices during COVID, with central banks ultimately intervening; LDI stress was gilt/rates-specific and didn't meaningfully impair CP access for UK banks. A key theme is the STEP (Short-Term European Paper) label: ECP registered as STEP grew from under \u20ac50bn pre-COVID to about \u20ac564bn by end-August, because the ECB favors STEP-labeled paper for liquidity support in a future crisis, pushing more issuers to adopt it. Panelists close by flagging the market's continued reliance on voice/chat trading, T+2 settlement, and manual ISIN generation as ripe for automation and eventual tokenization/same-day settlement.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "commercial paper",
+        "money markets",
+        "STEP label",
+        "repo-adjacent funding",
+        "dealer balance sheet",
+        "ECB",
+        "crisis liquidity",
+        "market structure"
+      ],
+      "terms": [
+        "ECP -- Euro Commercial Paper, short-term unsecured debt issued in the European commercial paper market",
+        "STEP -- Short-Term European Paper label, an ICMA-administered quality label for short-term debt programmes used by the ECB to assess eligibility for liquidity operations",
+        "T+2 -- settlement occurring two business days after trade date"
+      ],
+      "tier": "plumbing",
+      "title": "Commercial paper: Liquidity, accessibility and secondary market activity",
+      "url": "https://mcdn.podbean.com/mf/web/d8achcyd4szfs7qx/CP_podcast_4_-_Liquidity_accessibility_and_secondary_market_activity7ks0y.mp3",
+      "watch": [
+        "Further growth in STEP-labeled ECP outstanding and any extension of STEP-like eligibility criteria to other short-term instruments",
+        "Progress on CP market automation/tokenization (same-day settlement, automated ISIN generation) over the next 2-3 years"
+      ]
     },
     "ICMA.podbean.com/21aedf3d-3104-36ad-8011-f5382137f217": {
       "feed_name": "ICMA Podcast",

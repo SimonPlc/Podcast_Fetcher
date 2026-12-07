@@ -1,3 +1,43 @@
 {
-  "queued": {}
+  "queued": {
+    "ICMA.podbean.com/19c40bd0-286e-3c44-bbba-11e3f0850fbe": {
+      "feed_name": "ICMA Podcast",
+      "implications": "For an HK-based financing/repo desk, this is mostly structural background rather than a trade catalyst, but it reinforces that STEP-labeled ECP is increasingly the preferred collateral/counterparty class for central-bank liquidity support, and that dealer CP balance sheet capacity (and thus secondary liquidity) still tightens predictably around quarter/year-end and in stress -- a pattern directly analogous to repo/funding desk seasonality the reader already manages.",
+      "key_claims": [
+        "George McKenzie: French NEU CP (new CP) market is about \u20ac345bn outstanding and all of it is STEP-labeled",
+        "George McKenzie: total STEP-labeled market was about \u20ac564bn as of end-August, up from under \u20ac50bn before COVID (an increase of roughly \u20ac200-250bn since COVID)",
+        "George McKenzie: dealers typically hold/trade roughly $250-500mm of secondary CP on their books daily, but reduce willingness to warehouse paper in stress or around reporting period-ends",
+        "Josh Huddleston: CP market access remained open through COVID but only at elevated pricing, while the UK LDI crisis was rates/gilt-specific and did not materially impair UK bank CP issuance",
+        "Geeta Sharma: money market funds entered COVID lockdowns already holding elevated overnight/weekly liquidity, which limited forced selling despite redemption pressure"
+      ],
+      "kind": "podcast",
+      "one_liner": "ICMA panel on commercial paper market plumbing -- primary access, secondary liquidity depth, dealer balance-sheet constraints, crisis behavior, and the STEP label's growing role as a de facto central-bank eligibility filter -- is core money-market background for a funding desk.",
+      "published": "2026-12-07T09:45:40+00:00",
+      "recap": "ICMA's Commercial Paper Committee hosts a roundtable with an issuer (Ferrovie dello Stato's Claudia Pieroni), a bank treasury issuer (Lloyds' Josh Huddleston), a money-market fund investor (BlackRock's Geeta Sharma), and a dealer (Rabobank's George McKenzie) covering CP market plumbing end to end. On primary issuance, panelists agree access is fast and relationship-driven: dealers coach new issuers on pricing, tenor and investor preferences, and execution in size can be done quickly once programs and dealer relationships are established. On secondary markets, CP is largely buy-to-hold -- money market funds manage liquidity via overnight/weekly liquidity ladders rather than active trading -- but a real secondary market exists, negotiated bilaterally rather than on-screen, with George estimating $250-500mm trading daily through dealer books. Post-GFC capital/liquidity rules have made dealers more selective about warehousing CP, especially around quarter/year-end reporting dates, and dealers pull back from holding paper in stress. Looking at COVID and the UK LDI crisis, CP market access held up for issuers but at much higher prices during COVID, with central banks ultimately intervening; LDI stress was gilt/rates-specific and didn't meaningfully impair CP access for UK banks. A key theme is the STEP (Short-Term European Paper) label: ECP registered as STEP grew from under \u20ac50bn pre-COVID to about \u20ac564bn by end-August, because the ECB favors STEP-labeled paper for liquidity support in a future crisis, pushing more issuers to adopt it. Panelists close by flagging the market's continued reliance on voice/chat trading, T+2 settlement, and manual ISIN generation as ripe for automation and eventual tokenization/same-day settlement.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "commercial paper",
+        "money markets",
+        "STEP label",
+        "repo-adjacent funding",
+        "dealer balance sheet",
+        "ECB",
+        "crisis liquidity",
+        "market structure"
+      ],
+      "terms": [
+        "ECP -- Euro Commercial Paper, short-term unsecured debt issued in the European commercial paper market",
+        "STEP -- Short-Term European Paper label, an ICMA-administered quality label for short-term debt programmes used by the ECB to assess eligibility for liquidity operations",
+        "T+2 -- settlement occurring two business days after trade date"
+      ],
+      "tier": "plumbing",
+      "title": "Commercial paper: Liquidity, accessibility and secondary market activity",
+      "url": "https://mcdn.podbean.com/mf/web/d8achcyd4szfs7qx/CP_podcast_4_-_Liquidity_accessibility_and_secondary_market_activity7ks0y.mp3",
+      "watch": [
+        "Further growth in STEP-labeled ECP outstanding and any extension of STEP-like eligibility criteria to other short-term instruments",
+        "Progress on CP market automation/tokenization (same-day settlement, automated ISIN generation) over the next 2-3 years"
+      ]
+    }
+  }
 }
