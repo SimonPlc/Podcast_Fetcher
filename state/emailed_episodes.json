@@ -2735,6 +2735,48 @@
         "Use of unrestricted-subsidiary drop-downs and partial exchange offers as negotiating tactics in upcoming leveraged loan maturities"
       ]
     },
+    "5204b5e2-1e18-4cc2-bab6-51290df78117": {
+      "feed_name": "Cloud 9fin",
+      "implications": "This is a specialized ABS/structured-credit read-through rather than a rates or repo catalyst: the B-tranche subordination and higher A-tranche leverage mean any lessee stress from sustained high fuel costs would show up quickly as secondary spread widening on aircraft ABS B's, a signal worth tracking if held or offered as collateral, but otherwise background for a repo/rates-focused book.",
+      "key_claims": [
+        "Wallach: 2026 aircraft ABS issuance was the largest on record year-to-date, over $13bn across 15-16 new issues, mostly before September",
+        "Wallach: new-issue pricing has held around +150 on Class A and +220 on Class B, with secondary A spreads ticking up about 10bps this week to the 155-160 range",
+        "Wallach: the five-year Treasury yield, which aircraft ABS deals are priced off, rose roughly 100bps during the year, barely moving until August-September, and this (not oil) drove the issuance slowdown",
+        "Wallach: lessee fuel costs have risen from roughly 15-20% to as much as 25-30% of overall cost structure",
+        "Wallach: Class A LTVs on new deals have risen to 72-73% from a prior 65% as B tranches became fully subordinated rather than interest-only",
+        "Wallach: some FTAI-type deals on older (15-year average age) portfolios shortened Class A amortization to about 9-9.5 years from the traditional 12-year straight line",
+        "Evans: Bain Capital holds close to $12bn of aircraft hard assets across platforms including Griffin, Atlas Air's Titan, and JetBank, and retained all residual equity in the Griffin/Vastra Trust securitization",
+        "Evans: the oil price spike was the final push but not the root cause of Spirit Airlines' collapse"
+      ],
+      "kind": "podcast",
+      "one_liner": "Aircraft ABS issuance slowed in H2 2026 on higher rates (not oil), and a structural shift to fully-subordinated B tranches plus higher Class A leverage reshapes risk in this structured-credit niche.",
+      "published": "2026-12-08T21:07:59+00:00",
+      "recap": "9fin's Harrison Connery speaks with Evan Wallach (Global Air Finance Services) and Matt Evans (Bain Capital partner) about the 2026 aircraft ABS market. Issuance was robust at over $13bn across 15-16 deals, concentrated before September, before rising five-year Treasury yields (up roughly 100bps) caused issuers to pause as lease cashflows, fixed roughly a year earlier, no longer matched the new funding cost. New-issue spreads held around +150 on Class A and +220 on Class B, with secondary ticking up about 10bps this week to 155-160 on the A's. Wallach argues the slowdown was a rates story, not an oil story, since Treasury yields barely moved until August-September despite the Middle East conflict pushing lessee fuel costs from roughly 15-20% to 25-30% of cost structure. Evans notes airlines (ex-Spirit, whose collapse he says was accelerated rather than caused by the fuel spike) have absorbed the fuel shock well via hedging and fare increases, aided by a resilient US consumer. Both flag a key structural innovation: Class B tranches are now fully subordinated (sequential pay) rather than receiving interest-only during stress as in COVID, letting issuers push Class A leverage to 72-73% LTV from a prior 65%, lowering overall cost but concentrating shortfall risk in the B's. Some deals also shortened Class A amortization to 9-9.5 years to match older fleet age, and one Griffin deal lets B's get paid faster once A's are satisfied. Sponsors are increasingly retaining equity/residual rather than selling to retail, which both speakers read as a confidence signal, underpinned by a structural aircraft supply shortage.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "ABS",
+        "aviation finance",
+        "structured credit",
+        "securitization",
+        "rates",
+        "credit spreads"
+      ],
+      "terms": [
+        "ABS -- asset-backed security, a bond backed by a pool of cash-flow-generating assets (here, aircraft leases)",
+        "LTV -- loan-to-value, the ratio of debt tranche size to the value of the underlying collateral",
+        "IO -- interest-only, a payment structure where a tranche receives interest but no principal for a period"
+      ],
+      "tier": "credit",
+      "title": "Subprime Time \u2014 Is macro turbulence finally starting to shake Airline ABS issuance?",
+      "url": "https://media.transistor.fm/5b5b74f9/a4ff6205.mp3",
+      "watch": [
+        "Whether 5yr Treasury yields stabilize enough to revive aircraft ABS new issuance into 2027",
+        "Secondary spread widening on Class B aircraft ABS tranches as an early indicator of lessee cashflow stress",
+        "Oil price trajectory tied to the Middle East conflict and its feed-through to lessee cost structures",
+        "Large lessors selling portfolio blocks to new entrants, a flagged 2027 theme"
+      ]
+    },
     "524f3f04-f0ff-11f1-bb8e-835a1f913c67": {
       "feed_name": "Monetary Matters",
       "implications": "Background, not actionable for the reader's repo/rates/credit book; the one point with tangential relevance is the recurring discussion of how GPU/data-center capacity gets financed (IG-client requirements, long-dated reserve contracts needed to secure debt, counterparty risk in bilateral deals versus margined futures), which maps loosely onto the private-credit/ABS financing of AI infrastructure the reader may see show up in structured credit flow.",
@@ -4733,6 +4775,36 @@
       "tier": "asia",
       "title": "Global commodities and the outlook Down Under",
       "url": "https://sphinx.acast.com/p/open/s/64db93c01796c400110e0ce3/e/6b12675bc67dfb838060d20e/media.mp3"
+    },
+    "6b186c81d4f11e3b9bcbb66b": {
+      "feed_name": "Unhedged",
+      "implications": "Background, not actionable -- this is equity/tech-sector commentary (Nvidia governance, AI trade valuation) with no direct read-through to repo, funding, credit, or rates markets; at most a tangential macro-risk-sentiment data point for cross-asset awareness.",
+      "key_claims": [
+        "Nvidia's reinstatement of Jensen Huang added nearly $1tn to its market cap, per the hosts, before shares fell back to post-scandal lows",
+        "Nvidia disclosed 'material weaknesses' in internal controls but stated these did not result in misstatement of previously issued financial statements",
+        "A Deutsche Bank study (Jim Reed's team, with Luke Templeman) found equities closest to past general-purpose technologies historically outperformed for about five years before benefits diffused to the broader economy; the current AI equity cycle, dated from ChatGPT's 2022 launch, is already about four years in"
+      ],
+      "kind": "podcast",
+      "one_liner": "A lighthearted FT Unhedged discussion of Nvidia's governance mess, Jensen Huang's congressional testimony, and whether the AI trade is in its late innings -- pure equity/tech commentary with no repo, funding, or credit angle.",
+      "published": "2026-12-08T21:00:00+00:00",
+      "recap": "Hosts Katie Martin and Robert Armstrong cover Nvidia's turbulent week: after CEO Jensen Huang was reinstated (briefly adding ~$1tn to Nvidia's market cap on the premise Trump had deemed the company too big to fail), Huang gave evasive congressional testimony about chip sales to Megaspeed, the firm linked to an alleged Chinese spy, at one point misnaming an internal 'China sales team.' Days later Nvidia disclosed 'material weaknesses' in internal controls, saying past financials weren't misstated but future filings could be at risk -- knocking the stock back to its post-scandal lows. The hosts argue markets aren't buying the dip despite a low P/E because (1) a bifurcated US-China world shrinks Nvidia's addressable chip market, and (2) a Deutsche Bank (Jim Reed's team) study found equities tied to prior 'general purpose technologies' (PCs, internet, mobile) typically outperform for only about five years after emergence -- and the AI/ChatGPT era is already four years in, suggesting the AI equity outperformance cycle may be maturing. They also touch on AI-driven cybersecurity/decryption risk as a hidden cost to companies, and note gold's rally partly reflects a 'you can't hack a bar of gold' narrative. Ends with a lighthearted 'Long Short' segment on teen jobs and 'walk maxing.'",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "equities",
+        "Nvidia",
+        "AI-trade",
+        "corporate-governance",
+        "gold"
+      ],
+      "terms": [],
+      "tier": "credit",
+      "title": "Market Huangst",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b186c81d4f11e3b9bcbb66b/media.mp3",
+      "watch": [
+        "Nvidia's delayed regulatory filings and whether material weaknesses are resolved",
+        "Further US restrictions on chip exports to China and impact on AI-linked equity valuations"
+      ]
     },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
