@@ -7359,6 +7359,48 @@
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/bb74684d-fcbe-4c36-9779-b5070115b930/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
       "watch": []
     },
+    "bb8da98c-93b4-4ee6-bfb4-f945e0ccec4a": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "Background mostly, but the one actionable thread for a repo/credit trader is the emerging off-balance-sheet AI financing structure (SpaceX 'Saturn' ABS, SPV issuance to avoid balance-sheet debt) and the signal that IG-labeled AI-linked ABS is pricing like high yield (8-handle) -- worth tracking as a potential source of basis/spread dislocation and underwriting scrutiny in structured credit over the next 6-9 months.",
+      "key_claims": [
+        "Sherman: DoubleLine has begun buying some SpaceX bonds and 'neocloud' debt, but only in small size and at distressed dollar prices (around 70-80)",
+        "Sherman: The SpaceX 'Saturn' ABS deal to finance Nvidia chip purchases was a $40bn SPV issuance that priced with an 8-handle yield despite being marketed/rated as investment grade",
+        "Sherman: The 2s10s Treasury spread is about 22 basis points, which he views as too flat to justify extending duration",
+        "Sherman: Estimates for AI/data-center capex next year range from $1.1 trillion to $1.5 trillion, aggregating to $4-5 trillion over three years",
+        "Sherman: The two-year Treasury is trading about 80 basis points ahead of (below) current Fed policy, signaling the market wants the Fed to cut/ease less or cut more depending on framing -- used by Sherman as evidence the bond market is pushing the Fed to act",
+        "Sherman: Tech now makes up about 35% of the S&P 500, the highest sector concentration on record"
+      ],
+      "kind": "podcast",
+      "one_liner": "A broad macro conversation about AI-capex-driven resilience, Fed policy, and equity concentration, with only a brief but notable aside on AI-related ABS issuance and credit underwriting risk.",
+      "published": "2026-12-08T11:00:00+00:00",
+      "recap": "Jeff Sherman, Deputy CIO of DoubleLine, argues the US economy has stayed resilient despite tariff shocks and the Iran conflict, largely because of leftover 2020-21 liquidity, intergenerational wealth transfers, and an AI/data-center capex boom that is too large and ROI-driven to be stopped by rate hikes. He expects the Fed to hike 25bp at the upcoming FOMC (not 50), arguing the Fed should already have unwound last year's 'risk management' cuts given a still-tight labor market (strong JOLTS print) and sticky inflation, while noting Fed governor Kevin Warsh faces political pressure to go slow. On credit, Sherman flags that hyperscaler/AI debt issuance has widened spreads in tech, petrochemicals, and telecom without broader contagion, and highlights a $40bn SpaceX ABS deal ('Saturn') used to finance Nvidia chip purchases off-balance-sheet, priced with an 8-handle yield despite an IG-type rating \u2014 a sign credit underwriting is becoming more skeptical of off-balance-sheet AI financing structures. DoubleLine has begun selectively buying some AI-linked debt (SpaceX bonds, some neocloud paper) only at distressed dollar prices (~70-80), explaining that credit investing is about avoiding losers rather than diversification, since bond upside is capped at par. He avoids CMBS tied to data centers due to asset/liability mismatches. On rates, he sees the 10-year potentially testing 5.50% and 30-year 6%, finds the 2s10s curve (22bp) too flat to own, and prefers staying in the belly of the curve given no clear case for near-term rate cuts.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "AI capex",
+        "credit",
+        "ABS",
+        "high yield",
+        "duration"
+      ],
+      "terms": [
+        "JOLTS -- Job Openings and Labor Turnover Survey, a US Bureau of Labor Statistics report on job openings, hires, and separations",
+        "ABS -- Asset-Backed Securities, bonds backed by pools of financial assets",
+        "SPV -- Special Purpose Vehicle, a legal entity created to isolate financial risk, often used for off-balance-sheet financing",
+        "CMBS -- Commercial Mortgage-Backed Securities, bonds backed by pools of commercial real estate loans",
+        "IG -- Investment Grade, a credit rating category indicating relatively low default risk"
+      ],
+      "tier": "broad",
+      "title": "#442 Jeff Sherman: A Capex Boom, a Fed That Must Hike & Why DoubleLine Is Now Buying AI Debt It Shunned",
+      "url": "https://traffic.megaphone.fm/APO2285753317.mp3",
+      "watch": [
+        "Further hyperscaler/AI-linked ABS issuance (e.g., SPV deals like 'Saturn') and how they're rated vs. priced",
+        "FOMC decision and Kevin Warsh's forward guidance stance next week",
+        "Whether AI-related spread widening in tech/telecom/petrochemicals spreads into broader credit",
+        "10-year Treasury testing 5.50% and 30-year approaching 6%"
+      ]
+    },
     "bbee8dff-1ad3-4ccd-b707-b4bb00f7df11": {
       "feed_name": "Odd Lots",
       "kind": "podcast",
@@ -10303,6 +10345,15 @@
       "tier": "macro",
       "title": "Inside the European Commission\u2019s record borrowing programme",
       "url": "https://mcdn.podbean.com/mf/web/q7grzgabpnvuw8yj/SG_mixdown.mp3"
+    },
+    "omfif.podbean.com/866b0691-acac-317b-8dad-8b66cdd0159b": {
+      "feed_name": "Invested: The OMFIF Podcast",
+      "kind": "podcast",
+      "published": "2026-12-08T12:32:34+00:00",
+      "status": "failed",
+      "tier": "macro",
+      "title": "The great payments convergence: can banks keep up?",
+      "url": "https://mcdn.podbean.com/mf/web/fhvzapp5z7ciqycd/Finastra_EM_mixdownb3wjc.mp3"
     },
     "omfif.podbean.com/ad798571-0a1a-391a-b86c-91329c80fa9e": {
       "feed_name": "Invested: The OMFIF Podcast",
