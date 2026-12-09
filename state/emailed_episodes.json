@@ -8331,6 +8331,37 @@
       "title": "Jeremy Maletz",
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/ee4336cb-155f-4488-90e0-b1400134e40e/d48864e5-24e3-4186-b8de-b4de00f38870/audio.mp3?utm_source=Podcast&in_playlist=77e6a3a7-290d-4a82-8164-b14001353ef2"
     },
+    "d4ea4454-2a75-467b-b551-b51a017bc5e1": {
+      "feed_name": "Odd Lots",
+      "implications": "Background, not actionable -- this is pure Washington political theater with no repo/funding, rates, or credit angle; worth only peripheral awareness if Nvidia-related congressional action or a government shutdown later moves risk sentiment.",
+      "key_claims": [
+        "Jake Sherman: House Democrats hold 260 seats and Senate Democrats hold 56 seats after the midterms, which he calls one of the most historic congressional elections ever.",
+        "Sherman: government funding under the current deal runs through March 19, 2027.",
+        "Discussed: U.S. added only 6,000 jobs in the latest report, below expectations.",
+        "Sherman: Nvidia disclosed its past internal control statements should no longer be relied upon and it missed an SEC filing deadline, raising a securities-law angle alongside the national-security scrutiny."
+      ],
+      "kind": "podcast",
+      "one_liner": "Political coverage of Jensen Huang's Nvidia congressional hearing, government shutdown risk, and midterm aftermath has no repo, rates, or credit financing content.",
+      "published": "2026-12-09T09:00:00+00:00",
+      "recap": "This Odd Lots episode departs from markets to discuss Washington politics with Jake Sherman of Punchbowl News. The main topic is the viral Senate hearing where Nvidia CEO Jensen Huang faced hostile questioning from both parties, repeatedly saying he could not recall details, particularly around China exposure, export controls, and a $25 million donation to Trump's ballroom project. Sherman argues this is the start of sustained congressional scrutiny of Nvidia, including potential subpoenas of its board, hearings with Secretary of State Rubio and Treasury Secretary Bessent, and even proposals to place the company under Defense Department oversight given its strategic importance. The conversation broadens to the political dynamics following large Democratic midterm gains: a possible government shutdown around a Friday funding deadline tied to the defense authorization and farm bills, tension between Senate and House Republicans, and speculation that Trump could sideline a weakened GOP to cut deals directly with Democratic leaders Schumer and Jeffries on healthcare or infrastructure. They also discuss intra-Democratic tension over how hard to push on ending the Iran war, comparing Schumer/Jeffries to a more cautious establishment facing pressure from a more aggressive base, and touch on investigations into Trump's crypto dealings and ballroom donors. No market pricing, Fed policy, repo, or credit content is discussed.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "politics",
+        "Congress",
+        "Nvidia",
+        "off-topic"
+      ],
+      "terms": [],
+      "tier": "plumbing",
+      "title": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/d4ea4454-2a75-467b-b551-b51a017bc5e1/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": [
+        "December 11 government funding deadline and shutdown risk",
+        "December 17 hearing with Commerce Secretary Howard Lutnick",
+        "Potential subpoena of Nvidia's board and further hearings with Rubio/Bessent"
+      ]
+    },
     "d50c15fb-6c5a-4836-89a2-b4fe0174107c": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable for repo/funding or credit desks -- this is an equity-market-structure and hedge-fund-flows story; the only tangential read-through is a reminder that AI-capex-driven credit/financing stress (neocloud leverage, equity supply from IPOs like Anthropic) could eventually spill into credit spreads worth monitoring, but nothing here touches repo, SOFR/OIS, central bank balance sheets or rates policy directly.",
