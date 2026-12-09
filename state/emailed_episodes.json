@@ -2105,6 +2105,41 @@
       "url": "https://traffic.megaphone.fm/APO8579991428.mp3",
       "watch": []
     },
+    "3fd26334-ef64-11f1-b119-f70b0692a844": {
+      "feed_name": "Goldman Sachs Exchanges",
+      "implications": "Mostly background on equity valuation, M&A cycle dynamics and the financing innovations (high-yield, securitization-style tranching, vendor financing) that have historically funded big capex cycles \u2014 not a direct rates or repo catalyst, but useful context for how AI-related leveraged finance and ABS-style structures could proliferate if hyperscaler financing needs broaden beyond equity and bonds.",
+      "key_claims": [
+        "Ingrassia: AI buildout estimates run $5-7 trillion over five to six years, orchestrated by six or seven large corporations and funded through US capital markets.",
+        "Ingrassia: median 2026 EBITDA estimate revisions are +7% for companies over $200bn market cap versus negative for companies under $20bn.",
+        "Ingrassia: companies whose stock is down more than 20% are roughly twice as likely to be acquired; two-thirds of Russell 2000 constituents are currently more than 20% below their highs.",
+        "Ingrassia: M&A volume was up 40-50% year-over-year at mid-year but is normalizing toward 10-15% growth by year-end due to weak prior-year comparisons.",
+        "Ingrassia: hyperscaler capex now exceeds operating cash flow, with long-term purchase commitments effectively pulling forward future fixed costs to finance current infrastructure buildout."
+      ],
+      "kind": "podcast",
+      "one_liner": "Goldman's M&A co-head Tim Ingrassia and George Lee unpack how the trillions in AI capex are being financed and why multiples are compressing even as earnings beat, with M&A and credit-market parallels but no direct repo/rates content.",
+      "published": "2026-12-09T05:00:00+00:00",
+      "recap": "Goldman Sachs Exchanges hosts George Lee (Global Institute) and Tim Ingrassia (co-chairman, Global M&A) to discuss the AI investment boom's financing dynamics. Ingrassia frames today's $5-7 trillion, multi-year AI buildout as government-scale spending financed by six or seven corporations via US capital markets, comparing it to past inflection points: Drexel Burnham's junk-bond market (financing cash flows without investment-grade ratings), the dot-com telecom buildout (financing stories before revenue), and pre-2008 securitization (slicing sub-investment-grade exposure into investment-grade tranches). He flags that hyperscaler capex now exceeds operating cash flow, and that supplier contracts effectively pull forward future fixed-cost commitments to finance current buildout, raising questions about how long that can continue. Discussion covers how smaller vs. larger companies are weathering macro surprises (median EBITDA estimates up 7% for firms over $200bn market cap, negative for sub-$20bn firms), why multiples are contracting even as earnings beat (market skepticism about terminal-value durability), and how Goldman's five-year cash-flow models expose how much valuation rests on unmodeled years 6-to-infinity. The pair also cover M&A tone: deal volume growth is normalizing after a strong first half, buyers are leaning into price to secure terminal-value optionality, sellers (especially Russell 2000 names down >20% from highs) are more willing to sell, and capital-allocation priorities are shifting from buybacks/dividends toward growth investment.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "AI capex",
+        "capital markets",
+        "M&A",
+        "credit history",
+        "valuation",
+        "hyperscalers",
+        "leveraged finance"
+      ],
+      "terms": [],
+      "tier": "broad",
+      "title": "Why Scale Matters More in an Uncertain Economy",
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9234847782.mp3",
+      "watch": [
+        "Whether hyperscaler/neocloud financing increasingly uses structured/tranched credit (echoing pre-2008 securitization) as capex outpaces operating cash flow",
+        "Further compression in equity multiples for AI-exposed names despite earnings beats, as a sentiment indicator for the broader credit risk premium",
+        "M&A volume normalization and deal financing terms given higher-for-longer rates"
+      ]
+    },
     "40d09bf0-b49c-11f1-bb16-bb11bfb3deb8": {
       "feed_name": "Monetary Matters",
       "implications": "Background, not actionable -- this is a long-only commodity-equity research discussion (gold, oil, uranium, copper miners) with no repo, funding, collateral, central-bank balance-sheet, credit or structured-credit content bearing on the trader's book.",
@@ -3136,6 +3171,53 @@
       "title": "The Nigerian Industrial Behemoth That Could Reshape the African Economy",
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/568c6e3c-2159-45c2-8e4d-b4ad011d7c22/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
       "watch": []
+    },
+    "575a6c3c-b473-44de-b03e-c5a40db3d177": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "For a repo/rates desk: expect a front-end reflecting a shallow, data-dependent hiking path rather than a classic tightening cycle, with the 2s and dot plot likely drifting toward market pricing in December; for credit, the Fed's own financial-stability discussion flags AI-related debt issuance and widening hyperscaler CDS as the thing to monitor for spillover risk, while fiscal-dominance dynamics (debt service now exceeding defense outlays) are a slow-burn tail risk for term premium and long-end supply/demand.",
+      "key_claims": [
+        "Sahm: PCE inflation through October running at 3.8%, core (ex food/energy) at 3.3%",
+        "Sahm: unemployment rate steady around 4.1% but hiring rate unusually low given growth strength",
+        "Sahm: expects the Fed's December dot plot median to show roughly two additional quarter-point hikes for next year",
+        "Sahm: two-year Treasury yield around 4.85% at time of recording, implying markets price more tightening than the Fed has explicitly signaled",
+        "Sahm: household and business leverage remain moderate versus pre-GFC levels, but federal government debt-service costs now exceed annual defense spending",
+        "Sahm: AI infrastructure financing has shifted over the past year from predominantly cash-flow funded to increasing use of debt, some less transparent",
+        "Sahm: CDS spreads on hyperscalers and firms like Oracle have risen notably, which she views as healthy repricing of risk rather than a systemic red flag"
+      ],
+      "kind": "podcast",
+      "one_liner": "Claudia Sahm (ex-Fed, New Century Advisors) lays out why the Fed under new chair Kevin Warsh is doing gradual, risk-management rate hikes against supply-driven inflation, with explicit flags on AI-buildout leverage, hyperscaler CDS widening, and fiscal-dominance risk -- core terrain for a rates/credit desk.",
+      "published": "2026-12-09T05:00:00+00:00",
+      "recap": "Economist Claudia Sahm reviews the US economy heading into the December FOMC meeting under new Fed chair Kevin Warsh. Growth is solid, powered substantially by AI capex and a resilient, wealth-effect-supported consumer, while the labor market is stable but structurally odd: a low-hire, low-fire dynamic with shrinking labor force growth that she flags as a latent fragility -- unemployment could jump quickly if a shock forces layoffs. The problem area is inflation: PCE at 3.8%, core at 3.3%, driven by idiosyncratic supply shocks (Middle East conflict/energy, tariffs, AI-related component demand) rather than demand overheating. She argues the Fed's response is not a classic 300bp hiking cycle but a gradual, risk-management tightening (50bp this year, she expects roughly two more quarter-point hikes signaled in the December dot plot) aimed at preventing inflation expectations from de-anchoring after nearly six years above target. She contrasts this with 2018, where the Fed had more room to pivot because inflation was below target. Warsh's refusal to give forward guidance is creating market/Fed friction and real costs via mispriced market rates. On financial stability, she notes AI infrastructure funding has shifted from cash flow to debt, some of it opaque, and widening CDS spreads on Oracle and hyperscalers reflect appropriate repricing of risk rather than a GFC-style leverage crisis -- household and business leverage remain moderate, unlike government leverage, where debt-service costs now exceed defense spending, raising fiscal-dominance concerns, somewhat checked by Supreme Court limits on removing Fed governors and a Democratic Senate.",
+      "score": 5,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "rate hikes",
+        "inflation",
+        "dot plot",
+        "fiscal dominance",
+        "AI capex",
+        "leverage",
+        "CDS",
+        "labor market",
+        "Fed communication"
+      ],
+      "terms": [
+        "PCE -- Personal Consumption Expenditures price index, the Fed's preferred inflation gauge",
+        "FOMC -- Federal Open Market Committee, the Fed's rate-setting body",
+        "SEP -- Summary of Economic Projections, the Fed's quarterly forecast release including the dot plot",
+        "CDS -- Credit Default Swap, a derivative contract providing protection against a borrower's default"
+      ],
+      "tier": "quant",
+      "title": "GM111: The AI Boom Has an Inflation Problem ft. Claudia Sahm",
+      "url": "https://episodes.captivate.fm/episode/575a6c3c-b473-44de-b03e-c5a40db3d177.mp3",
+      "watch": [
+        "December FOMC dot plot and SEP revisions for 2026 hike path",
+        "Hyperscaler/AI-related CDS spreads (Oracle and peers) for further widening",
+        "Mix of debt vs. cash-flow funding in AI infrastructure buildout",
+        "Fed balance-sheet task force output and any framework changes",
+        "Inflation data over the next 6-9 months to see if supply-driven factors roll off"
+      ]
     },
     "57a9ba9e-73a3-4473-bc4c-ec8bdd0a07f0": {
       "feed_name": "The Julia La Roche Show",
