@@ -10826,6 +10826,49 @@
       "url": "https://mcdn.podbean.com/mf/web/kgqngdkkcyhddtte/GWAI_mixdown.mp3",
       "watch": []
     },
+    "omfif.podbean.com/d59d8777-5fe6-3389-a72f-3b7468eb1875": {
+      "feed_name": "Invested: The OMFIF Podcast",
+      "implications": "Background, not actionable. It supports a view of a steep curve, with a sticky long end and front-end cuts, and of continued reserve-manager demand for short, high-quality paper. The gold swap and lending remarks touch on collateral and financing, but only lightly.",
+      "key_claims": [
+        "Castelli: short-duration government bonds outperformed long-duration bonds in 2026, and long-duration bonds were slightly negative.",
+        "Castelli: long-term yields can stay elevated even if central banks cut later in 2027, driven by inflation uncertainty, term premia, issuance and debt-sustainability concerns.",
+        "Castelli: reserve managers show 'dissatisfaction without displacement', diversifying around a dollar core, and the dollar broadly appreciated in 2026.",
+        "Salman: gold did not hedge broad sell-offs in 2026 because real yields and the dollar rose, and gold swaps are financing that must be reversed.",
+        "Castelli: bonds protect in growth-driven equity sell-offs but offer less protection in inflation or fiscal shocks, as in 2022."
+      ],
+      "kind": "podcast",
+      "one_liner": "A sovereign-asset-manager outlook for 2027 with useful rates and duration views plus reserve-management context, but it is mostly high-level allocation talk with little money-market plumbing.",
+      "published": "2026-12-10T14:44:26+00:00",
+      "recap": "Max Castelli and Philipp Salman of UBS Asset Management review 2026 and look ahead to 2027 from the viewpoint of sovereign investors and reserve managers. Castelli says markets absorbed a lot in 2026: geopolitical conflict, higher oil prices, persistent inflation and a more hawkish rate backdrop than expected. Equities held up on earnings and AI investment, and several non-US markets did well. Short-duration government bonds earned positive carry and outperformed long-duration bonds, which suffered as inflation and fiscal worries pushed yields up. Gold did not cushion broad volatility because real yields rose and the dollar was strong.\n\nThe 2027 base case is slower but resilient global growth, a low recession probability and a late-cycle environment. Castelli argues long-term yields can stay high even if central banks cut later in the year, because the long end reflects inflation uncertainty, term premia, sovereign supply and debt-sustainability confidence rather than policy rates. He therefore favours selective duration. Political risk is flagged, with elections in France, Italy and Poland that could bring volatility to European government bonds.\n\nOn fixed income, income is back, but income and diversification are not the same thing. Bonds hedge growth-driven equity sell-offs but not inflation or fiscal shocks, when stock-bond correlation turns positive, as in 2022. Philipp covers AI productivity, where gains may go to consumers rather than company profits, and EM as a strategic allocation. The dollar view is \"dissatisfaction without displacement\": reserve managers diversify around a dollar core. On gold, they say to separate the core unencumbered holding from any excess that could be swapped, lent or used for call writing. Central banks are also starting to adopt total portfolio approaches.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "duration",
+        "term premia",
+        "reserve managers",
+        "USD",
+        "gold",
+        "EM debt",
+        "sovereign investors",
+        "Europe politics"
+      ],
+      "terms": [
+        "Term premia -- the extra yield investors demand to hold longer-dated bonds instead of rolling short-term ones",
+        "Total portfolio approach -- managing a portfolio against overall risk and return objectives rather than by separate asset-class buckets",
+        "Gold swap -- a transaction that provides temporary currency liquidity against gold without outright sale, effectively secured financing",
+        "Duration -- sensitivity of a bond's price to changes in interest rates"
+      ],
+      "tier": "macro",
+      "title": "The outlook for sovereign investors in 2027",
+      "url": "https://mcdn.podbean.com/mf/web/7auav2uyiqejqt67/UBS_Dec_mixdown6aet8.mp3",
+      "watch": [
+        "Long-end yields and term premia versus front-end cuts later in 2027",
+        "French, Italian and Polish elections and spillovers into European government bond spreads",
+        "Signs of active central-bank dollar selling, as opposed to valuation effects",
+        "Stock-bond correlation under inflation or fiscal shocks"
+      ]
+    },
     "omfif.podbean.com/d68ba1bd-27d7-3c44-8ae0-0fdbe715a26f": {
       "feed_name": "Invested: The OMFIF Podcast",
       "implications": "Background, not actionable for repo/financing desks directly, but the fiscal trajectory (6%-of-GDP deficits, possible 2027 reconciliation stimulus, another debt-ceiling episode, Treasury buybacks used to cap yields) and the flagged risk of further Fed tightening amid sticky 3% inflation are relevant inputs to the rates and UST-supply backdrop that ultimately feeds front-end funding and collateral conditions.",
