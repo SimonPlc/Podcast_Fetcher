@@ -43,6 +43,51 @@
         "Spillover of AI/data-center debt repricing into leveraged loan and CLO markets"
       ]
     },
+    "63a3f12f-d4d0-4d81-ab01-7716da1f0356": {
+      "feed_name": "Eurodollar University",
+      "implications": "Directly bears on the reader's book: a 2yr/5yr inversion and steepening SOFR-futures 'frown' are classic pre-pivot funding signals worth tracking for repo/OIS basis and front-end positioning, and the flagged credit-cycle deterioration (private credit, BDCs) is relevant background for CLO/structured credit risk appetite even though nothing here is an immediate trade trigger.",
+      "key_claims": [
+        "Host: FOMC raised its 2027 dot plot by about 50bp versus September, with a unanimous vote and no dissents",
+        "Host: 2yr Treasury yield fell to about 477bp, down roughly 4-5bp on the day despite the hike",
+        "Host: 5yr Treasury yield fell about 9-10bp on the day, inverting the 2yr/5yr spread",
+        "Host: 2yr/10yr spread narrowed to about 14-15bp, the flattest since late 2024",
+        "Host: term SOFR futures for 2028 contracts rose 10-11bp while September 2027 inverted versus June 2027, implying market pricing of a 2027 Fed pivot to cuts",
+        "Host: WTI crude remains near $80/barrel, cited by the Fed as a reason to keep fighting inflation",
+        "Host: similar curve inversions are appearing in Canada, Australia, and Korean swaps, framing this as a global, not just US, phenomenon"
+      ],
+      "kind": "podcast",
+      "one_liner": "A granular walkthrough of today's FOMC hike and the immediate 2yr/5yr Treasury and term SOFR futures curve inversions shows the market actively betting against the Fed's hawkish dots, straight at the heart of rates/funding positioning.",
+      "published": "2026-12-10T12:00:00+00:00",
+      "recap": "The host covers a Fed Chair Kevin Warsh FOMC meeting that unanimously hiked rates, with the dot plot raised roughly 50bp for 2027 (one dissent-like dot still calling for 2027 cuts) and little change to PCE/CPI projections, which the host reads as an 'insurance' hike rather than a response to genuine inflation data. The Fed's case rests on a resilient official unemployment rate and elevated oil (~$80 WTI); the market's counter-case emphasizes labor-force dropouts and a falling participation rate as evidence of a fragile labor market facing energy-shock demand destruction, not inflation. Market reaction: an initial selloff (2yr up to ~486) reversed sharply, with the 2yr settling near 477 and the 5yr down ~10bp, flipping the 2yr/5yr spread into inversion for the first time in a while and pushing 2yr/10yr down to ~14-15bp, the flattest since late 2024. Term SOFR futures showed the front end (early 2027) pricing a bit more hawkish, but the back end (2028 contracts) rallied 10-11bp, steepening the curve's 'frown' shape \u2014 and September 2027 contracts inverted versus June 2027 \u2014 signaling growing market conviction the Fed will have to pivot to cuts next year. The host frames this as a global pattern (Canada, Australia, Korea curves inverting too) and ties it to deteriorating housing/labor data and a developing credit cycle downturn (private credit, BDCs), previewing a December 20 webinar on possible blow-off-top signals in equities.",
+      "score": 5,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "FOMC",
+        "yield curve inversion",
+        "term SOFR futures",
+        "rates",
+        "dots",
+        "labor market",
+        "credit cycle"
+      ],
+      "terms": [
+        "FOMC -- Federal Open Market Committee, the Fed's rate-setting body",
+        "SOFR -- Secured Overnight Financing Rate, the US repo-based reference rate that replaced LIBOR",
+        "dots/dot plot -- the Fed's Summary of Economic Projections chart showing individual FOMC members' rate forecasts",
+        "PCE deflator -- Personal Consumption Expenditures price index, the Fed's preferred inflation gauge",
+        "SEP -- Summary of Economic Projections, the Fed's quarterly forecast release accompanying the dot plot"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: The Yield Curve Just Inverted\u2026 AGAIN",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/97f53112/44c4b366.mp3",
+      "watch": [
+        "Further 2yr/5yr and 2yr/10yr spread moves after this FOMC",
+        "Term SOFR futures back-end (2027-2028 contracts) for continued steepening of the 'frown'",
+        "Upcoming labor market and housing data for confirmation of the 'fragile labor market' thesis",
+        "Host's December 20 webinar on credit cycle and potential equity blow-off top"
+      ]
+    },
     "8af67390-80a3-44e2-86b8-c845043dcbda": {
       "feed_name": "Eurodollar University",
       "implications": "Background, not actionable, but useful for monitoring credit-cycle stress: a Nvidia vendor-financing wobble or broader risk-off in tech credit could tighten financing conditions and widen spreads across unrelated credit and structured-credit books, and the equity-bond rebalancing feedback loop described is a mechanism worth watching for correlated drawdowns in both asset classes.",

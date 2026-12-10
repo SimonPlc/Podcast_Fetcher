@@ -3345,6 +3345,15 @@
         "Hyperscaler 2027 capex guidance and corporate bond issuance from Google/Meta/etc. to fund AI spend"
       ]
     },
+    "587b26f7-970f-4b72-90db-b51b0142968b": {
+      "feed_name": "Odd Lots",
+      "kind": "podcast",
+      "published": "2026-12-10T09:00:00+00:00",
+      "status": "failed",
+      "tier": "plumbing",
+      "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/587b26f7-970f-4b72-90db-b51b0142968b/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83"
+    },
     "58c23c97-281d-48ad-ae63-93a65631db90": {
       "feed_name": "Eurodollar University",
       "kind": "podcast",
@@ -3972,6 +3981,51 @@
         "Developments from the Fed's balance sheet task force under Kevin Warsh",
         "Any signals the Fed is widening its operating band or reintroducing opportunity cost on reserves",
         "Repo market volatility around TGA rebuilds or RRP drawdown as potential early signs of reserve scarcity returning"
+      ]
+    },
+    "63a3f12f-d4d0-4d81-ab01-7716da1f0356": {
+      "feed_name": "Eurodollar University",
+      "implications": "Directly bears on the reader's book: a 2yr/5yr inversion and steepening SOFR-futures 'frown' are classic pre-pivot funding signals worth tracking for repo/OIS basis and front-end positioning, and the flagged credit-cycle deterioration (private credit, BDCs) is relevant background for CLO/structured credit risk appetite even though nothing here is an immediate trade trigger.",
+      "key_claims": [
+        "Host: FOMC raised its 2027 dot plot by about 50bp versus September, with a unanimous vote and no dissents",
+        "Host: 2yr Treasury yield fell to about 477bp, down roughly 4-5bp on the day despite the hike",
+        "Host: 5yr Treasury yield fell about 9-10bp on the day, inverting the 2yr/5yr spread",
+        "Host: 2yr/10yr spread narrowed to about 14-15bp, the flattest since late 2024",
+        "Host: term SOFR futures for 2028 contracts rose 10-11bp while September 2027 inverted versus June 2027, implying market pricing of a 2027 Fed pivot to cuts",
+        "Host: WTI crude remains near $80/barrel, cited by the Fed as a reason to keep fighting inflation",
+        "Host: similar curve inversions are appearing in Canada, Australia, and Korean swaps, framing this as a global, not just US, phenomenon"
+      ],
+      "kind": "podcast",
+      "one_liner": "A granular walkthrough of today's FOMC hike and the immediate 2yr/5yr Treasury and term SOFR futures curve inversions shows the market actively betting against the Fed's hawkish dots, straight at the heart of rates/funding positioning.",
+      "published": "2026-12-10T12:00:00+00:00",
+      "recap": "The host covers a Fed Chair Kevin Warsh FOMC meeting that unanimously hiked rates, with the dot plot raised roughly 50bp for 2027 (one dissent-like dot still calling for 2027 cuts) and little change to PCE/CPI projections, which the host reads as an 'insurance' hike rather than a response to genuine inflation data. The Fed's case rests on a resilient official unemployment rate and elevated oil (~$80 WTI); the market's counter-case emphasizes labor-force dropouts and a falling participation rate as evidence of a fragile labor market facing energy-shock demand destruction, not inflation. Market reaction: an initial selloff (2yr up to ~486) reversed sharply, with the 2yr settling near 477 and the 5yr down ~10bp, flipping the 2yr/5yr spread into inversion for the first time in a while and pushing 2yr/10yr down to ~14-15bp, the flattest since late 2024. Term SOFR futures showed the front end (early 2027) pricing a bit more hawkish, but the back end (2028 contracts) rallied 10-11bp, steepening the curve's 'frown' shape \u2014 and September 2027 contracts inverted versus June 2027 \u2014 signaling growing market conviction the Fed will have to pivot to cuts next year. The host frames this as a global pattern (Canada, Australia, Korea curves inverting too) and ties it to deteriorating housing/labor data and a developing credit cycle downturn (private credit, BDCs), previewing a December 20 webinar on possible blow-off-top signals in equities.",
+      "score": 5,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "FOMC",
+        "yield curve inversion",
+        "term SOFR futures",
+        "rates",
+        "dots",
+        "labor market",
+        "credit cycle"
+      ],
+      "terms": [
+        "FOMC -- Federal Open Market Committee, the Fed's rate-setting body",
+        "SOFR -- Secured Overnight Financing Rate, the US repo-based reference rate that replaced LIBOR",
+        "dots/dot plot -- the Fed's Summary of Economic Projections chart showing individual FOMC members' rate forecasts",
+        "PCE deflator -- Personal Consumption Expenditures price index, the Fed's preferred inflation gauge",
+        "SEP -- Summary of Economic Projections, the Fed's quarterly forecast release accompanying the dot plot"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: The Yield Curve Just Inverted\u2026 AGAIN",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/97f53112/44c4b366.mp3",
+      "watch": [
+        "Further 2yr/5yr and 2yr/10yr spread moves after this FOMC",
+        "Term SOFR futures back-end (2027-2028 contracts) for continued steepening of the 'frown'",
+        "Upcoming labor market and housing data for confirmation of the 'fragile labor market' thesis",
+        "Host's December 20 webinar on credit cycle and potential equity blow-off top"
       ]
     },
     "64f69dd8-9167-4b6f-9c04-6221f62e7ca2": {
@@ -6447,6 +6501,36 @@
         "PCE and retail sales prints for reversal after the August-September front-loading spike",
         "Diesel/heating oil prices into winter as a consumer cost-squeeze indicator"
       ]
+    },
+    "9a0c3816-f464-11f1-a41e-030d6bcb9ed5": {
+      "feed_name": "Monetary Matters",
+      "implications": "background, not actionable -- this is single-stock equity research across cybersecurity, AI infrastructure, defense, payments and SaaS names with no discussion of repo, funding, collateral, SOFR/OIS, central bank balance sheets, rates policy, or credit/structured credit relevant to a bank financing or repo trading book.",
+      "key_claims": [
+        "Pairness brothers: cyberattacks are up ~50% year-over-year, with ransomware incidents rising even faster, while cybersecurity budgets have grown only ~4-5% annually over the past 4-5 years",
+        "Pairness brothers: Tenable trades at roughly 7x EV/sales and is transitioning from vulnerability scanning to remediation using an Anthropic AI partnership",
+        "Dean Pairness: AI token consumption has risen ~60x over the past two years, to an estimated 13 quadrillion tokens/month across major model providers",
+        "Pairness brothers: US data center GPU installed capacity is ~20GW now, projected to reach 40GW next year and 60GW the year after, versus total US grid capacity of ~4,000 terawatt-hours",
+        "Pairness brothers: Chemring/Thales thesis rests on ammunition/drone inventories depleted to pre-1980 levels (requiring ~100 months of production to rebuild) and NATO defense spending rising from 2% to 5% of GDP",
+        "Pairness brothers: Upwork trades at under 5x cash flow and could be a buyout candidate"
+      ],
+      "kind": "podcast",
+      "one_liner": "A stock-picking discussion of cybersecurity, AI capex, payments fintech, SaaS, defense and home-security equities with no repo, rates, or credit content at all.",
+      "published": "2026-12-10T14:00:00+00:00",
+      "recap": "The Pairness brothers (Pairness Research/Capital) discuss their equity holdings across several themes. On cybersecurity, they argue attack volumes are rising ~50% a year while budgets have only grown 4-5%, creating a structural tailwind for vendors like Tenable (which partners with Anthropic for AI-driven vulnerability remediation), plus incumbents Palo Alto Networks and CrowdStrike, which they consider too expensive to buy. They touch on post-quantum encryption risk as a further budget driver. On the AI capex cycle, they remain bullish, citing Jevons paradox and rising token consumption, and favor power-infrastructure plays Applied Digital and Capstone Green Energy over chip names; they flag bearish views on Nvidia's long-term GPU margin as AMD, Intel, and custom silicon catch up. They also like European defense names Chemring and Thales (ammunition/drone depletion from Ukraine/Iran wars plus NATO spending increases), cross-border payments fintechs Remitly and Wise (seen as structurally better than SWIFT/correspondent banking, serving distinct migrant vs. B2B customer segments), and dismiss stablecoins as a near-term threat to payments incumbents. They close discussing dispersion within software/SaaS (Sprout Social outperforming on AI-driven product insights, Upwork as a cheap contrarian freelance-marketplace bet) and Alarm.com in smart home/business security. They also announce their new long-biased hedge fund launched in November.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "equities",
+        "cybersecurity",
+        "AI capex",
+        "fintech",
+        "off-topic"
+      ],
+      "terms": [],
+      "tier": "plumbing",
+      "title": "AI Is Triggering a Massive Cybersecurity Spending Boom | Deiya & Dean Pernas",
+      "url": "https://traffic.megaphone.fm/EWWMN9208636085.mp3",
+      "watch": []
     },
     "9d24ac51-fef1-4f4e-8cda-b501016c2b98": {
       "feed_name": "Odd Lots",
