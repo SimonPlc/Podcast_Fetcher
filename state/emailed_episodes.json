@@ -4962,6 +4962,36 @@
         "Further US restrictions on chip exports to China and impact on AI-linked equity valuations"
       ]
     },
+    "6b1a55f872638297bd709e97": {
+      "feed_name": "Under the Banyan Tree",
+      "implications": "Background, not actionable -- this is general Asia macro color (oil/El Nino resilience, EV/solar transition, China fiscal drag, household savings) with no discussion of repo, funding, rates markets, or credit, so it offers context on China's growth/fiscal trajectory at most.",
+      "key_claims": [
+        "Fred: India's economy grew 7.9% year-over-year in Q3 2026 despite elevated oil prices",
+        "Harald: 92% of India's additional power capacity added this year was renewable energy",
+        "Harald: China installed more solar capacity this year than the US has installed in total",
+        "Fred: Chinese truck electrification could displace about 1 million barrels of crude oil per day",
+        "Harald: Chinese households hold roughly $24 trillion in savings, the largest such pile accumulated globally",
+        "Fred: China saw a decline in fiscal spending and an increase in tax revenue this year, making fiscal policy a drag on growth rather than a stimulus"
+      ],
+      "kind": "podcast",
+      "one_liner": "A broad, un-mentioned-AI 2026 Asia macro retrospective (oil shock resilience, El Nino, China fiscal drag, EV/solar shift, travel trends) with no direct repo, funding, rates or credit content.",
+      "published": "2026-12-10T07:34:10+00:00",
+      "recap": "HSBC's Under the Banyan Tree hosts Fred and Harald do a year-end 2026 retrospective on Asian macro surprises, deliberately avoiding AI and temples as topics. Their main theme is resilience: despite a historically large oil price shock in March (tied to Middle East developments) and a record-strength El Nino event, Asian growth and food prices held up far better than expected. India grew 7.9% y/y in Q3 despite high oil exposure; they attribute this to lower energy intensity per unit of GDP, a shift toward services, and rapid electrification -- China's EV and truck fleet, large-scale solar and wind buildout (China installed more solar this year than the US cumulative, 92% of India's new power capacity was renewable), and new fast-charging EV battery technology (BYD's five-minute charge, 400km range) reducing oil-import sensitivity, with Chinese truck electrification potentially displacing about a million barrels/day of crude demand. El Nino produced record Southern Pacific surface temperatures and drought in Indonesia/Malaysia/India, but global food prices have not spiked yet, though effects could lag by months. On China, they note a surprising fiscal story: rather than the expected stimulus, China saw declining fiscal spending and rising tax revenue, meaning fiscal policy was actually a drag on growth. Chinese households are sitting on roughly $24 trillion in savings, which did not flow into equities in 2026 (unlike 2025), while retail sales contracted even as outbound/domestic travel and medical tourism (to Malaysia, Korea, Shenzhen) recovered.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "China",
+        "macro",
+        "fiscal-policy",
+        "commodities",
+        "Asia"
+      ],
+      "terms": [],
+      "tier": "asia",
+      "title": "What surprised us (other than AI) in 2026?",
+      "url": "https://sphinx.acast.com/p/open/s/64db93c01796c400110e0ce3/e/6b1a55f872638297bd709e97/media.mp3",
+      "watch": []
+    },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a legal-industry structural story with no money-market, rates, or credit market relevance for the reader's book.",
