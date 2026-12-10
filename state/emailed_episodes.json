@@ -1765,6 +1765,37 @@
         "30-year yield behavior around the 5.5% level Druckenmiller flagged"
       ]
     },
+    "367e3fe3-37d4-49ef-b7de-b51b008566fa": {
+      "feed_name": "Asia Centric",
+      "implications": "Background, not actionable -- this is an equity/tech-sector competitiveness story with no repo, funding, rates, or credit angle for the reader's book.",
+      "key_claims": [
+        "Robert Lee (Bloomberg Intelligence): US-China AI model performance gap narrowed to a record 3% in September but is set to widen back to 10-15%+ over the next 12 months",
+        "Alibaba cut its cloud revenue growth guidance from 50%+ to 35-40% for next year",
+        "China's top 10 AI chatbot apps generated $21 million in iOS revenue over the 12 months to September 2026, versus $3.2 billion for ChatGPT (SensorTower data)",
+        "Number of large language models in China rose from about 1,000 to 1,200 in a few months",
+        "Consensus expects MiniMax to post ~$1 billion operating loss next year",
+        "China's AI sector expected to remain cash-flow loss-making in aggregate at least until 2030",
+        "China's API/token pricing is roughly 80% below US peers",
+        "Full Chinese AI-chip self-sufficiency estimated to take at least three years"
+      ],
+      "kind": "podcast",
+      "one_liner": "A China-vs-US AI model/chip competitiveness piece with no repo, rates, or credit angle at all.",
+      "published": "2026-12-09T21:05:00+00:00",
+      "recap": "Bloomberg Intelligence's Robert Lee discusses his report arguing the US lead over Chinese AI models, which had narrowed to a record 3% performance gap in September, will widen again to roughly 10-15% or more over the next year. The driver is the Nvidia/Megaspeed chip-leakage scandal, which is prompting tighter US export controls that will constrain Chinese AI firms' access to advanced chips through 2026. Alibaba has already cut its cloud revenue growth guidance from over 50% to 35-40% next year. China's push for chip self-sufficiency (Huawei, SMIC) is estimated to take at least three years, with smaller subscale labs (MiniMax, Zhipu/Jupu AI) most exposed versus cash-rich platforms (Tencent, ByteDance, Alibaba). Lee details poor monetization: China's top 10 AI chatbot apps generated only $21 million in iOS revenue over twelve months versus ChatGPT's $3.2 billion, amid a commoditized market of 1,200+ LLMs, freemium pricing, and API prices roughly 80% below US peers. MiniMax alone is expected to post near $1 billion in operating losses next year. Lee expects consolidation, fundraising waves, possible IPO delays (Moonshot AI, DeepSeek), and sector-wide cash losses persisting to 2030, while remaining skeptical that AGI is achievable within the current AI architecture paradigm. Longer-term, he sees AI boosting Chinese manufacturing productivity and export potential to emerging markets.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "China tech",
+        "AI",
+        "equities",
+        "off-topic"
+      ],
+      "terms": [],
+      "tier": "asia",
+      "title": "US Lead Over China AI to Widen on Export Curbs",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/992d604b-06ca-40cb-88b2-af6c016f5aa0/367e3fe3-37d4-49ef-b7de-b51b008566fa/audio.mp3?utm_source=Podcast&in_playlist=75a9f17c-2ff1-42c9-9a27-af6c016fae89",
+      "watch": []
+    },
     "36a100b4-b21e-11f1-83b5-7f87dc57cd53": {
       "feed_name": "Monetary Matters",
       "implications": "The fading basis-trade bid and lower repo/SOFR volumes are directly relevant to gauging term repo and collateral demand, while the higher-for-longer dot plot revision and expected further hikes argue for caution on front-end duration and support wider term premia; the Treasury bill-heavy issuance/balance-sheet shift and underwhelming buyback execution are also worth tracking for collateral supply and long-end technicals.",
