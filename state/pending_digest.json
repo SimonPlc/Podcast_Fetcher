@@ -87,6 +87,91 @@
         "Stress in AI and hyperscaler debt issuance as borrowing costs rise",
         "The dollar's reaction if the AI trade breaks"
       ]
+    },
+    "924ca34d-9f53-4440-a193-f3cc5064d579": {
+      "feed_name": "Eurodollar University",
+      "implications": "Background with a credit tilt, not a clear catalyst. It reinforces the case for watching private credit and insurer funding channels, BDC discounts, and data-center project-finance and ABS pricing as stress gauges. It has no direct repo or collateral content.",
+      "key_claims": [
+        "Blue Owl's planned sale of Stack's APAC data centers, reportedly $20-25B including debt, stalled over valuation (host's report).",
+        "NScale paused construction on the Monarch campus pending financing, with a possible restart in Q1 2027; Anthropic reportedly committed $45B over six years.",
+        "Apollo's Marc Rowan warned a whole wave of insurers could collapse in 2027 as regulators intensify scrutiny.",
+        "Day One Data Centers' IPO is on hold and AirTrunk's Singapore listing is delayed.",
+        "New US BIS rules require licences for AI hardware at overseas facilities serving China, Hong Kong or Macau-headquartered firms, and Malaysian and Thai projects are being suspended."
+      ],
+      "kind": "podcast",
+      "one_liner": "A bearish, somewhat alarmist macro take linking stalled data-center financings and insurer/private-credit stress; thin on hard numbers but relevant to credit and private-credit funding channels.",
+      "published": "2026-12-11T12:00:00+00:00",
+      "recap": "The host argues that the recent equity correction is not just nervous retail investors. In his telling, the institutions that financed the AI build-out are getting cold feet: lenders, infrastructure funds, private credit managers and insurers. He cites a run of postponed or cancelled data center deals. Blue Owl reportedly held on to Stack Infrastructure's Asia-Pacific data centers after buyers, including BlackRock, IFM and an AI infrastructure partnership, sought a lower price than the reported $20-25 billion including debt. NScale paused construction on its Monarch campus in West Virginia, which is meant to serve Anthropic under a reported $45 billion, six-year commitment. NScale is working through project financing and expects to resume possibly in Q1 2027. The Anthropic contract reportedly lets the customer walk if capacity is not delivered on time. Day One Data Centers put its IPO on hold and AirTrunk delayed its Singapore listing. Malaysia and Thailand projects are being suspended after new US Bureau of Industry and Security licensing rules on remote access to advanced AI chips for China-linked customers.\n\nThe core financial argument is about insurers. Apollo's Marc Rowan warned that a whole wave of insurers could collapse in 2027 as regulators tighten scrutiny. He framed the issue as equal capital for equal risk and criticized insurers taking risk through lower-capital jurisdictions such as the Cayman Islands. The host says the asset-manager-affiliated insurer model moves illiquid, higher-risk assets into structures with little visible volatility, and that it depends on asset prices continuing to rise. He suggests watching the yield curve, term SOFR futures, credit spreads, CDS, private credit redemptions, BDC discounts and insurer capital raising as early indicators. The episode also promotes a webinar and a gold-yield sponsor.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "private credit",
+        "insurers",
+        "data centers",
+        "AI financing",
+        "credit spreads",
+        "term SOFR",
+        "BDC"
+      ],
+      "terms": [
+        "BDC -- business development company, a listed vehicle that lends to middle-market companies",
+        "Neocloud -- a company that rents AI computing capacity, often GPU-based, outside the big traditional cloud providers",
+        "Term SOFR -- a forward-looking SOFR rate for set tenors, derived from SOFR derivatives",
+        "BIS (US Bureau of Industry and Security) -- the US Commerce Department body that administers export controls"
+      ],
+      "tier": "plumbing",
+      "title": "Breaking News From Data Centers...They Might Be The Canary In The Coal Mine",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/4d25d9c9/b28437fc.mp3",
+      "watch": [
+        "Further data-center sale, IPO or project-financing delays, and the NScale financing close",
+        "Regulatory action on insurer capital and offshore reinsurance, including the Delaware review of the Aquarian/Bright House deal",
+        "Private credit redemption requests and BDC discounts to NAV",
+        "Term SOFR futures and credit spreads for signs of funding stress"
+      ]
+    },
+    "a7c8f5f8-d06a-4a72-ad67-55fda7147e5a": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "Background and sentiment, not a catalyst. Treat it as a bearish, dovish-leaning view against a hawkish Fed path, with the 70bp dot-error stat as a prompt to size 2027 hike risk skeptically. The main point for credit is the claim that spreads, especially CCC and private credit, are signaling stress, which is worth cross-checking against your own spread data.",
+      "key_claims": [
+        "Danielle DiMartino Booth: since 2013 the year-end fed funds rate has differed from the dot plot's one-year-ahead projection by an average of 70bp, and the dots have missed every inflection point.",
+        "Existing home sales were 3.49 million, the second lowest on record after July 2010, and months' supply rose to 5.2 (National Association of Realtors, as cited).",
+        "Atlanta Fed Q4 GDP estimate was cut to 1.8%, from 4.3% the prior quarter.",
+        "Small business bankruptcy filings were up 59% year over year through November.",
+        "Anna Wong's Bloomberg Price Index points to November headline CPI of -0.3% and core CPI of +0.1%, about half of consensus on core.",
+        "Credit spreads, especially CCC, kept widening while equities bounced off their November lows; she argues credit leads stocks."
+      ],
+      "kind": "podcast",
+      "one_liner": "A bearish, Fed-critical reaction to the December hike and hawkish dots; its main uses for a credit and rates desk are the credit-leads-stocks argument, the dot-plot error stat and the housing and bankruptcy data.",
+      "published": "2026-12-11T14:00:00+00:00",
+      "recap": "Danielle DiMartino Booth of QI Research reacts to the final FOMC meeting of the year. The committee unanimously hiked 25bp, and she calls the meeting bizarre and out of touch. She says Chair Warsh described a strong economy with resilient spending, capex and job gains, while the data she cites point the other way. Existing home sales fell to 3.49 million, the second lowest on record after July 2010, and months' supply rose to 5.2. Median home prices are falling, and the Atlanta Fed has cut its Q4 GDP estimate to 1.8%. She notes three negative initial payroll prints in 2026, a shrinking labor force, record multiple-job holders, wage inflation under 3% and small business bankruptcies up 59% year over year through November.\n\nShe argues the market was hit by how hawkish the tone and the dots were, with more hikes implied for 2027, rather than by the hike itself. Her evidence is that credit spreads kept widening, CCC spreads in particular, even as equities bounced off their November lows. She also cites gold higher, long yields lower and bank stocks weaker on the day. Her rule is that credit leads stocks. She compares the setup to December 2018 and the January 2019 Powell pivot.\n\nHer headline stat, from a client, is that since the dot plot began in 2013 the year-end fed funds rate has differed from the prior year's dot by an average of 70bp, and the dots have missed every inflection point. She reads that as pointing toward cuts. She also cites Anna Wong's Bloomberg Price Index, which forecasts November headline CPI at -0.3% and core at +0.1%. Her main worry is opaque private credit and shadow banking, which she says regulators cannot see into. She also points to fragility in AI and data-center capex as the main prop for growth.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "FOMC",
+        "rates",
+        "credit",
+        "housing",
+        "dot plot",
+        "private credit",
+        "labor market"
+      ],
+      "terms": [
+        "Dot plot -- the Fed's chart of FOMC participants' individual projections for the future federal funds rate",
+        "FOMC -- Federal Open Market Committee, the Fed body that sets US monetary policy",
+        "CCC spreads -- the yield premium on the lowest-rated tier of corporate bonds over benchmark yields, used as a gauge of credit stress",
+        "BPI -- Bloomberg Price Index, an inflation measure the speaker says was built by Bloomberg economist Anna Wong and tracks CPI closely"
+      ],
+      "tier": "broad",
+      "title": "#443 Danielle DiMartino Booth: Fed Hikes Into a Weakening Economy, Credit Flashing Red & Cuts in 2027?",
+      "url": "https://traffic.megaphone.fm/APO2509393053.mp3",
+      "watch": [
+        "November CPI and core CPI against the Bloomberg Price Index forecast of -0.3% headline and +0.1% core",
+        "CCC and HY spread behavior versus the equity bounce",
+        "2027 dot plot path versus market-implied front-end pricing",
+        "Housing data, small business and personal bankruptcy filings, and labor force participation",
+        "Data-center financing costs and any pullback in AI capex"
+      ]
     }
   }
 }

@@ -6472,6 +6472,47 @@
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/ee4336cb-155f-4488-90e0-b1400134e40e/91bb2019-6e52-4581-8b8c-b50c0147aeaf/audio.mp3?utm_source=Podcast&in_playlist=77e6a3a7-290d-4a82-8164-b14001353ef2",
       "watch": []
     },
+    "924ca34d-9f53-4440-a193-f3cc5064d579": {
+      "feed_name": "Eurodollar University",
+      "implications": "Background with a credit tilt, not a clear catalyst. It reinforces the case for watching private credit and insurer funding channels, BDC discounts, and data-center project-finance and ABS pricing as stress gauges. It has no direct repo or collateral content.",
+      "key_claims": [
+        "Blue Owl's planned sale of Stack's APAC data centers, reportedly $20-25B including debt, stalled over valuation (host's report).",
+        "NScale paused construction on the Monarch campus pending financing, with a possible restart in Q1 2027; Anthropic reportedly committed $45B over six years.",
+        "Apollo's Marc Rowan warned a whole wave of insurers could collapse in 2027 as regulators intensify scrutiny.",
+        "Day One Data Centers' IPO is on hold and AirTrunk's Singapore listing is delayed.",
+        "New US BIS rules require licences for AI hardware at overseas facilities serving China, Hong Kong or Macau-headquartered firms, and Malaysian and Thai projects are being suspended."
+      ],
+      "kind": "podcast",
+      "one_liner": "A bearish, somewhat alarmist macro take linking stalled data-center financings and insurer/private-credit stress; thin on hard numbers but relevant to credit and private-credit funding channels.",
+      "published": "2026-12-11T12:00:00+00:00",
+      "recap": "The host argues that the recent equity correction is not just nervous retail investors. In his telling, the institutions that financed the AI build-out are getting cold feet: lenders, infrastructure funds, private credit managers and insurers. He cites a run of postponed or cancelled data center deals. Blue Owl reportedly held on to Stack Infrastructure's Asia-Pacific data centers after buyers, including BlackRock, IFM and an AI infrastructure partnership, sought a lower price than the reported $20-25 billion including debt. NScale paused construction on its Monarch campus in West Virginia, which is meant to serve Anthropic under a reported $45 billion, six-year commitment. NScale is working through project financing and expects to resume possibly in Q1 2027. The Anthropic contract reportedly lets the customer walk if capacity is not delivered on time. Day One Data Centers put its IPO on hold and AirTrunk delayed its Singapore listing. Malaysia and Thailand projects are being suspended after new US Bureau of Industry and Security licensing rules on remote access to advanced AI chips for China-linked customers.\n\nThe core financial argument is about insurers. Apollo's Marc Rowan warned that a whole wave of insurers could collapse in 2027 as regulators tighten scrutiny. He framed the issue as equal capital for equal risk and criticized insurers taking risk through lower-capital jurisdictions such as the Cayman Islands. The host says the asset-manager-affiliated insurer model moves illiquid, higher-risk assets into structures with little visible volatility, and that it depends on asset prices continuing to rise. He suggests watching the yield curve, term SOFR futures, credit spreads, CDS, private credit redemptions, BDC discounts and insurer capital raising as early indicators. The episode also promotes a webinar and a gold-yield sponsor.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "private credit",
+        "insurers",
+        "data centers",
+        "AI financing",
+        "credit spreads",
+        "term SOFR",
+        "BDC"
+      ],
+      "terms": [
+        "BDC -- business development company, a listed vehicle that lends to middle-market companies",
+        "Neocloud -- a company that rents AI computing capacity, often GPU-based, outside the big traditional cloud providers",
+        "Term SOFR -- a forward-looking SOFR rate for set tenors, derived from SOFR derivatives",
+        "BIS (US Bureau of Industry and Security) -- the US Commerce Department body that administers export controls"
+      ],
+      "tier": "plumbing",
+      "title": "Breaking News From Data Centers...They Might Be The Canary In The Coal Mine",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/4d25d9c9/b28437fc.mp3",
+      "watch": [
+        "Further data-center sale, IPO or project-financing delays, and the NScale financing close",
+        "Regulatory action on insurer capital and offshore reinsurance, including the Delaware review of the Aquarian/Bright House deal",
+        "Private credit redemption requests and BDC discounts to NAV",
+        "Term SOFR futures and credit spreads for signs of funding stress"
+      ]
+    },
     "924d0a40-8d01-4c5e-b43d-b4d7010d938b": {
       "feed_name": "Odd Lots",
       "kind": "podcast",
@@ -7172,6 +7213,50 @@
         "Middle East de-escalation/escalation and its pass-through to oil risk premium"
       ]
     },
+    "a7c8f5f8-d06a-4a72-ad67-55fda7147e5a": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "Background and sentiment, not a catalyst. Treat it as a bearish, dovish-leaning view against a hawkish Fed path, with the 70bp dot-error stat as a prompt to size 2027 hike risk skeptically. The main point for credit is the claim that spreads, especially CCC and private credit, are signaling stress, which is worth cross-checking against your own spread data.",
+      "key_claims": [
+        "Danielle DiMartino Booth: since 2013 the year-end fed funds rate has differed from the dot plot's one-year-ahead projection by an average of 70bp, and the dots have missed every inflection point.",
+        "Existing home sales were 3.49 million, the second lowest on record after July 2010, and months' supply rose to 5.2 (National Association of Realtors, as cited).",
+        "Atlanta Fed Q4 GDP estimate was cut to 1.8%, from 4.3% the prior quarter.",
+        "Small business bankruptcy filings were up 59% year over year through November.",
+        "Anna Wong's Bloomberg Price Index points to November headline CPI of -0.3% and core CPI of +0.1%, about half of consensus on core.",
+        "Credit spreads, especially CCC, kept widening while equities bounced off their November lows; she argues credit leads stocks."
+      ],
+      "kind": "podcast",
+      "one_liner": "A bearish, Fed-critical reaction to the December hike and hawkish dots; its main uses for a credit and rates desk are the credit-leads-stocks argument, the dot-plot error stat and the housing and bankruptcy data.",
+      "published": "2026-12-11T14:00:00+00:00",
+      "recap": "Danielle DiMartino Booth of QI Research reacts to the final FOMC meeting of the year. The committee unanimously hiked 25bp, and she calls the meeting bizarre and out of touch. She says Chair Warsh described a strong economy with resilient spending, capex and job gains, while the data she cites point the other way. Existing home sales fell to 3.49 million, the second lowest on record after July 2010, and months' supply rose to 5.2. Median home prices are falling, and the Atlanta Fed has cut its Q4 GDP estimate to 1.8%. She notes three negative initial payroll prints in 2026, a shrinking labor force, record multiple-job holders, wage inflation under 3% and small business bankruptcies up 59% year over year through November.\n\nShe argues the market was hit by how hawkish the tone and the dots were, with more hikes implied for 2027, rather than by the hike itself. Her evidence is that credit spreads kept widening, CCC spreads in particular, even as equities bounced off their November lows. She also cites gold higher, long yields lower and bank stocks weaker on the day. Her rule is that credit leads stocks. She compares the setup to December 2018 and the January 2019 Powell pivot.\n\nHer headline stat, from a client, is that since the dot plot began in 2013 the year-end fed funds rate has differed from the prior year's dot by an average of 70bp, and the dots have missed every inflection point. She reads that as pointing toward cuts. She also cites Anna Wong's Bloomberg Price Index, which forecasts November headline CPI at -0.3% and core at +0.1%. Her main worry is opaque private credit and shadow banking, which she says regulators cannot see into. She also points to fragility in AI and data-center capex as the main prop for growth.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "FOMC",
+        "rates",
+        "credit",
+        "housing",
+        "dot plot",
+        "private credit",
+        "labor market"
+      ],
+      "terms": [
+        "Dot plot -- the Fed's chart of FOMC participants' individual projections for the future federal funds rate",
+        "FOMC -- Federal Open Market Committee, the Fed body that sets US monetary policy",
+        "CCC spreads -- the yield premium on the lowest-rated tier of corporate bonds over benchmark yields, used as a gauge of credit stress",
+        "BPI -- Bloomberg Price Index, an inflation measure the speaker says was built by Bloomberg economist Anna Wong and tracks CPI closely"
+      ],
+      "tier": "broad",
+      "title": "#443 Danielle DiMartino Booth: Fed Hikes Into a Weakening Economy, Credit Flashing Red & Cuts in 2027?",
+      "url": "https://traffic.megaphone.fm/APO2509393053.mp3",
+      "watch": [
+        "November CPI and core CPI against the Bloomberg Price Index forecast of -0.3% headline and +0.1% core",
+        "CCC and HY spread behavior versus the equity bounce",
+        "2027 dot plot path versus market-implied front-end pricing",
+        "Housing data, small business and personal bankruptcy filings, and labor force participation",
+        "Data-center financing costs and any pullback in AI capex"
+      ]
+    },
     "a7d5026d-0d53-43f6-9415-0c78d7d58631": {
       "feed_name": "Top Traders Unplugged",
       "kind": "podcast",
@@ -7450,6 +7535,47 @@
         "Private credit / leveraged loan performance tied to data center and AI capex",
         "10-year Treasury yield direction relative to the 5.25-5.5% cited top",
         "European bank balance-sheet stress indicators"
+      ]
+    },
+    "b03694b8-7422-4c67-ae0e-faddb0252e82": {
+      "feed_name": "Macro Hive Conversations",
+      "implications": "Mostly background. The one actionable view is a high-conviction, out-of-consensus call for Fed hikes toward about 5% in 2027, which would mean a bear-flattening or front-end repricing risk against the market's pricing. This is an opinion, and the discussion has no repo, funding or credit detail.",
+      "key_claims": [
+        "Suttle says US inflation has levelled off around 3 to 3.5% rather than returning to 2%.",
+        "Suttle says a restrictive nominal Fed funds stance is about 5%, and that the Fed needs to tighten to that in 2027.",
+        "Suttle says tightening in 2027 would make 2028 look worse.",
+        "Hafiz notes the market prices a couple of hikes in H1 2027 and then possibly a cut in H2.",
+        "Suttle says he sees no AI productivity boom in the data, and that US productivity has held up far better than in other developed markets.",
+        "Suttle says debt sustainability depends on interest rates and creditor willingness more than on debt-to-GDP."
+      ],
+      "kind": "podcast",
+      "one_liner": "A retrospective interview with retiring economist Phil Suttle that includes a hawkish Fed call for 2027, but the discussion is mostly macro philosophy with no money-market plumbing or credit content.",
+      "published": "2026-12-11T14:03:00+00:00",
+      "recap": "Bilal Hafiz interviews Phil Suttle, who is retiring from his daily research note after a career at the Bank of England, JP Morgan, the IIF, Tudor and elsewhere. Suttle's main lessons are about method. Forecasters should first understand where the economy is today before projecting, and they should be humble about forecasting. He also argues that growth in speculative capital, which has risen much faster than global income since the 1970s, makes capital-flow swings a dominant driver of business cycles. His examples are the EM crises and EMS crisis of the 1990s, the tech bubble, the housing bubble and today's AI enthusiasm.\n\nHe gives economists a D-minus on understanding inflation and is sceptical of inflation targeting. He says pandemic-era demand stimulus on top of a supply shock was reckless. Inflation, he argues, has levelled off around 3 to 3.5% rather than returning to 2%. He sees full employment, solid demand, supply constraints, more corporate pricing power and a policy stance that is not clearly restrictive. On fiscal policy, he says sustainability depends on interest costs and creditor willingness, not the debt-to-GDP ratio alone. He suggests governments are implicitly inflating debt away while markets keep inflation expectations anchored. He is critical of the Fed easing bank regulation late in the cycle.\n\nFor 2027-28 he is unconvinced by an AI productivity boom, since the data don't show it. He expects a steady \"great moderation 2.0\" with sticky inflation. His main call is that the Fed must tighten to a restrictive stance, around 5% on the funds rate, \"until the pips squeak\". That would make 2028 look worse. He adds geopolitical and US domestic political risk and flags a possible financial-cycle downturn as the main source of a sudden change. He is now writing a textbook, \"Macroeconomics for Markets\".",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "inflation",
+        "macro",
+        "fiscal",
+        "bank regulation",
+        "rates outlook"
+      ],
+      "terms": [
+        "EMU -- Economic and Monetary Union, the European project leading to the euro",
+        "LDC debt -- less-developed-country sovereign debt, as in the 1980s debt crisis",
+        "TIPS -- Treasury Inflation-Protected Securities, used to read market inflation expectations",
+        "IIF -- Institute of International Finance, a bank-funded research and lobbying body"
+      ],
+      "tier": "macro",
+      "title": "Ep. 388: Phil Suttle on 40 Years of Global Macro, Capital Flows, and the 2027 Economic Outlook",
+      "url": "https://traffic.libsyn.com/secure/macrohive/MH_w_SUTTLE_.mp3?dest-id=1929056",
+      "watch": [
+        "Whether the Fed moves toward hikes in 2027 as Suttle argues, versus the market's pricing of a couple of hikes then a cut",
+        "US core inflation staying around 3 to 3.5%",
+        "Any financial-cycle slump from an AI capex pullback",
+        "Fed regulatory divergence between Barr and Bowman, and further bank deregulation"
       ]
     },
     "b14958d0-c5ff-11f1-8f57-2f07bb232ad3": {
