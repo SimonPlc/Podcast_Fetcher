@@ -3007,6 +3007,38 @@
       "url": "https://episodes.captivate.fm/episode/546da203-2c14-4527-ae89-9c63736b1dfe.mp3",
       "watch": []
     },
+    "54c43503-a590-4601-af6f-b51c0156f731": {
+      "feed_name": "Odd Lots",
+      "implications": "Background, not actionable. The only loose link is the sovereign and political-risk angle of asset freezes and de-dollarization, and the episode gives no market-level detail on it.",
+      "key_claims": [
+        "Nexperia supplies about 40% of the chips used in the European car industry; the Dutch took control under a 1952 law (Mulder).",
+        "The US government holds a golden share in US Steel and took a 10% stake in Intel, tied to CHIPS Act loans (Mulder).",
+        "Berlin plans to offer about half of market value to expropriate large landlords under Article 14 of the German Basic Law (Mulder).",
+        "Mulder says freezing central bank assets drives de-dollarization but will not dethrone the dollar."
+      ],
+      "kind": "podcast",
+      "one_liner": "Odd Lots interview on the history of expropriation and the current wave of state takeovers of companies; there is no funding, rates or credit content for a repo/credit book.",
+      "published": "2026-12-11T09:00:00+00:00",
+      "recap": "Tracy Allaway and Joe Weisenthal interview Nicholas Mulder, author of The Age of Confiscation, about property rights and when states take property. The starting point is the Dutch government's seizure of Nexperia. Nexperia is a chipmaker spun out of Philips and bought by China's Wingtech in 2017. It supplies roughly 40% of the chips used in the European auto industry. The Dutch invoked a 1952 Cold War-era law and had a court appoint an administrator, because they feared Wingtech was moving IP to China and preparing to wind down the Dutch operations. The dispute was made sharper by US entity-list rules extending to majority-owned subsidiaries. China retaliated by cutting packaging supplies and rare earth exports, and German carmakers lobbied against escalation. Mulder expects the company to split into separate European and Chinese operations.\n\nMulder also challenges the Douglass North and Acemoglu-Robinson view that secure property rights drive growth. He points to the heavy expropriation in British and American growth history, to China's growth despite weak property protection, and to investors' willingness to take political risk when growth prospects are good. He argues most expropriation politics is really compensation politics. He gives examples of the US government taking a golden share in US Steel and a 10% stake in Intel, Berlin's referendum to expropriate large landlords at below market value, European utility and nuclear nationalizations, and Indonesia's seizure of plantations and mines. He says these cases embolden resource nationalism in emerging markets. He also notes that financial asset freezes drive de-dollarization, though he does not expect them to dethrone the dollar.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "expropriation",
+        "nationalization",
+        "geopolitics",
+        "property rights",
+        "economic security"
+      ],
+      "terms": [
+        "Entity List -- the US Commerce Department list of foreign parties subject to export-control restrictions",
+        "Golden share -- a special share that gives the holder, often a government, veto rights over key corporate decisions",
+        "Eminent domain -- the state's power to take private property for public use, usually with compensation"
+      ],
+      "tier": "plumbing",
+      "title": "How Expropriation Is Creating a New Age of State Capitalism",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/54c43503-a590-4601-af6f-b51c0156f731/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": []
+    },
     "55675f73-8d68-49cf-b1f6-22dc52dbf2f6": {
       "feed_name": "Top Traders Unplugged",
       "implications": "Background, not actionable -- this is a CTA/trend-following and quant-methodology discussion with no mention of repo, funding, credit, or rates markets; relevant only as adjacent color on systematic strategy design and how CTAs are positioned amid recent volatility.",
