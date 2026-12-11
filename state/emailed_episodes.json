@@ -4028,6 +4028,54 @@
         "Host's December 20 webinar on credit cycle and potential equity blow-off top"
       ]
     },
+    "645e3e96-1e2e-45ff-b457-b51c0157aede": {
+      "feed_name": "The Credit Edge",
+      "implications": "For a credit and rates book, the call is to start 2027 defensive (BBB, BB, high-quality floating-rate loans) and prefer duration over credit risk, with the aim of re-risking into performing CCCs once there is clarity on rates and AI. The CLO structural constraint and the loan CCC wedge matter for anyone financing loan or CLO collateral. The move toward private-market AI funding is a technical tailwind for IG index supply.",
+      "key_claims": [
+        "BofA forecasts 2027 default rates of about 4% in loans, 2.5% in HY and 7% in private credit (6.5 to 6.8% currently)",
+        "A 4% loan default rate implies about 120bp of credit losses against about 760bp of starting spread",
+        "HY effective yield ceiling has moved from 7% to about 8.5% since the late-September rate spike",
+        "Total return targets for 2027: IG 8 to 8.5%, HY 7.2%, loans 6.5%",
+        "Loan net migration is forecast to move from about +3% to about -6%",
+        "Private credit AI funding is expected to rise from $180bn to $350bn, while hyperscaler IG supply falls about 8% from $280bn to $260bn",
+        "About 70% of loans maturing in the next two years are B3 or below, against more than 60% BB in HY"
+      ],
+      "kind": "podcast",
+      "one_liner": "Bank of America's US credit strategy head lays out a 2027 view covering IG/HY/loan/private credit spreads, defaults, CLO structural constraints and the AI-funding supply wave, which is useful for a credit and rates desk even though it isn't about money-market plumbing.",
+      "published": "2026-12-10T21:09:12+00:00",
+      "recap": "Neha Kota, head of US Credit Strategy at Bank of America, discusses the bank's 2027 credit outlook. Her core framing is that credit fundamentals are sound, but extrinsic signals (rate volatility, a spike in rate volatility in late September, AI funding uncertainty and geopolitics) are forcing investors to demand more compensation. BofA therefore expects decompression early in 2027, meaning flows move toward higher quality and lower duration. It has raised its fair-value spread targets for high yield and loans and lowered its target for IG.\n\nShe forecasts default rates of about 4% in loans, 2.5% in high yield and 7% in private credit, which remains the weakest link. The private credit forecast is derived from BDC portfolio prices. Loans are the most vulnerable because they are floating rate, and more than 70% of the loans maturing over the next two years are B3 and below. In high yield, more than 60% of upcoming maturities are BB. The three-year CCC maturity wall is at record highs. Net migration is expected to turn to net downgrades of about 6% in loans, though that is non-recessionary.\n\nCLOs, which hold about 70% of the loan market, cannot add CCCs because their buckets are full. Managers also face punitive costs for mistakes, which keeps CCC loans near 20% yield against BBs near 7 to 7.5%. Excess spread (carry minus expected losses) has converged at 6.5 to 8% across IG, HY, loans and private credit, so returns will depend on capital gains and losses tied to rates and AI. BofA prefers IG, with a total return target of 8 to 8.5% against 7.2% for HY and 6.5% for loans. AI-related supply is expected to shift toward private credit, where funding could rise from $180bn to $350bn, mostly unrated GPU deals.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "high yield",
+        "leveraged loans",
+        "private credit",
+        "CLO",
+        "AI capex",
+        "IG",
+        "defaults",
+        "rates"
+      ],
+      "terms": [
+        "BDC -- business development company, a vehicle that lends to middle-market companies and is a proxy for private credit marks",
+        "BSL -- broadly syndicated loan market",
+        "CCC bucket -- the limit on CCC-rated assets a CLO can hold before its overcollateralization test is hurt",
+        "Decompression -- spreads widening between higher- and lower-quality credit as investors move up in quality",
+        "Net migration -- rating upgrades minus downgrades as a share of the index",
+        "Excess spread -- starting carry minus expected credit losses"
+      ],
+      "tier": "credit",
+      "title": "Private Debt Is The Weakest Link in US Credit Markets, Says BofA",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/645e3e96-1e2e-45ff-b457-b51c0157aede/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+      "watch": [
+        "High-yield effective yield ceiling, which has moved from 7% to about 8.5%",
+        "BDC prices as the lead indicator for private credit defaults",
+        "Evidence of AI monetization beyond the infrastructure layer, and AI regulation and data-center permitting",
+        "Whether CCC issuers can still access the primary market, and whether B3 or single-B access weakens",
+        "Hyperscaler funding mix between public and private markets, and rating treatment of GPU financings"
+      ]
+    },
     "64f69dd8-9167-4b6f-9c04-6221f62e7ca2": {
       "feed_name": "Macro Musings",
       "kind": "podcast",
@@ -5045,6 +5093,46 @@
       "title": "What surprised us (other than AI) in 2026?",
       "url": "https://sphinx.acast.com/p/open/s/64db93c01796c400110e0ce3/e/6b1a55f872638297bd709e97/media.mp3",
       "watch": []
+    },
+    "6b1af7d4dec3a773ed0889d5": {
+      "feed_name": "Unhedged",
+      "implications": "Mostly background. The useful points are the Fed's deliberate tolerance of short-end volatility, the hawkish hike path, and the fragile dollar and AI-linked financing loop. Together they suggest wider front-end rate ranges and funding-cost risk for AI-linked debt issuers.",
+      "key_claims": [
+        "Armstrong: the Fed was widely expected to hike 25bp at that day's meeting.",
+        "Armstrong: Warsh avoids forward guidance, probably following Hyun Song Shin's view that guidance suppresses short-end volatility and encourages leverage.",
+        "Armstrong: the 10-year yield has moved from about 4% to 5% over roughly eight months, with short-dated bonds hit hard.",
+        "Martin: the AI-linked equity rally and the strong dollar are tied to a recycling loop of dollars through Korea and Taiwan.",
+        "Both: hedge funds' larger role in rates markets raises the risk of volatility outbreaks, as in March."
+      ],
+      "kind": "podcast",
+      "one_liner": "Year-end FT markets chat tying Warsh's no-forward-guidance Fed, a rate-hike cycle and Treasury yield moves to AI-trade fragility. It has rates and policy relevance but little on plumbing or credit.",
+      "published": "2026-12-10T21:00:00+00:00",
+      "recap": "Katie Martin and Rob Armstrong review 2026 ahead of that day's FOMC meeting, where a 25bp hike was widely expected. The main interest is how the Fed under Kevin Warsh has behaved. Martin admits she expected Warsh to be more of a White House puppet, while Armstrong says he held to his view that the institution would hold. The White House still demands cuts, but the market now ignores it.\n\nArmstrong argues Warsh dislikes forward guidance because of a view associated with Hyun Song Shin, now at the Bank of Korea. On that view, heavy guidance suppresses short-term rate volatility and encourages leverage and speculation, so Warsh may want to bring some of that volatility back. The side effect is that talkative FOMC members such as Waller get amplified.\n\nThey split the year into three phases. In the first half, equities rose and markets priced Fed cuts. Around May, Warsh's tough stance on inflation flipped pricing from cuts to hikes. A long sideways phase followed, with equities and yields stuck in a channel. Doubts about AI then crept in, and Nvidia suffered a governance scandal. The dollar rallied, partly on higher rates and partly on inflows into US stocks. They describe a recycling loop of dollars going to Korea and Taiwan for chips and coming back into US equities, and they note its leverage-like fragility. They note that a 10-year yield move of roughly 100bp in eight months hit short-dated bonds hard. Hedge funds are now much more important in rates, which makes volatility outbreaks likely, as in March at the start of the Iran war. Oil did not spike as feared. They also touch on China equities, EM and a long on real assets.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "Warsh",
+        "rates",
+        "forward guidance",
+        "AI trade",
+        "USD",
+        "Treasuries",
+        "hedge funds"
+      ],
+      "terms": [
+        "FOMC -- Federal Open Market Committee, the Fed body that sets US monetary policy",
+        "Forward guidance -- central bank communication about the likely future path of policy rates"
+      ],
+      "tier": "credit",
+      "title": "Unhedged Live: Lessons from 2026",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b1af7d4dec3a773ed0889d5/media.mp3",
+      "watch": [
+        "Warsh's post-FOMC press conference and any hawkish messaging",
+        "Further hikes and front-end volatility as forward guidance fades",
+        "Stress in AI and hyperscaler debt issuance as borrowing costs rise",
+        "The dollar's reaction if the AI trade breaks"
+      ]
     },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",

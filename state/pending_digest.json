@@ -1,173 +1,91 @@
 {
   "queued": {
-    "5b78d845-1b67-4079-9037-0c0ca81b80ce": {
-      "feed_name": "Eurodollar University",
-      "implications": "For a credit/structured-credit book this is a read-through on where losses in leveraged/direct-lending exposures are likely headed: rising BDC leverage, climbing non-accruals and NAV markdowns argue for caution on private-credit-adjacent paper and for watching whether stress migrates into broadly syndicated loans, CLOs, and related ABS; it is background/early-warning rather than an immediate rates or repo catalyst.",
+    "645e3e96-1e2e-45ff-b457-b51c0157aede": {
+      "feed_name": "The Credit Edge",
+      "implications": "For a credit and rates book, the call is to start 2027 defensive (BBB, BB, high-quality floating-rate loans) and prefer duration over credit risk, with the aim of re-risking into performing CCCs once there is clarity on rates and AI. The CLO structural constraint and the loan CCC wedge matter for anyone financing loan or CLO collateral. The move toward private-market AI funding is a technical tailwind for IG index supply.",
       "key_claims": [
-        "Cliffwater's ~$30bn fund limited withdrawals for a fourth straight quarter, meeting only about a third of the ~15% of shares investors sought to redeem (author's analysis)",
-        "S&P Global Ratings downgraded Cliffwater's fund one notch to A- citing higher leverage used to meet redemptions",
-        "Blackstone's BeCred (~$74.5bn) held its 5% redemption cap for a third consecutive quarter against ~$3.7bn (~9%) of withdrawal requests",
-        "BeCred's NAV declined more than 5% through October and its non-accrual rate rose to 2.7% from 2.2% the prior quarter",
-        "A UBS survey found roughly a third of billionaire/ultra-wealthy respondents plan to reduce private credit exposure over the next year"
+        "BofA forecasts 2027 default rates of about 4% in loans, 2.5% in HY and 7% in private credit (6.5 to 6.8% currently)",
+        "A 4% loan default rate implies about 120bp of credit losses against about 760bp of starting spread",
+        "HY effective yield ceiling has moved from 7% to about 8.5% since the late-September rate spike",
+        "Total return targets for 2027: IG 8 to 8.5%, HY 7.2%, loans 6.5%",
+        "Loan net migration is forecast to move from about +3% to about -6%",
+        "Private credit AI funding is expected to rise from $180bn to $350bn, while hyperscaler IG supply falls about 8% from $280bn to $260bn",
+        "About 70% of loans maturing in the next two years are B3 or below, against more than 60% BB in HY"
       ],
       "kind": "podcast",
-      "one_liner": "Private credit BDCs (Cliffwater, Blackstone BeCred) are capping redemptions and borrowing to pay departing investors rather than selling assets at a discount, a leverage-for-liquidity trap that rating agencies are starting to punish.",
-      "published": "2026-12-10T05:21:53+00:00",
-      "recap": "The piece argues Blue Owl's claim that private credit is at an 'inflection point' heading into 2027 is contradicted by hard data. Cliffwater's ~$30bn interval fund has capped withdrawals for a fourth straight quarter, giving investors only about a third of the roughly 15% of shares they sought to redeem; the fund used loan holdings to raise liquidity, which raised leverage and triggered an S&P downgrade to A-. Blackstone's ~$75bn BeCred fund held its 5% redemption limit for a third consecutive quarter despite ~9% of shares seeking exit, while its NAV fell over 5% through October and non-accruals rose to 2.7% from 2.2%. Publicly traded BDCs continue trading at persistent discounts to NAV, which the author reads as the market pricing further credit deterioration rather than panic. Because fresh investor inflows have slowed (UBS found a third of surveyed ultra-wealthy investors plan to cut private-credit exposure), funds are borrowing against assets to pay exiting investors instead of selling loans into a weak market and crystallizing losses. The author frames this as a self-reinforcing trap: rising leverage draws rating downgrades, downgrades raise borrowing costs and spook remaining investors, prompting more redemptions. He ties this to the broader credit cycle, floating-rate borrowers facing refinancing at worse terms, AI/data-center debt repricing, and a recent negative payrolls print, concluding that borrowing only delays recognition of a credit downturn rather than resolving it, promoting an upcoming 'Eurodollar University' webinar.",
+      "one_liner": "Bank of America's US credit strategy head lays out a 2027 view covering IG/HY/loan/private credit spreads, defaults, CLO structural constraints and the AI-funding supply wave, which is useful for a credit and rates desk even though it isn't about money-market plumbing.",
+      "published": "2026-12-10T21:09:12+00:00",
+      "recap": "Neha Kota, head of US Credit Strategy at Bank of America, discusses the bank's 2027 credit outlook. Her core framing is that credit fundamentals are sound, but extrinsic signals (rate volatility, a spike in rate volatility in late September, AI funding uncertainty and geopolitics) are forcing investors to demand more compensation. BofA therefore expects decompression early in 2027, meaning flows move toward higher quality and lower duration. It has raised its fair-value spread targets for high yield and loans and lowered its target for IG.\n\nShe forecasts default rates of about 4% in loans, 2.5% in high yield and 7% in private credit, which remains the weakest link. The private credit forecast is derived from BDC portfolio prices. Loans are the most vulnerable because they are floating rate, and more than 70% of the loans maturing over the next two years are B3 and below. In high yield, more than 60% of upcoming maturities are BB. The three-year CCC maturity wall is at record highs. Net migration is expected to turn to net downgrades of about 6% in loans, though that is non-recessionary.\n\nCLOs, which hold about 70% of the loan market, cannot add CCCs because their buckets are full. Managers also face punitive costs for mistakes, which keeps CCC loans near 20% yield against BBs near 7 to 7.5%. Excess spread (carry minus expected losses) has converged at 6.5 to 8% across IG, HY, loans and private credit, so returns will depend on capital gains and losses tied to rates and AI. BofA prefers IG, with a total return target of 8 to 8.5% against 7.2% for HY and 6.5% for loans. AI-related supply is expected to shift toward private credit, where funding could rise from $180bn to $350bn, mostly unrated GPU deals.",
       "score": 4,
       "status": "ok",
       "tags": [
+        "credit",
+        "high yield",
+        "leveraged loans",
         "private credit",
-        "BDC",
-        "CLO/leveraged finance",
-        "credit cycle",
-        "NAV",
-        "leverage",
-        "non-accruals",
-        "redemptions"
+        "CLO",
+        "AI capex",
+        "IG",
+        "defaults",
+        "rates"
       ],
       "terms": [
-        "BDC -- Business Development Company, a publicly or privately traded vehicle that lends to and invests in private/middle-market companies",
-        "NAV -- Net Asset Value, the estimated per-share value of a fund's underlying holdings",
-        "non-accrual -- a loan no longer generating scheduled interest or principal payments, treated as impaired",
-        "interval fund -- a closed-end fund that offers to repurchase a limited percentage of shares at set intervals rather than daily redemptions"
+        "BDC -- business development company, a vehicle that lends to middle-market companies and is a proxy for private credit marks",
+        "BSL -- broadly syndicated loan market",
+        "CCC bucket -- the limit on CCC-rated assets a CLO can hold before its overcollateralization test is hurt",
+        "Decompression -- spreads widening between higher- and lower-quality credit as investors move up in quality",
+        "Net migration -- rating upgrades minus downgrades as a share of the index",
+        "Excess spread -- starting carry minus expected credit losses"
       ],
-      "tier": "plumbing",
-      "title": "Private Credit Is Imploding (The Data Is Brutal)",
-      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/f8fa57e4/dbd591b0.mp3",
+      "tier": "credit",
+      "title": "Private Debt Is The Weakest Link in US Credit Markets, Says BofA",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/645e3e96-1e2e-45ff-b457-b51c0157aede/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
       "watch": [
-        "Further BDC redemption-cap renewals and NAV declines next quarter (Cliffwater, BeCred)",
-        "Additional rating agency downgrades of private-credit funds tied to rising leverage",
-        "Non-accrual rate trends across major BDCs",
-        "Private-credit fundraising flows in the wealth channel",
-        "Spillover of AI/data-center debt repricing into leveraged loan and CLO markets"
+        "High-yield effective yield ceiling, which has moved from 7% to about 8.5%",
+        "BDC prices as the lead indicator for private credit defaults",
+        "Evidence of AI monetization beyond the infrastructure layer, and AI regulation and data-center permitting",
+        "Whether CCC issuers can still access the primary market, and whether B3 or single-B access weakens",
+        "Hyperscaler funding mix between public and private markets, and rating treatment of GPU financings"
       ]
     },
-    "63a3f12f-d4d0-4d81-ab01-7716da1f0356": {
-      "feed_name": "Eurodollar University",
-      "implications": "Directly bears on the reader's book: a 2yr/5yr inversion and steepening SOFR-futures 'frown' are classic pre-pivot funding signals worth tracking for repo/OIS basis and front-end positioning, and the flagged credit-cycle deterioration (private credit, BDCs) is relevant background for CLO/structured credit risk appetite even though nothing here is an immediate trade trigger.",
+    "6b1af7d4dec3a773ed0889d5": {
+      "feed_name": "Unhedged",
+      "implications": "Mostly background. The useful points are the Fed's deliberate tolerance of short-end volatility, the hawkish hike path, and the fragile dollar and AI-linked financing loop. Together they suggest wider front-end rate ranges and funding-cost risk for AI-linked debt issuers.",
       "key_claims": [
-        "Host: FOMC raised its 2027 dot plot by about 50bp versus September, with a unanimous vote and no dissents",
-        "Host: 2yr Treasury yield fell to about 477bp, down roughly 4-5bp on the day despite the hike",
-        "Host: 5yr Treasury yield fell about 9-10bp on the day, inverting the 2yr/5yr spread",
-        "Host: 2yr/10yr spread narrowed to about 14-15bp, the flattest since late 2024",
-        "Host: term SOFR futures for 2028 contracts rose 10-11bp while September 2027 inverted versus June 2027, implying market pricing of a 2027 Fed pivot to cuts",
-        "Host: WTI crude remains near $80/barrel, cited by the Fed as a reason to keep fighting inflation",
-        "Host: similar curve inversions are appearing in Canada, Australia, and Korean swaps, framing this as a global, not just US, phenomenon"
+        "Armstrong: the Fed was widely expected to hike 25bp at that day's meeting.",
+        "Armstrong: Warsh avoids forward guidance, probably following Hyun Song Shin's view that guidance suppresses short-end volatility and encourages leverage.",
+        "Armstrong: the 10-year yield has moved from about 4% to 5% over roughly eight months, with short-dated bonds hit hard.",
+        "Martin: the AI-linked equity rally and the strong dollar are tied to a recycling loop of dollars through Korea and Taiwan.",
+        "Both: hedge funds' larger role in rates markets raises the risk of volatility outbreaks, as in March."
       ],
       "kind": "podcast",
-      "one_liner": "A granular walkthrough of today's FOMC hike and the immediate 2yr/5yr Treasury and term SOFR futures curve inversions shows the market actively betting against the Fed's hawkish dots, straight at the heart of rates/funding positioning.",
-      "published": "2026-12-10T12:00:00+00:00",
-      "recap": "The host covers a Fed Chair Kevin Warsh FOMC meeting that unanimously hiked rates, with the dot plot raised roughly 50bp for 2027 (one dissent-like dot still calling for 2027 cuts) and little change to PCE/CPI projections, which the host reads as an 'insurance' hike rather than a response to genuine inflation data. The Fed's case rests on a resilient official unemployment rate and elevated oil (~$80 WTI); the market's counter-case emphasizes labor-force dropouts and a falling participation rate as evidence of a fragile labor market facing energy-shock demand destruction, not inflation. Market reaction: an initial selloff (2yr up to ~486) reversed sharply, with the 2yr settling near 477 and the 5yr down ~10bp, flipping the 2yr/5yr spread into inversion for the first time in a while and pushing 2yr/10yr down to ~14-15bp, the flattest since late 2024. Term SOFR futures showed the front end (early 2027) pricing a bit more hawkish, but the back end (2028 contracts) rallied 10-11bp, steepening the curve's 'frown' shape \u2014 and September 2027 contracts inverted versus June 2027 \u2014 signaling growing market conviction the Fed will have to pivot to cuts next year. The host frames this as a global pattern (Canada, Australia, Korea curves inverting too) and ties it to deteriorating housing/labor data and a developing credit cycle downturn (private credit, BDCs), previewing a December 20 webinar on possible blow-off-top signals in equities.",
-      "score": 5,
+      "one_liner": "Year-end FT markets chat tying Warsh's no-forward-guidance Fed, a rate-hike cycle and Treasury yield moves to AI-trade fragility. It has rates and policy relevance but little on plumbing or credit.",
+      "published": "2026-12-10T21:00:00+00:00",
+      "recap": "Katie Martin and Rob Armstrong review 2026 ahead of that day's FOMC meeting, where a 25bp hike was widely expected. The main interest is how the Fed under Kevin Warsh has behaved. Martin admits she expected Warsh to be more of a White House puppet, while Armstrong says he held to his view that the institution would hold. The White House still demands cuts, but the market now ignores it.\n\nArmstrong argues Warsh dislikes forward guidance because of a view associated with Hyun Song Shin, now at the Bank of Korea. On that view, heavy guidance suppresses short-term rate volatility and encourages leverage and speculation, so Warsh may want to bring some of that volatility back. The side effect is that talkative FOMC members such as Waller get amplified.\n\nThey split the year into three phases. In the first half, equities rose and markets priced Fed cuts. Around May, Warsh's tough stance on inflation flipped pricing from cuts to hikes. A long sideways phase followed, with equities and yields stuck in a channel. Doubts about AI then crept in, and Nvidia suffered a governance scandal. The dollar rallied, partly on higher rates and partly on inflows into US stocks. They describe a recycling loop of dollars going to Korea and Taiwan for chips and coming back into US equities, and they note its leverage-like fragility. They note that a 10-year yield move of roughly 100bp in eight months hit short-dated bonds hard. Hedge funds are now much more important in rates, which makes volatility outbreaks likely, as in March at the start of the Iran war. Oil did not spike as feared. They also touch on China equities, EM and a long on real assets.",
+      "score": 3,
       "status": "ok",
       "tags": [
         "Fed",
-        "FOMC",
-        "yield curve inversion",
-        "term SOFR futures",
+        "Warsh",
         "rates",
-        "dots",
-        "labor market",
-        "credit cycle"
-      ],
-      "terms": [
-        "FOMC -- Federal Open Market Committee, the Fed's rate-setting body",
-        "SOFR -- Secured Overnight Financing Rate, the US repo-based reference rate that replaced LIBOR",
-        "dots/dot plot -- the Fed's Summary of Economic Projections chart showing individual FOMC members' rate forecasts",
-        "PCE deflator -- Personal Consumption Expenditures price index, the Fed's preferred inflation gauge",
-        "SEP -- Summary of Economic Projections, the Fed's quarterly forecast release accompanying the dot plot"
-      ],
-      "tier": "plumbing",
-      "title": "BREAKING: The Yield Curve Just Inverted\u2026 AGAIN",
-      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/97f53112/44c4b366.mp3",
-      "watch": [
-        "Further 2yr/5yr and 2yr/10yr spread moves after this FOMC",
-        "Term SOFR futures back-end (2027-2028 contracts) for continued steepening of the 'frown'",
-        "Upcoming labor market and housing data for confirmation of the 'fragile labor market' thesis",
-        "Host's December 20 webinar on credit cycle and potential equity blow-off top"
-      ]
-    },
-    "8af67390-80a3-44e2-86b8-c845043dcbda": {
-      "feed_name": "Eurodollar University",
-      "implications": "Background, not actionable, but useful for monitoring credit-cycle stress: a Nvidia vendor-financing wobble or broader risk-off in tech credit could tighten financing conditions and widen spreads across unrelated credit and structured-credit books, and the equity-bond rebalancing feedback loop described is a mechanism worth watching for correlated drawdowns in both asset classes.",
-      "key_claims": [
-        "Per WSJ, OpenAI's annualized revenue was roughly $50 billion at end of November, roughly flat versus two months earlier",
-        "Speaker Steve estimates something like a 4x increase in AI usage would be needed just for companies to break even or make a small profit, with far more needed to cover claimed profits and debt repayment",
-        "NASDAQ and S&P are cited as trading below their 200-day moving averages, which the speakers call a bearish technical signal",
-        "Speakers argue Nvidia provides residual-value guarantees on chips used as loan collateral for startups, functioning like a vendor-financing backstop across the AI ecosystem",
-        "Analogy drawn to AIG's pre-2008 CDS guarantees: loss of confidence in a guarantor's reliability can rapidly reprice collateral system-wide"
-      ],
-      "kind": "podcast",
-      "one_liner": "A macro-credit segment arguing OpenAI's stalling revenue growth and Nvidia's vendor-financing guarantees expose how AI capex is fundamentally a credit-cycle bet, with equity/bond rebalancing feedback loops that could tighten lending broadly.",
-      "published": "2026-12-07T12:00:00+00:00",
-      "recap": "Two commentators (Jeff and Steve) discuss a WSJ report that OpenAI's annualized revenue stalled near $50 billion into November after a muted GPT-6.2 launch, following weaker token demand and usage limits once customers started paying. They frame this inside a broader AI-bubble thesis, drawing parallels to the dot-com fiber buildout and vendor financing by Nortel and Lucent. The central argument: AI capex is sustained by credit markets and by Nvidia acting as a vendor-financing backstop, guaranteeing residual chip values so lenders will extend credit to startups buying chips, similar in function to a credit-guarantee or CDS-like structure. They compare this to AIG's pre-2008 CDS guarantees: if confidence in Nvidia's ability to honor guarantees erodes even slightly, the value of chip collateral reprices sharply because the system has little margin for error. They also describe a reflexive mechanism: equity declines force balanced portfolios to sell bonds to rebalance into falling equities, which withdraws liquidity from bond markets funding data-center debt, which can deepen both equity and credit declines simultaneously. They cite the NASDAQ falling below its 200-day moving average and the S&P revisiting that threshold as bearish technical signals, alongside weak payroll data, as evidence the broader credit cycle is turning more defensive \u2014 not just AI-specific. They argue this traps the AI boom inside a worsening macro credit cycle, making it more cyclical than previously assumed, and conclude confidence that 'buying the dip' is no longer working reflects markets taking the bust scenario seriously for the first time.",
-      "score": 3,
-      "status": "ok",
-      "tags": [
-        "credit cycle",
-        "vendor financing",
-        "Nvidia",
-        "AI bubble",
-        "CDS analogy",
-        "collateral",
-        "macro"
-      ],
-      "terms": [
-        "SOFR -- Secured Overnight Financing Rate, the benchmark overnight rate for USD-denominated repo transactions",
-        "SPV -- Special Purpose Vehicle, a legal entity created to isolate financial risk, often used to raise debt off a parent company's balance sheet"
-      ],
-      "tier": "plumbing",
-      "title": "Open AI Just Gave a Warning You Can't Ignore",
-      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/5f0e74b5/ac8c91ab.mp3",
-      "watch": [
-        "Nvidia's delayed 10-Q filing and any disclosure on residual-value guarantees to chip buyers",
-        "Further commentary on OpenAI's actual Q4 revenue figures once confirmed beyond the WSJ report",
-        "NASDAQ/S&P price action relative to the 200-day moving average",
-        "Credit spreads on AI-linked debt (hyperscaler bonds, data-center SPV financing) for signs of repricing"
-      ]
-    },
-    "omfif.podbean.com/d59d8777-5fe6-3389-a72f-3b7468eb1875": {
-      "feed_name": "Invested: The OMFIF Podcast",
-      "implications": "Background, not actionable. It supports a view of a steep curve, with a sticky long end and front-end cuts, and of continued reserve-manager demand for short, high-quality paper. The gold swap and lending remarks touch on collateral and financing, but only lightly.",
-      "key_claims": [
-        "Castelli: short-duration government bonds outperformed long-duration bonds in 2026, and long-duration bonds were slightly negative.",
-        "Castelli: long-term yields can stay elevated even if central banks cut later in 2027, driven by inflation uncertainty, term premia, issuance and debt-sustainability concerns.",
-        "Castelli: reserve managers show 'dissatisfaction without displacement', diversifying around a dollar core, and the dollar broadly appreciated in 2026.",
-        "Salman: gold did not hedge broad sell-offs in 2026 because real yields and the dollar rose, and gold swaps are financing that must be reversed.",
-        "Castelli: bonds protect in growth-driven equity sell-offs but offer less protection in inflation or fiscal shocks, as in 2022."
-      ],
-      "kind": "podcast",
-      "one_liner": "A sovereign-asset-manager outlook for 2027 with useful rates and duration views plus reserve-management context, but it is mostly high-level allocation talk with little money-market plumbing.",
-      "published": "2026-12-10T14:44:26+00:00",
-      "recap": "Max Castelli and Philipp Salman of UBS Asset Management review 2026 and look ahead to 2027 from the viewpoint of sovereign investors and reserve managers. Castelli says markets absorbed a lot in 2026: geopolitical conflict, higher oil prices, persistent inflation and a more hawkish rate backdrop than expected. Equities held up on earnings and AI investment, and several non-US markets did well. Short-duration government bonds earned positive carry and outperformed long-duration bonds, which suffered as inflation and fiscal worries pushed yields up. Gold did not cushion broad volatility because real yields rose and the dollar was strong.\n\nThe 2027 base case is slower but resilient global growth, a low recession probability and a late-cycle environment. Castelli argues long-term yields can stay high even if central banks cut later in the year, because the long end reflects inflation uncertainty, term premia, sovereign supply and debt-sustainability confidence rather than policy rates. He therefore favours selective duration. Political risk is flagged, with elections in France, Italy and Poland that could bring volatility to European government bonds.\n\nOn fixed income, income is back, but income and diversification are not the same thing. Bonds hedge growth-driven equity sell-offs but not inflation or fiscal shocks, when stock-bond correlation turns positive, as in 2022. Philipp covers AI productivity, where gains may go to consumers rather than company profits, and EM as a strategic allocation. The dollar view is \"dissatisfaction without displacement\": reserve managers diversify around a dollar core. On gold, they say to separate the core unencumbered holding from any excess that could be swapped, lent or used for call writing. Central banks are also starting to adopt total portfolio approaches.",
-      "score": 3,
-      "status": "ok",
-      "tags": [
-        "rates",
-        "duration",
-        "term premia",
-        "reserve managers",
+        "forward guidance",
+        "AI trade",
         "USD",
-        "gold",
-        "EM debt",
-        "sovereign investors",
-        "Europe politics"
+        "Treasuries",
+        "hedge funds"
       ],
       "terms": [
-        "Term premia -- the extra yield investors demand to hold longer-dated bonds instead of rolling short-term ones",
-        "Total portfolio approach -- managing a portfolio against overall risk and return objectives rather than by separate asset-class buckets",
-        "Gold swap -- a transaction that provides temporary currency liquidity against gold without outright sale, effectively secured financing",
-        "Duration -- sensitivity of a bond's price to changes in interest rates"
+        "FOMC -- Federal Open Market Committee, the Fed body that sets US monetary policy",
+        "Forward guidance -- central bank communication about the likely future path of policy rates"
       ],
-      "tier": "macro",
-      "title": "The outlook for sovereign investors in 2027",
-      "url": "https://mcdn.podbean.com/mf/web/7auav2uyiqejqt67/UBS_Dec_mixdown6aet8.mp3",
+      "tier": "credit",
+      "title": "Unhedged Live: Lessons from 2026",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b1af7d4dec3a773ed0889d5/media.mp3",
       "watch": [
-        "Long-end yields and term premia versus front-end cuts later in 2027",
-        "French, Italian and Polish elections and spillovers into European government bond spreads",
-        "Signs of active central-bank dollar selling, as opposed to valuation effects",
-        "Stock-bond correlation under inflation or fiscal shocks"
+        "Warsh's post-FOMC press conference and any hawkish messaging",
+        "Further hikes and front-end volatility as forward guidance fades",
+        "Stress in AI and hyperscaler debt issuance as borrowing costs rise",
+        "The dollar's reaction if the AI trade breaks"
       ]
     }
   }
