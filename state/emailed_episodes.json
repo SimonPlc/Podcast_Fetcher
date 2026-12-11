@@ -5291,6 +5291,48 @@
       "title": "Kirkland & Ellis Sees More Distressed Lenders Flipping Company Boards",
       "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/74c40eda-7687-4cd4-a36f-b4d601465d88/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894"
     },
+    "752a81e6-9300-497b-bcf4-88906158033c": {
+      "feed_name": "Cloud 9fin",
+      "implications": "Background, not actionable for repo or rates. For the credit side, it argues for checking data-center revenue share in LevFin names, and it flags the bank-side angle: banks are offloading data-center project loans and the OCC is warning on opaque financing.",
+      "key_claims": [
+        "About $7 trillion of data-center capex is expected through 2030 (Brewster).",
+        "Madison Air raised almost $3 billion of TLB to fund a German acquisition, and Wells Fargo accelerated the timeline on strong demand.",
+        "Vertiv, with about 85% of revenue from data centers, was upgraded to investment grade by S&P in February.",
+        "Flow Control gets about 40% of revenue from data-center cooling, and banks indicated roughly $1 billion of debt.",
+        "Interviewees see 2027-28 as protected by contracts, with real concern emerging around 2029.",
+        "ING shopped a roughly $500 million portfolio of mostly data-center project finance loans."
+      ],
+      "kind": "podcast",
+      "one_liner": "Leveraged-finance color on credit exposure to AI data-center 'picks and shovels' borrowers; useful as a thematic credit read but with no money-market, rates or structured-credit content.",
+      "published": "2026-12-11T15:51:59+00:00",
+      "recap": "9fin's Lucy Brewster discusses her story on how the AI data-center build-out is feeding demand for ancillary businesses in the leveraged loan and high-yield markets, such as HVAC and cooling, utilities, construction and freight. She cites roughly $7 trillion of expected data-center capex through 2030 as the gravitational pull behind this. Examples include Madison Air, which raised almost $3 billion of term loan B to fund a German acquisition (Wells Fargo accelerated syndication on strong demand), Vertiv, which S&P upgraded to investment grade in February and which gets about 85% of revenue from data centers, and Flow Control, where data-center cooling is about 40% of revenue and banks indicated roughly $1 billion of debt.\n\nEarlier in the year the data-center angle was a selling point in credit stories, as in a freight acquisition by Greenbrier equity group. Since the midterm elections and a cooling of AI enthusiasm, borrowers have shifted tone. Madison Air now stresses that data-center cooling is one of 15 commercial growth markets. Portfolio managers say they are cautiously optimistic and look credit by credit at cash flow and customer bases rather than growth stories. Their main worry is hidden overconcentration: portfolios that look diversified across sectors may all depend on the same construction cycle. They do not expect mass defaults if builds slow. Interviewees see 2027-28 as protected by existing contracts and projects, with the picture getting murkier around 2029, when leverage taken on at data-center-driven valuations could look too high. Brewster also notes an OCC warning on bank credit risk from opaque AI financing arrangements, and ING shopping a roughly $500 million portfolio of mostly data-center project finance loans.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "leveraged finance",
+        "credit",
+        "AI",
+        "data centers",
+        "TLB",
+        "concentration risk",
+        "bank exposure"
+      ],
+      "terms": [
+        "TLB -- term loan B, a broadly syndicated institutional leveraged loan",
+        "OCC -- Office of the Comptroller of the Currency, US national bank regulator",
+        "Hyperscalers -- the largest cloud and data-center operators",
+        "Syndication -- the process of banks distributing a loan or bond to investors"
+      ],
+      "tier": "credit",
+      "title": "Syndication Nation \u2014 Is data center debt quietly concentrating your portfolio?",
+      "url": "https://media.transistor.fm/991db804/570498c0.mp3",
+      "watch": [
+        "Further bank sell-downs of data-center project finance loan portfolios",
+        "OCC and other regulator warnings on AI-related financing risk",
+        "Whether LevFin borrowers keep de-emphasising data-center revenue in marketing",
+        "Leverage levels on deals priced off data-center growth ahead of 2029"
+      ]
+    },
     "76e38c11-d351-4bd9-84f7-b51400902c9d": {
       "feed_name": "Asia Centric",
       "implications": "Background, not actionable -- this is a retail equity-flows and consumer fintech story with no direct bearing on repo, funding, collateral, rates policy, or credit/structured credit markets, aside from a passing, non-quantified mention of hyperscaler bond issuance and GPU-backed loans.",
@@ -5647,6 +5689,51 @@
       "tier": "broad",
       "title": "Building AI Systems for Capital Markets",
       "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD1461785237.mp3"
+    },
+    "7cb48ad2-f56f-11f1-9ffc-9340a3851b12": {
+      "feed_name": "The Macro Trading Floor",
+      "implications": "The Fed is pushing front-end real rates higher and tolerating tighter credit conditions. That argues against assuming a quick pivot, and against relying on the 5\u201310y sector as a hedge if data stay hot. Neocloud and AI financing stress is worth monitoring for credit spread and CDS spillover. The item has no direct repo or funding-market content.",
+      "key_claims": [
+        "Dot plot implied about 2.5 hikes in 2027, one dot short of a three-hike median (Peccatiello)",
+        "Fed projects core PCE falling to 2.7% by end-2027 from about 3.3%, with unemployment rising about 20bp (Peccatiello)",
+        "A 5% S&P drawdown would need a 50\u201360bp 10y rally for the bond hedge to offset it (Peccatiello)",
+        "Warsh said a stronger dollar is welcome and that tighter financial conditions are wanted (Peccatiello's account)",
+        "Long-short momentum from Dec 10 to year-end has worked 24 of 26 years since 2000, with a median return of about 1.9% (Donnelly)"
+      ],
+      "kind": "podcast",
+      "one_liner": "Macro podcast on a hawkish Fed (dot plot near three 2027 hikes, Warsh preferring tighter financial conditions), with AI/neocloud credit-financing stress and a view that the 5\u201310y bond hedge is unreliable. Strong on rates policy, lighter on plumbing.",
+      "published": "2026-12-11T14:30:00+00:00",
+      "recap": "Alfonso Peccatiello and Brent Donnelly react to the December FOMC. The dot plot showed roughly two and a half hikes for 2027, one dot short of a three-hike median, which Alf had called. Chair Warsh was described as using a financial conditions index that excludes equities. He said a stronger dollar is welcome because it lowers inflation, and that conditions should be tighter to bring aggregate demand closer to supply. Despite this, bonds and the dollar barely reacted. The hosts say that was because the equity selloff, driven by fears about AI credit, was feeding into both.\n\nAlf argues the Fed is effectively selling a call on risk assets, capping the upside, while a Fed put sits far below. He puts the put near 6,500 on the S&P, or 6,240 by his other figure, and the call near 7,700. His case is that the Fed's projections look optimistic. Core PCE is projected to fall to 2.7% by end-2027 from roughly 3.3%, and unemployment is projected to rise to about 4.2%. He notes four-week average jobless claims are at a record low. He questions the consensus trade of buying 5\u201310y bonds as an equity hedge, because a 5% S&P drawdown would need roughly 50\u201360bp of rally in the 10y to offset it.\n\nBrent stresses stress in neocloud financing. Project cancellations, CDS moves and delayed IPOs are feeding into the real economy. He also raises a possible capital-outflow risk for the dollar, a supply-shock labour market, and negative US population growth. On FX, Alf's regression shows AUD, NZD, MXN and ZAR sell off most reliably on Nasdaq drops, while CHF, JPY and CAD are poor risk proxies. Brent also describes a December momentum seasonality that has worked in 24 of 26 years.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "rates",
+        "front-end",
+        "AI credit",
+        "neocloud financing",
+        "dollar",
+        "CDS",
+        "duration hedge",
+        "seasonality"
+      ],
+      "terms": [
+        "FCI -- financial conditions index, a composite of rates, spreads, equities and the dollar used to gauge financial tightness",
+        "CDS -- credit default swap, a derivative that insures against a borrower's default",
+        "Dot plot -- the FOMC's chart of individual members' projections for the policy rate",
+        "Core PCE -- the core personal consumption expenditures price index, the Fed's preferred inflation gauge"
+      ],
+      "tier": "macro",
+      "title": "Warsh Likes Tighter Financial Conditions: What About Your Portfolio?",
+      "url": "https://traffic.megaphone.fm/ALFINVESTMENTSTRATEGYBV3754498356.mp3",
+      "watch": [
+        "Next core PCE/CPI prints versus the Fed's 2.7% end-2027 projection",
+        "Unemployment rate and jobless claims, with a drop below 4% as the hawkish risk",
+        "Neocloud/AI project cancellations, financing stress and related CDS",
+        "Whether Fed pricing for a January hike rises",
+        "Equity levels near the S&P 6,500 put area",
+        "Capital-flow signs in the dollar"
+      ]
     },
     "7d156235-f387-442d-92d2-b4ba0105ac94": {
       "feed_name": "Odd Lots",
@@ -8794,6 +8881,39 @@
         "Rating agency responses to the unusually high (9%) stressed share of the loan market versus CCC-only (4-5%)",
         "Further evolution of CLO documentation allowing new-money participation in restructurings"
       ]
+    },
+    "d46726bb-52ab-4797-a704-b51d011fdbd1": {
+      "feed_name": "Money Stuff: The Podcast",
+      "implications": "Background, not actionable. The episode has no money-market, rates or credit content beyond a brief convertible-bond covenant anecdote.",
+      "key_claims": [
+        "Levine says NYSE and Nasdaq have moved to about 23-hour, 5-day trading, with a break between 8 and 9pm.",
+        "Levine describes a convertible bond where a failure to de-legend the bonds triggered an extra 50 basis points of interest. Missing the grace period led to default, and a hedge fund that bought at about 70 reportedly got par.",
+        "The SEC alleges Freedom Holdings did not actually buy the IPO shares that customers believed they owned."
+      ],
+      "kind": "podcast",
+      "one_liner": "A Money Stuff podcast covering 23-5 equity trading, grantor retained annuity trusts and a brokerage fraud case. It has almost no rates, repo or credit content.",
+      "published": "2026-12-11T17:36:59+00:00",
+      "recap": "This Money Stuff episode is hosted by Matt Levine with Mary Childs filling in. It opens with banter and a Columbia class on legal and financial arbitrage. Levine tells a convertible bond anecdote. An issuer forgot to remove the restrictive legend from its 144A bonds by the indenture deadline. That triggered an extra 50 basis points of interest. The company then missed the grace period for paying that interest, so it was in default. A hedge fund that had bought the bonds at around 70 reportedly recovered par.\n\nThe main market-structure topic is the move by the NYSE and Nasdaq to roughly 23-hour, 5-day trading. Levine argues that always-on trading erodes the old rhythm of releasing news after the close and then aggregating views in an opening auction. People who read news more slowly can be picked off by faster computers. He also says that thin overnight liquidity and wider spreads probably favour market makers over retail. He cites a meme-stock ETF that traded at a big premium to NAV once arbitrageurs stopped quoting after 4pm.\n\nThe next segment covers grantor retained annuity trusts (GRATs). A paper treats them as implied options given to heirs. It finds that executives with GRATs show more positive skewness in returns. GRATs also tend to be created near stock-price lows.\n\nThe last segment covers an SEC action against Freedom Holdings. The SEC alleges the broker told customers it bought IPO shares for them but never did. Levine compares the model to a sportsbook that faces its customers. The episode closes with a joke about the newsletter's send time drifting later.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "equity market structure",
+        "24-hour trading",
+        "GRATs",
+        "brokerage fraud",
+        "convertible bonds"
+      ],
+      "terms": [
+        "GRAT -- grantor retained annuity trust, an estate-planning vehicle that passes asset appreciation above a hurdle rate to heirs with little or no gift tax",
+        "144A -- SEC Rule 144A, which allows resale of restricted securities to qualified institutional buyers",
+        "NAV -- net asset value",
+        "ETF -- exchange-traded fund",
+        "IPO -- initial public offering"
+      ],
+      "tier": "credit",
+      "title": "Lunch With Levine",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/ee4336cb-155f-4488-90e0-b1400134e40e/d46726bb-52ab-4797-a704-b51d011fdbd1/audio.mp3?utm_source=Podcast&in_playlist=77e6a3a7-290d-4a82-8164-b14001353ef2",
+      "watch": []
     },
     "d48864e5-24e3-4186-b8de-b4de00f38870": {
       "feed_name": "Money Stuff: The Podcast",

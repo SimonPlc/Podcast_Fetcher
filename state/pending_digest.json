@@ -88,6 +88,51 @@
         "The dollar's reaction if the AI trade breaks"
       ]
     },
+    "7cb48ad2-f56f-11f1-9ffc-9340a3851b12": {
+      "feed_name": "The Macro Trading Floor",
+      "implications": "The Fed is pushing front-end real rates higher and tolerating tighter credit conditions. That argues against assuming a quick pivot, and against relying on the 5\u201310y sector as a hedge if data stay hot. Neocloud and AI financing stress is worth monitoring for credit spread and CDS spillover. The item has no direct repo or funding-market content.",
+      "key_claims": [
+        "Dot plot implied about 2.5 hikes in 2027, one dot short of a three-hike median (Peccatiello)",
+        "Fed projects core PCE falling to 2.7% by end-2027 from about 3.3%, with unemployment rising about 20bp (Peccatiello)",
+        "A 5% S&P drawdown would need a 50\u201360bp 10y rally for the bond hedge to offset it (Peccatiello)",
+        "Warsh said a stronger dollar is welcome and that tighter financial conditions are wanted (Peccatiello's account)",
+        "Long-short momentum from Dec 10 to year-end has worked 24 of 26 years since 2000, with a median return of about 1.9% (Donnelly)"
+      ],
+      "kind": "podcast",
+      "one_liner": "Macro podcast on a hawkish Fed (dot plot near three 2027 hikes, Warsh preferring tighter financial conditions), with AI/neocloud credit-financing stress and a view that the 5\u201310y bond hedge is unreliable. Strong on rates policy, lighter on plumbing.",
+      "published": "2026-12-11T14:30:00+00:00",
+      "recap": "Alfonso Peccatiello and Brent Donnelly react to the December FOMC. The dot plot showed roughly two and a half hikes for 2027, one dot short of a three-hike median, which Alf had called. Chair Warsh was described as using a financial conditions index that excludes equities. He said a stronger dollar is welcome because it lowers inflation, and that conditions should be tighter to bring aggregate demand closer to supply. Despite this, bonds and the dollar barely reacted. The hosts say that was because the equity selloff, driven by fears about AI credit, was feeding into both.\n\nAlf argues the Fed is effectively selling a call on risk assets, capping the upside, while a Fed put sits far below. He puts the put near 6,500 on the S&P, or 6,240 by his other figure, and the call near 7,700. His case is that the Fed's projections look optimistic. Core PCE is projected to fall to 2.7% by end-2027 from roughly 3.3%, and unemployment is projected to rise to about 4.2%. He notes four-week average jobless claims are at a record low. He questions the consensus trade of buying 5\u201310y bonds as an equity hedge, because a 5% S&P drawdown would need roughly 50\u201360bp of rally in the 10y to offset it.\n\nBrent stresses stress in neocloud financing. Project cancellations, CDS moves and delayed IPOs are feeding into the real economy. He also raises a possible capital-outflow risk for the dollar, a supply-shock labour market, and negative US population growth. On FX, Alf's regression shows AUD, NZD, MXN and ZAR sell off most reliably on Nasdaq drops, while CHF, JPY and CAD are poor risk proxies. Brent also describes a December momentum seasonality that has worked in 24 of 26 years.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "rates",
+        "front-end",
+        "AI credit",
+        "neocloud financing",
+        "dollar",
+        "CDS",
+        "duration hedge",
+        "seasonality"
+      ],
+      "terms": [
+        "FCI -- financial conditions index, a composite of rates, spreads, equities and the dollar used to gauge financial tightness",
+        "CDS -- credit default swap, a derivative that insures against a borrower's default",
+        "Dot plot -- the FOMC's chart of individual members' projections for the policy rate",
+        "Core PCE -- the core personal consumption expenditures price index, the Fed's preferred inflation gauge"
+      ],
+      "tier": "macro",
+      "title": "Warsh Likes Tighter Financial Conditions: What About Your Portfolio?",
+      "url": "https://traffic.megaphone.fm/ALFINVESTMENTSTRATEGYBV3754498356.mp3",
+      "watch": [
+        "Next core PCE/CPI prints versus the Fed's 2.7% end-2027 projection",
+        "Unemployment rate and jobless claims, with a drop below 4% as the hawkish risk",
+        "Neocloud/AI project cancellations, financing stress and related CDS",
+        "Whether Fed pricing for a January hike rises",
+        "Equity levels near the S&P 6,500 put area",
+        "Capital-flow signs in the dollar"
+      ]
+    },
     "924ca34d-9f53-4440-a193-f3cc5064d579": {
       "feed_name": "Eurodollar University",
       "implications": "Background with a credit tilt, not a clear catalyst. It reinforces the case for watching private credit and insurer funding channels, BDC discounts, and data-center project-finance and ABS pricing as stress gauges. It has no direct repo or collateral content.",
