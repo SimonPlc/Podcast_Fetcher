@@ -1,5 +1,51 @@
 {
   "queued": {
+    "60e85a10-3d08-4b45-8a04-d1a632c184e3": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "Treat this as a colour piece on funding stress in Ginnie Mae servicing and on front-end supply risk, not a catalyst. Watch advance-financing lines and bank appetite for lending to non-bank mortgage servicers, as well as T-bill and coupon auction tails. The QE-restart call is Whalen's view, not a base case.",
+      "key_claims": [
+        "Whalen says the Fed hiked 25bp and signaled two or three more hikes next year, with a unanimous vote.",
+        "Servicers must buy delinquent Ginnie Mae loans out of pools and advance P&I, and Whalen says refinance volume is far below 2020 levels, so there is less payoff cash to fund this.",
+        "Stan Middleman said he has about $500 million in advances, rising to roughly $1 billion by January.",
+        "Whalen says the Treasury must roll about $9 trillion of T-bills next year and warns a bad auction could force a Fed QE restart.",
+        "NAR November existing home sales fell 6.2% month on month and 14.7% year on year to 3.49 million, the lowest since July 2010.",
+        "Bank utilization is about 55%, and loss rates have fallen quarter after quarter since 2024, according to Whalen."
+      ],
+      "kind": "podcast",
+      "one_liner": "Whalen warns that tighter Ginnie Mae servicer advance rules, a heavy 2027 T-bill rollover and a possible QE restart create liquidity and Treasury auction risk, though the argument is opinionated and mortgage-heavy.",
+      "published": "2026-12-12T11:00:00+00:00",
+      "recap": "Chris Whalen reacts to the final FOMC meeting of the year. The episode's transcript describes a quarter-point hike with signals of two or three more next year. Whalen says the 10-year barely moved and sits just under 5%. He expects a relatively flat curve and says the real question is what happens when something breaks, such as a bad Treasury auction or the failure of a large mortgage company.\n\nHis main plumbing argument concerns Ginnie Mae servicing. Delinquency rules are reverting to pre-COVID norms, so borrowers get one chance to cure rather than several. Servicers must then buy loans out of pools and advance principal and interest to bondholders. In 2020 the Fed's rate cuts triggered a refinance boom, and the payoff cash, which sits in the system for about 45 days, funded those advances. Refinance volume is now far lower, so servicers must use their own cash or borrow. Stan Middleman told him he has about $500 million of his own money out in advances, rising to $1 billion by January. Whalen expects banks to eventually cut off weaker lenders and some to fail. He expects a liquidity crisis in 2027.\n\nHe criticises Chair Warsh for saying housing is outside the Fed's mandate, citing the Fed's past MBS purchases. He argues the Treasury must roll about $9 trillion of T-bills, and that a weak auction would force the Fed to restart QE and end the inflation fight. He also covers weak existing home sales (3.49 million annualized pace, the lowest since July 2010), low bank utilization of about 55%, and his short positions in consumer lenders. He ends on gold, arguing it is hacked through paper shorts, and promoting his sponsor Monetary Metals.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "Ginnie Mae",
+        "servicer advances",
+        "Treasury auctions",
+        "T-bills",
+        "mortgage liquidity",
+        "QE",
+        "gold"
+      ],
+      "terms": [
+        "Ginnie Mae -- Government National Mortgage Association, which guarantees MBS backed by FHA/VA and other government-insured loans",
+        "Servicer advances -- principal and interest a mortgage servicer pays to bondholders when borrowers are delinquent",
+        "FOMC -- Federal Open Market Committee, the Fed's rate-setting body",
+        "QE -- quantitative easing, central bank asset purchases",
+        "NDFI -- non-depository financial institution",
+        "FHA/VA -- federal government mortgage insurance and guarantee programs"
+      ],
+      "tier": "broad",
+      "title": "#444 Chris Whalen: The Fed Can't Ignore Housing, Liquidity Is the Biggest Risk of 2027 & Can Gold Be Hacked?",
+      "url": "https://traffic.megaphone.fm/APO1122040430.mp3",
+      "watch": [
+        "Treasury auction tails and bill supply in 2027",
+        "Bank warehouse and advance-line appetite for non-bank mortgage servicers",
+        "Ginnie Mae delinquency and buyout trends",
+        "Whether the 10-year approaches 6%",
+        "Fed commentary on balance sheet and QE"
+      ]
+    },
     "645e3e96-1e2e-45ff-b457-b51c0157aede": {
       "feed_name": "The Credit Edge",
       "implications": "For a credit and rates book, the call is to start 2027 defensive (BBB, BB, high-quality floating-rate loans) and prefer duration over credit risk, with the aim of re-risking into performing CCCs once there is clarity on rates and AI. The CLO structural constraint and the loan CCC wedge matter for anyone financing loan or CLO collateral. The move toward private-market AI funding is a technical tailwind for IG index supply.",
