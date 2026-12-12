@@ -3628,6 +3628,44 @@
         "Treasury yield reaction to fiscal news given Posen's view that R is now near/above G"
       ]
     },
+    "5e7c7226-9b0e-465e-91e5-5e4228f9aec2": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "Background, not actionable. The only link to a rates book is the regime framing for why trend funds short bonds: rising rates, inflation and a steep curve. It says nothing on funding, repo or credit.",
+      "key_claims": [
+        "SocGen CTA index up ~10.8% and Trend Index ~11.35% year to date, with December roughly flat (host)",
+        "Katie says trend equity exposure has fallen to near neutral since the summer, while managers remain short bonds",
+        "Katie says shorting bonds works best in rising-rate or inflationary regimes with a steep curve, and is dangerous when rates are falling",
+        "Quantica paper: bonds have fallen short as a diversifier since 2000, and managed futures has been more beneficial than bonds over the past six years",
+        "Katie says AI risk spread from equities into bonds, commodities and the dollar in Q4 (beta expansion)"
+      ],
+      "kind": "podcast",
+      "one_liner": "A managed-futures/trend-following discussion with a bond-regime segment, but it has little connection to repo, funding or credit plumbing and is mostly background for a financing trader.",
+      "published": "2026-12-12T05:00:00+00:00",
+      "recap": "Alan Dunne, sitting in for Niels, hosts Katie from AlphaSimplex. They open with year-to-date managed futures performance. The SocGen CTA index is up about 10.8% on the year and the Trend Index about 11.35%, with December quiet. By quarter, the trend index was up roughly 7 in Q1, just under 2 in Q2 and about 6 in Q3, then down about 4 in Q4. Katie says each asset class had a moment: equities in the first half, fixed income in Q3, and FX in Q4 with a big dollar move. Faster-than-medium speed models worked better this year, especially in commodities. She argues AI became a cross-asset theme in Q4, hitting bonds, commodities and the dollar. She calls this beta expansion risk. Trend equity exposure is now close to neutral, while positioning is still short bonds.\n\nThe core segment covers a Quantica paper, When Bonds Fall Short. It argues bonds have diversified poorly since 2000 and that managed futures has helped portfolios more than bonds over the past six years. Katie adds her own papers, Bonds Behaving Badly and The Short of Shorting Bonds. She says that when inflation is high, the bond-stock correlation turns positive and bond volatility rises. Shorting bonds works in rising-rate regimes, particularly with a steep curve, and is dangerous in falling-rate regimes.\n\nThe rest is a retrospective on her 2014 book Trend Following. It covers 800 years of data, skewness arising from aggregate risk-taking, turbulence and cross-asset shocks, replication, ETFs, crisis alpha, and the unsolved problem of timing trend.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "managed futures",
+        "trend following",
+        "bonds",
+        "CTA",
+        "rates regime"
+      ],
+      "terms": [
+        "CTA -- Commodity Trading Advisor, a managed futures manager",
+        "Trend following -- a strategy that takes positions in the direction of recent price moves across futures markets",
+        "Crisis alpha -- returns a strategy earns during market stress or equity drawdowns",
+        "Portable alpha -- separating an alpha strategy from its beta exposure so it can be layered over a core portfolio",
+        "Managed futures -- systematic futures trading strategies, typically trend-following"
+      ],
+      "tier": "quant",
+      "title": "SI430: When Your Safe Haven Becomes the Risk ft. Katy Kaminski",
+      "url": "https://episodes.captivate.fm/episode/5e7c7226-9b0e-465e-91e5-5e4228f9aec2.mp3",
+      "watch": [
+        "Whether trend equity exposure, now near neutral, pivots into a new regime",
+        "Whether the curve keeps flattening while trend funds stay short bonds"
+      ]
+    },
     "5f718510-6aee-4234-8f78-309c17074b01": {
       "feed_name": "The Julia La Roche Show",
       "implications": "Background, not actionable for a repo/financing desk \u2014 this is a retail-oriented macro/asset-allocation conversation about gold, energy equities and long-bond avoidance, with only a passing, non-technical mention of Treasury buybacks and no discussion of repo, funding markets, or credit.",
