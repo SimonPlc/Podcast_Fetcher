@@ -8697,6 +8697,51 @@
         "SoftBank CDS levels as a proxy for AI-related credit risk appetite"
       ]
     },
+    "cca71432-8776-419d-bf29-f47b3bf9d924": {
+      "feed_name": "Eurodollar University",
+      "implications": "This is directional macro colour that supports curve-flattening and eventual-easing views, with credit risk skewed to AI-linked and weak-labour-market names. It is background, not a plumbing catalyst. The claims are asserted rather than evidenced with levels.",
+      "key_claims": [
+        "The US Treasury 2s5s curve inverted at the Fed meeting on Wednesday; the German curve inverted the day before, in the same part of the curve (host's account).",
+        "The Canadian curve has flattened sharply, with 2-year yields reflecting expected BoC tightening and the 10-year yield falling since late September (host).",
+        "Chinese central government bond yields are at record lows (host).",
+        "Euro area employment growth in Q3 was reported as zero (host).",
+        "US and Canadian unemployment rates are improving partly because participation is falling, per the host."
+      ],
+      "kind": "podcast",
+      "one_liner": "Macro commentary on synchronized 2s5s curve inversions in the US and Germany (plus Canada and China) as a demand-destruction and credit-cycle warning. It is relevant to rates positioning but light on plumbing detail and heavily narrative.",
+      "published": "2026-12-13T12:00:00+00:00",
+      "recap": "The host argues that bond markets are not driven only by central banks, and that this week's synchronized curve inversions show it. The US Treasury 2s5s curve inverted during the Fed meeting on Wednesday. The German curve had inverted the day before, in the same part of the curve (the host says the German inversion was at roughly the 2-year to 6-year point). Canada's curve has flattened sharply, with the 2-year pricing further Bank of Canada tightening while the 10-year has fallen since late September. Chinese government bond yields are at record lows.\n\nThe host reads the 2s5s inversion as a gap between near-term policy expectations, which stay hawkish, and what the economy can sustain over the next few years. He describes forward-rate markets as having a \"frown\": a bit more tightening priced near term, then eventual cuts.\n\nHe cites several common drivers. First, the \"resilience\" narrative is misleading. The economy did not collapse after the March-April 2026 oil spike tied to the Iran conflict, but hiring has stalled. US and Canadian unemployment rates look better only because participation is falling, and euro area employment growth hit zero in Q3. Second, the energy shock acts like a tax and may cause demand destruction before second-round inflation effects appear. Third, he points to a deteriorating credit cycle and concentrated AI-related borrowing for data centers, chips and power. Fourth, he cites China's weak banking system, which he says is impaired lending rather than a bank run.\n\nHe concludes that the curves are pricing a growing demand for safety over central-bank confidence. He also promotes a webinar and a gold-yield sponsor.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "yield curve",
+        "inversion",
+        "Fed",
+        "ECB",
+        "Bund",
+        "Canada",
+        "China",
+        "AI credit",
+        "recession"
+      ],
+      "terms": [
+        "2s5s -- the spread between the 2-year and 5-year government bond yields; a negative value means the curve is inverted between those maturities",
+        "Bund -- German federal government bond, the euro-area benchmark",
+        "Maples -- market slang for Canadian government bonds",
+        "Forward rate curve -- market-implied future short-term interest rates derived from futures or swaps pricing"
+      ],
+      "tier": "plumbing",
+      "title": "Germany Just Triggered One of the Biggest Economic Warning Signs",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/55f40606/bb68bf3d.mp3",
+      "watch": [
+        "Whether the US 2s10s inverts, as the host says it is approaching",
+        "Fed and ECB communication versus forward-rate pricing of later cuts",
+        "US and euro area labour data, especially participation and hiring",
+        "Credit spreads and issuance tied to the AI capex and data-centre financing boom",
+        "Bank of Canada tightening expectations versus the falling 10-year yield"
+      ]
+    },
     "cd35cf8e-d1f1-4752-8183-b4b90095f456": {
       "feed_name": "Asia Centric",
       "implications": "Background, not directly actionable for repo/collateral desks, but useful context: BOJ/BOK tightening paths and a possible Taiwan hike matter for regional front-end rates, the US long-end/curve-control speculation ahead of Jackson Hole is worth tracking for term-premium and duration positioning, and PBOC's new offshore CNY settlement channel in Hong Kong is relevant to CNH funding and collateral flows.",
