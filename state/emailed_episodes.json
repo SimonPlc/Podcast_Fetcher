@@ -5311,6 +5311,49 @@
         "Fed guidance and policy path under the referenced new Fed chair"
       ]
     },
+    "6e61337a-f684-11f1-80fb-8bde72b3f124": {
+      "feed_name": "Monetary Matters",
+      "implications": "Mostly a bearish narrative; the useful piece is the claim that BB spreads look too tight relative to a structural distance-to-default measure. Treat it as a view to test against actual spread and vol data, not a catalyst. Little here on repo or funding.",
+      "key_claims": [
+        "Robinson: AI is a roughly $1\u20131.5 trillion private-sector QE, with only about $90\u2013200 billion actually deployed as capex.",
+        "Robinson: Amazon and Microsoft took senior debt-like claims in the labs rather than equity, so they would be paid ahead of equity holders in a bankruptcy.",
+        "Robinson: tariffs reached about 1.5% of disposable income, and a recession began last year, masked by AI spending.",
+        "Robinson: his BB/Russell 2000 distance-to-default measure has dropped sharply while BB spreads of about 2% have not yet repriced, so spreads could jump.",
+        "Host: both OpenAI and Anthropic hold more than $100 billion in cash, and Anthropic's quarterly growth was about 42%, which pushes against the bankruptcy thesis."
+      ],
+      "kind": "podcast",
+      "one_liner": "A macro bear's thesis that AI capex financing is a deliberately over-levered setup for a mega-bankruptcy has a credit-stress angle, but the argument is speculative and thin on rates or plumbing.",
+      "published": "2026-12-12T23:32:00+00:00",
+      "recap": "George Robinson, a macro commentator, explains to the host why he turned bearish after being bullish on equities in 2022-24. He says a recession began last year and has been masked by AI spending, which he calls a private-sector QE. He puts the flow at about $1\u20131.5 trillion, but says only roughly $90\u2013200 billion has actually been deployed as capex. The rest sits as cash and deposits and feeds M2 and nominal GDP, which he credits with about 4% of nominal growth.\n\nHis central claim is that the AI labs, OpenAI and Anthropic, cannot meet their commitments, even though he accepts that AI revenue is real and large. He argues that funders such as Amazon and Microsoft deliberately took senior claims, such as convertibles, loans and leases, rather than straight equity. In his view that positions them to pick up the pieces in a bankruptcy, as in the railroads, 1980s Milken-era deals and the FTX case. He rejects the word bubble and calls it a deliberate stratagem. The host pushes back: both labs hold large cash balances, and revenue growth is very fast.\n\nOn the economy, he blames tariffs, which he says took about 1\u20131.5% of disposable income, along with a shrinking labor force and federal job cuts. He says there is no real fiscal stimulus, that the Fed is neither tight nor easy, and that there is little policy room left. He shows H.8 loans-and-leases growth and the M2 surge.\n\nHis credit argument is that credit is an option on enterprise value. In his model, the BB-rated or Russell 2000 proxy's distance to default has fallen sharply while spreads (about 2%) have barely moved. He expects volatility regime jumps to push spreads wider first, then equities, with a 20\u201350% drop in small caps possible.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "AI capex",
+        "credit",
+        "BB spreads",
+        "distance to default",
+        "macro",
+        "recession",
+        "bankruptcy"
+      ],
+      "terms": [
+        "H.8 -- the Federal Reserve's weekly release of assets and liabilities of commercial banks in the US",
+        "D2D -- distance to default, a structural-credit-model measure of how far a firm's asset value is from its default threshold, scaled by asset volatility",
+        "ARR -- annual recurring revenue",
+        "NFP -- nonfarm payrolls",
+        "PCE -- personal consumption expenditures",
+        "M2 -- a broad measure of the money supply"
+      ],
+      "tier": "plumbing",
+      "title": "George Robertson: AI Bankruptcies Risk Depression & a Bond Surge | Liability Bubble & Private Sector QE Unwind",
+      "url": "https://traffic.megaphone.fm/EWWMN5639790099.mp3",
+      "watch": [
+        "BB/HY spread moves versus equity volatility regimes",
+        "H.8 loans and leases growth and the M2 trend",
+        "AI lab financing structures and any seniority or convertible claims",
+        "Hyperscaler capex deployment versus announced funding"
+      ]
+    },
     "6f2e3be6-c6c6-4f7f-83df-b4ab009236f7": {
       "feed_name": "Asia Centric",
       "implications": "Background, not actionable \u2014 this is a China tech-equity and AI-industry story with no bearing on repo, funding markets, central-bank policy, or credit/structured-credit positioning.",
