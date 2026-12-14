@@ -1132,6 +1132,32 @@
       "title": "Why Investors Are Mispricing China in a G2 World",
       "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/992d604b-06ca-40cb-88b2-af6c016f5aa0/254a0aba-f4b6-40f3-b868-b4c700dfd772/audio.mp3?utm_source=Podcast&in_playlist=75a9f17c-2ff1-42c9-9a27-af6c016fae89"
     },
+    "27b6cda6-59be-434d-a67a-b51d014ebb2d": {
+      "feed_name": "Odd Lots",
+      "implications": "Background, not actionable. There is no financing, funding, rates or credit content.",
+      "key_claims": [
+        "Khan says AI labs do not need an antitrust exemption to coordinate on safety, citing existing FTC/DOJ guidance.",
+        "Khan says NYC's quantum lab deal with NYU puts in about $30 million in return for a 15% share of future commercialized IP revenue.",
+        "Khan says an AI bubble bursting could consolidate the market if the policy response allows big firms to buy up the smaller ones."
+      ],
+      "kind": "podcast",
+      "one_liner": "An Odd Lots live interview with Lina Khan on AI antitrust and NYC economic development, with no money-market, rates or credit content.",
+      "published": "2026-12-14T09:00:00+00:00",
+      "recap": "This is a live Odd Lots episode in which Joe Weisenthal and Tracy Allaway interview Lina Khan. She is the former FTC chair and now chair of the New York City Economic Development Corporation. The conversation covers AI regulation and competition policy.\n\nKhan says the AI labs' claim that they need an antitrust exemption to coordinate on safety is overstated. She notes that old FTC and DOJ guidance already treats industry cooperation on cybersecurity and safety as generally acceptable. She rejects the 'national champion' argument for going easy on Nvidia, citing historical evidence that coddling monopolies hurts innovation. She also points out that Nvidia is the firm accused of sidestepping export controls. She discusses CUDA lock-in as a possible antitrust concern and mentions a prior DOJ investigation into Nvidia. She also covers incumbents like Google using their market power to bootstrap into AI, and the cross-investments between Microsoft, Amazon and Google and the AI labs.\n\nShe describes the Trump-era FTC as having drifted into a pay-to-play system. She argues AI should be assessed layer by layer, using either competitive-market tools or a public-utility toolkit with structural separation and non-discrimination rules. On New York City, she describes deals in which the city takes a revenue share or board seats, such as a roughly $30 million quantum lab investment with NYU for a 15% share of future IP revenue. She also describes rethinking tax-break-driven development. On a possible AI bubble, she says the policy response, especially whether acquisitions are allowed, would decide whether the market consolidates.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "antitrust",
+        "AI regulation",
+        "Nvidia",
+        "off-topic"
+      ],
+      "terms": [],
+      "tier": "plumbing",
+      "title": "Lina Khan on the Right Way to Regulate AI",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/27b6cda6-59be-434d-a67a-b51d014ebb2d/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": []
+    },
     "286e821c-2407-41ff-888c-b51900416d42": {
       "feed_name": "Odd Lots",
       "kind": "podcast",
