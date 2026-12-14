@@ -5297,6 +5297,41 @@
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/6c3646fe-afa0-45cf-8682-b500015998ac/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
       "watch": []
     },
+    "6d888a01-f2ed-40e4-a764-d6b0257ad860": {
+      "feed_name": "Flirting with Models",
+      "implications": "Background, not actionable. The only link to the reader's book is a speculative, unsupported remark that an AI-capex-driven credit crunch could trigger the next quant drawdown.",
+      "key_claims": [
+        "Median rolling R-squared of managers to nine style factors: about 15% in mid-2010s, above 40% in the winter, about 28% now (Benakiva)",
+        "Man Numeric's winter-period R-squared peaked near 55%, with residual alpha around minus 4% annualized",
+        "Universe value loading was about 1 at the winter peak and is about 0.4 now",
+        "Benakiva speculates the next quant winter could stem from an AI-spending-driven credit crunch or multi-strat de-grossing"
+      ],
+      "kind": "podcast",
+      "one_liner": "Quant equity manager discussion of factor dependence in systematic long-only equity strategies; only a passing credit-crunch remark touches the reader's asset classes.",
+      "published": "2026-12-14T05:00:00+00:00",
+      "recap": "Corey Hofstein interviews Ori Benakiva of Man Numeric about the third paper in their Quant Renaissance series, 'Who's ready for the next quant winter'. The paper regresses monthly gross active returns of global long-only core equity managers (benchmarked to MSCI World) on nine generic style factors. It compares three periods: 2010-17, the 2018-20 quant winter, and the rebound from 2021. Median rolling R-squared was about 15% in the mid-2010s, rose above 40% during the winter, and has since fallen to about 28%. A quarter of managers had R-squared above 50% in the winter, versus about 5% now. Value loading across the universe was around 1 at the winter peak and is about 0.4 today. Man Numeric ranked at the top of its peers on factor dependence and at the bottom on residual alpha during the winter. Its R-squared peaked near 55%, its value loading had been about 1.4 beforehand, and its estimated residual alpha hit about minus 4% annualized. Benakiva says the firm was less diversified than it believed. Since then it has moved to risk-budgeted model allocation, added alternative data, machine learning and LLM models, and added some dynamic models. Its value beta is down about 75% from the winter peak. Hofstein notes that a static regression can hide dynamic factor loadings. Other topics include larger managers drifting toward generic factors because of capacity limits, and index concentration cutting the active share of long-only portfolios. Benakiva favours active extension and long-short structures as a more capital-efficient way to take alpha risk. On the next winter, he speculates it could come from a credit crunch tied to AI spending, or from forced de-grossing by multi-strategy funds' new quant books.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "quant equity",
+        "factor investing",
+        "quant winter",
+        "systematic",
+        "active extension"
+      ],
+      "terms": [
+        "R-squared -- share of return variance explained by a regression's factors",
+        "Active share -- fraction of a portfolio's holdings that differs from its benchmark",
+        "Active extension (130/30) -- long-biased strategy that shorts some stocks and uses the proceeds to buy more longs",
+        "De-grossing -- reducing gross exposure (longs plus shorts), often forced by risk limits"
+      ],
+      "tier": "quant",
+      "title": "Ori Ben-Akiva \u2013\u00a0Preparing for the Next Quant Winter (S8E2)",
+      "url": "https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3",
+      "watch": [
+        "Signs of stress in AI-related credit and funding that could spill into systematic equity de-grossing"
+      ]
+    },
     "6e1ad772-adab-4113-a7d9-a22d1fb5f171": {
       "feed_name": "Eurodollar University",
       "implications": "For a rates/repo book, the piece argues against reading the long-end back-up as the start of a durable bear-steepening or term-premium blowout \u2014 instead it frames the move as front-end-led richening (2yr rallying on rate-cut expectations) consistent with bull-steepening, which should inform curve RV positioning (10s30s, 2s30s) and skepticism toward auction-tail headlines as standalone signals.",
@@ -9708,6 +9743,55 @@
       "tier": "credit",
       "title": "Reintegration With the Default World",
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/ee4336cb-155f-4488-90e0-b1400134e40e/e426b829-e22f-4759-b9cc-b4d70116d973/audio.mp3?utm_source=Podcast&in_playlist=77e6a3a7-290d-4a82-8164-b14001353ef2"
+    },
+    "e4d212b0-ee71-4b43-840b-55f5fd0a756b": {
+      "feed_name": "Macro Musings",
+      "implications": "This is a structural blueprint for where Fed funding could go, not a near-term catalyst. If it were adopted, it would mean a smaller balance sheet, more reliance on the SRF and term facilities, and a wider SOFR range between IOR and the SRF rate. It also points to dealer balance-sheet constraints, and the lack of central clearing for repo with the Fed, as the key risk to repo intermediation in stress.",
+      "key_claims": [
+        "Hughes: reserves are about $3tn today versus roughly $30bn before the financial crisis.",
+        "Hughes: an elastic system could shrink the balance sheet by roughly $800bn to $1tn, drawing on Duffy and Myron estimates.",
+        "Hughes proposes an SRF at about 10bp above IOR with fixed rate and full allotment, plus a term liquidity facility of up to four months priced by an auction or demand curve.",
+        "Hughes: dealers cannot intermediate Fed repo in stress because trades are not centrally cleared and balance sheets are full, which limits the current SRF.",
+        "Beckworth: Norges Bank's quota totals 45bn kroner against about 35bn kroner of reserves, which forces interbank trading.",
+        "Hughes: the Fed should tolerate more overnight rate volatility rather than aim for 1-2bp moves."
+      ],
+      "kind": "podcast",
+      "one_liner": "A detailed explainer on moving the Fed from ample reserves to an elastic, demand-driven reserve system, covering the SRF, a term facility and dealer intermediation. This is the core plumbing topic for a repo trader.",
+      "published": "2026-12-14T10:00:00+00:00",
+      "recap": "David Beckworth talks with Chris Hughes (Brookings, Wharton PhD candidate) about Hughes's paper \"The Case for an Elastic Reserve System\" and his forthcoming book on the Fed's operating system. Beckworth first describes a European trip. The ECB and Riksbank run demand-driven systems with fixed-rate full-allotment facilities. Norges Bank runs a tiered system with a quota and an auction, so only some reserves earn the policy rate. Central bankers there stressed three points: treat reserves as a settlement asset and unit of account, keep reserves elastic in both directions, and keep a functioning interbank market. The Riksbank's push to change was partly driven by QE losses and the lack of a currency franchise.\n\nHughes argues that ample reserves has not delivered the autopilot policy implementation it promised. He points to stress in 2019, 2020, 2023 and December of last year, and to a roughly $3 trillion reserve stock against about $30 billion before the crisis. He says the large balance sheet shifts decisions on debt maturity from Treasury to the Fed, distorts Treasury and MBS pricing, and weakens Fed independence by encouraging creative use of the balance sheet.\n\nHis fix has two parts. First, banks would draw reserves on demand from three facilities: an overnight SRF at fixed rate and full allotment (about 10bp over IOR), a term liquidity facility of up to four months modelled on the TAF and priced by an auction or demand curve, and the discount window as a last resort. Use would be effectively mandatory, to remove stigma. Second, reduce aggregate reserve demand by rethinking the LCR, backing the TGA with bills, and allowing intraday credit. He estimates the balance sheet could be $800bn to $1tn smaller. The main obstacle is dealer intermediation, because uncleared trades with the Fed constrain dealer balance sheets.",
+      "score": 5,
+      "status": "ok",
+      "tags": [
+        "repo",
+        "Fed balance sheet",
+        "reserves",
+        "standing repo facility",
+        "SOFR",
+        "LCR",
+        "central bank operating systems",
+        "QT"
+      ],
+      "terms": [
+        "SRF -- Standing Repo Facility, the Fed's overnight repo lending facility against Treasury and agency MBS collateral",
+        "IOR -- Interest on Reserve Balances, the rate the Fed pays on bank reserves",
+        "LCR -- Liquidity Coverage Ratio, the bank rule requiring a buffer of high-quality liquid assets",
+        "TGA -- Treasury General Account, the Treasury's cash account at the Fed",
+        "TAF -- Term Auction Facility, the Fed's 2007-2010 term lending auction to banks",
+        "QT -- Quantitative Tightening, shrinking the central bank balance sheet",
+        "ECB -- European Central Bank",
+        "RBA -- Reserve Bank of Australia",
+        "MRO -- Main Refinancing Operation, the ECB's regular liquidity-providing operation",
+        "Tiered reserves -- a system where only a quota of each bank's reserves earns the policy rate and the rest earns a lower rate"
+      ],
+      "tier": "plumbing",
+      "title": "Chris Hughes on the Case for Elastic Reserves",
+      "url": "https://traffic.libsyn.com/secure/macromusings/MM-573-ChrisHughes-Podcast.mp3?dest-id=865793",
+      "watch": [
+        "Fed moves on SRF design, central clearing, or reducing dealer-intermediation frictions",
+        "Changes to LCR or liquidity regulation that treat Fed facility capacity as liquidity",
+        "Any Fed proposal for a term lending facility, or a reserve-management or balance-sheet framework review",
+        "Overnight rate dispersion between IOR and the SRF rate, and SRF usage during stress"
+      ]
     },
     "e6dca75c-b07b-11f1-9f2b-eba646bf3464": {
       "feed_name": "Forward Guidance",

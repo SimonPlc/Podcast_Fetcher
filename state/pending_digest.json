@@ -1,3 +1,53 @@
 {
-  "queued": {}
+  "queued": {
+    "e4d212b0-ee71-4b43-840b-55f5fd0a756b": {
+      "feed_name": "Macro Musings",
+      "implications": "This is a structural blueprint for where Fed funding could go, not a near-term catalyst. If it were adopted, it would mean a smaller balance sheet, more reliance on the SRF and term facilities, and a wider SOFR range between IOR and the SRF rate. It also points to dealer balance-sheet constraints, and the lack of central clearing for repo with the Fed, as the key risk to repo intermediation in stress.",
+      "key_claims": [
+        "Hughes: reserves are about $3tn today versus roughly $30bn before the financial crisis.",
+        "Hughes: an elastic system could shrink the balance sheet by roughly $800bn to $1tn, drawing on Duffy and Myron estimates.",
+        "Hughes proposes an SRF at about 10bp above IOR with fixed rate and full allotment, plus a term liquidity facility of up to four months priced by an auction or demand curve.",
+        "Hughes: dealers cannot intermediate Fed repo in stress because trades are not centrally cleared and balance sheets are full, which limits the current SRF.",
+        "Beckworth: Norges Bank's quota totals 45bn kroner against about 35bn kroner of reserves, which forces interbank trading.",
+        "Hughes: the Fed should tolerate more overnight rate volatility rather than aim for 1-2bp moves."
+      ],
+      "kind": "podcast",
+      "one_liner": "A detailed explainer on moving the Fed from ample reserves to an elastic, demand-driven reserve system, covering the SRF, a term facility and dealer intermediation. This is the core plumbing topic for a repo trader.",
+      "published": "2026-12-14T10:00:00+00:00",
+      "recap": "David Beckworth talks with Chris Hughes (Brookings, Wharton PhD candidate) about Hughes's paper \"The Case for an Elastic Reserve System\" and his forthcoming book on the Fed's operating system. Beckworth first describes a European trip. The ECB and Riksbank run demand-driven systems with fixed-rate full-allotment facilities. Norges Bank runs a tiered system with a quota and an auction, so only some reserves earn the policy rate. Central bankers there stressed three points: treat reserves as a settlement asset and unit of account, keep reserves elastic in both directions, and keep a functioning interbank market. The Riksbank's push to change was partly driven by QE losses and the lack of a currency franchise.\n\nHughes argues that ample reserves has not delivered the autopilot policy implementation it promised. He points to stress in 2019, 2020, 2023 and December of last year, and to a roughly $3 trillion reserve stock against about $30 billion before the crisis. He says the large balance sheet shifts decisions on debt maturity from Treasury to the Fed, distorts Treasury and MBS pricing, and weakens Fed independence by encouraging creative use of the balance sheet.\n\nHis fix has two parts. First, banks would draw reserves on demand from three facilities: an overnight SRF at fixed rate and full allotment (about 10bp over IOR), a term liquidity facility of up to four months modelled on the TAF and priced by an auction or demand curve, and the discount window as a last resort. Use would be effectively mandatory, to remove stigma. Second, reduce aggregate reserve demand by rethinking the LCR, backing the TGA with bills, and allowing intraday credit. He estimates the balance sheet could be $800bn to $1tn smaller. The main obstacle is dealer intermediation, because uncleared trades with the Fed constrain dealer balance sheets.",
+      "score": 5,
+      "status": "ok",
+      "tags": [
+        "repo",
+        "Fed balance sheet",
+        "reserves",
+        "standing repo facility",
+        "SOFR",
+        "LCR",
+        "central bank operating systems",
+        "QT"
+      ],
+      "terms": [
+        "SRF -- Standing Repo Facility, the Fed's overnight repo lending facility against Treasury and agency MBS collateral",
+        "IOR -- Interest on Reserve Balances, the rate the Fed pays on bank reserves",
+        "LCR -- Liquidity Coverage Ratio, the bank rule requiring a buffer of high-quality liquid assets",
+        "TGA -- Treasury General Account, the Treasury's cash account at the Fed",
+        "TAF -- Term Auction Facility, the Fed's 2007-2010 term lending auction to banks",
+        "QT -- Quantitative Tightening, shrinking the central bank balance sheet",
+        "ECB -- European Central Bank",
+        "RBA -- Reserve Bank of Australia",
+        "MRO -- Main Refinancing Operation, the ECB's regular liquidity-providing operation",
+        "Tiered reserves -- a system where only a quota of each bank's reserves earns the policy rate and the rest earns a lower rate"
+      ],
+      "tier": "plumbing",
+      "title": "Chris Hughes on the Case for Elastic Reserves",
+      "url": "https://traffic.libsyn.com/secure/macromusings/MM-573-ChrisHughes-Podcast.mp3?dest-id=865793",
+      "watch": [
+        "Fed moves on SRF design, central clearing, or reducing dealer-intermediation frictions",
+        "Changes to LCR or liquidity regulation that treat Fed facility capacity as liquidity",
+        "Any Fed proposal for a term lending facility, or a reserve-management or balance-sheet framework review",
+        "Overnight rate dispersion between IOR and the SRF rate, and SRF usage during stress"
+      ]
+    }
+  }
 }
