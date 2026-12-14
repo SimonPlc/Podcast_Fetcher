@@ -5443,6 +5443,50 @@
       "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/992d604b-06ca-40cb-88b2-af6c016f5aa0/6f2e3be6-c6c6-4f7f-83df-b4ab009236f7/audio.mp3?utm_source=Podcast&in_playlist=75a9f17c-2ff1-42c9-9a27-af6c016fae89",
       "watch": []
     },
+    "70398018-e2e5-48a4-a5d3-f22a9a6ee818": {
+      "feed_name": "Eurodollar University",
+      "implications": "For credit and leveraged finance, watch for signs of hung deals and weaker syndication or underwriting appetite around AI and data-center bridge loans, which would hit new-issue supply and dealer balance-sheet usage. The flat or inverted front end and SOFR futures pricing are relevant to funding and rates positioning, but the thesis is opinion-led, not data-heavy.",
+      "key_claims": [
+        "Hosts cite big-bank drawdowns from recent highs: BofA ~30%, Goldman 31%, Morgan Stanley ~30%, Capital One 35%, Citi 26%, Wells 21%, PNC 22%, Truist 23%, KBW index over 20%",
+        "US 2s/5s Treasury spread is inverted by about 1 to 2 bp, and the German 2s/6s curve inverted first, per the hosts",
+        "Hosts say the sell-off is not tied to a liquidity event, unlike the 2025 tariff and 2026 energy-shock drawdowns",
+        "Hosts claim big banks' syndicated bridge lending funds the AI build-out and that hung deals could force them to pull back",
+        "Hosts attribute the recent shift to Nvidia putting conditions on deals it had backed through circular financing",
+        "They argue inflation will fall on base effects from February next year, contrary to the Fed's hawkish view"
+      ],
+      "kind": "podcast",
+      "one_liner": "Macro/credit-cycle commentary linking big-bank equity weakness, curve inversion and bank bridge-loan exposure to the AI build-out; relevant to credit and rates but opinionated, with no plumbing content.",
+      "published": "2026-12-14T12:00:00+00:00",
+      "recap": "The hosts argue the current correction is not just an AI or tech story, because large bank stocks are falling as hard or harder than tech. They cite drawdowns from recent highs of roughly 30% for Bank of America, Morgan Stanley, Goldman (31%) and 35% for Capital One, with Citi down 26%, Wells down 21%, PNC 22%, Truist 23% and the KBW bank index down more than 20%. They stress that this sell-off, unlike the March and April 2025 tariff episode and the 2026 energy shock, is not tied to a liquidity event, and that the largest banks are underperforming smaller ones.\n\nThey tie this to the curve: the US 2s/5s spread and the German 2s/6s spread have inverted by a basis point or two, and SOFR futures are steeply inverted in the back end. Their reading is that the market is betting against the Fed chair's hawkish stance, expecting inflation to fall on base effects from early 2026 energy and gasoline increases. An inverted curve squeezes bank net interest margins, so lending standards tighten, and marginal borrowers and middle-market firms that cannot roll short-term working-capital loans see delinquencies turn into defaults.\n\nThe central argument is that AI is exposed to the banks rather than the reverse. Big banks provide syndicated bridge loans for data centers and chip purchases, expecting to refinance them into bonds sold to the high-yield market. If the market will not take the paper, banks are left with hung deals and will stop bridge lending, which would stall the build-out. The hosts say Nvidia putting conditions on deals it had been supporting through circular financing was the trigger, and that data-center opposition and falling chip and compute prices add to the strain. They frame all this as the market repricing risk.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "banks",
+        "bridge loans",
+        "yield curve",
+        "AI financing",
+        "leveraged finance",
+        "Fed"
+      ],
+      "terms": [
+        "Bridge loan -- short-term financing meant to be refinanced or repaid by longer-term debt or a bond or loan sale",
+        "Hung deal -- a underwritten financing the banks cannot syndicate or sell on to investors, leaving it on their balance sheets",
+        "KBW Bank Index -- an index tracking large US bank stocks",
+        "SOFR futures -- futures contracts on the Secured Overnight Financing Rate, used to express expectations for Fed policy rates",
+        "Yield curve inversion -- when shorter-maturity yields exceed longer-maturity yields"
+      ],
+      "tier": "plumbing",
+      "title": "Something Is Seriously Wrong With America's Biggest Banks",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/2316726f/2dc0a6a9.mp3",
+      "watch": [
+        "Syndication and take-up of AI and data-center bridge loans, and any hung-deal headlines",
+        "Whether the 2s/5s and other curve inversions persist or deepen, and back-end SOFR futures pricing",
+        "Large-bank equity relative performance versus KBW and regional banks",
+        "Delinquency and default data in consumer and middle-market credit",
+        "Further Nvidia moves on conditioning or pulling back from financing arrangements"
+      ]
+    },
     "72c0bc4d-2ecb-4a64-bded-492c3254119c": {
       "feed_name": "The Julia La Roche Show",
       "kind": "podcast",
@@ -8712,6 +8756,52 @@
       "title": "Ep. 387: Niobe Way on Masculinity, the Crisis of Connection, and Nurturing Social Health",
       "url": "https://traffic.libsyn.com/secure/macrohive/MH_w_WAY_.mp3?dest-id=1929056",
       "watch": []
+    },
+    "cad5dad6-56dd-4f02-b4a5-d3e351cec390": {
+      "feed_name": "Cloud 9fin",
+      "implications": "CLO demand is likely to stay strong and AAA spreads may tighten if Solvency II draws insurers into securitisation, but the polarised secondary market, rising distress and LME risk argue for caution on weak credits. Higher front-end rates are the main pressure on the CCC refinancing wall.",
+      "key_claims": [
+        "The distressed share of the HY bond and loan universe rose from about 7% in summer to 9.4% in October and 11.5% in December (Bianca).",
+        "Europe's loan market is about 70% CLO-funded, which produces gappy secondary trading and a two-tier market (Laura).",
+        "European CLO equity median return for reinvesting deals was 2.4% per BofA Q3 research, as cited by the panel.",
+        "Solvency II: insurers hold about 9tn of assets with under 1% in securitisation versus about 10% in the US, so about 1tn could flow in, which could tighten AAAs by 5 to 10bp over 12 months.",
+        "The Blackstone hybrid CLO priced AAAs at 136bp, about 10bp wide of BSL CLOs, and was reportedly 2x oversubscribed."
+      ],
+      "kind": "podcast",
+      "one_liner": "A year-end 9fin roundup that links European leveraged finance, CLO and private credit trends, including CLO equity returns, the Solvency II change and distress, to credit and structured credit positioning.",
+      "published": "2026-12-14T12:21:50+00:00",
+      "recap": "This is 9fin's 2026 year-end panel on European debt capital markets. M&A recovered after several years of false dawns, helped by carve-outs such as the Volkswagen carve-out, which lessened the sponsor-to-sponsor valuation pressure. Supply came in windows because of repeated shocks: the 'SaaSpocalypse' (an AI-driven software selloff), a US-Iran war, French election jitters, AI and inflation worries, and an expectation of higher rates. The panel says there were two rate rises this year, with another expected this month.\n\nPrivate credit lost software as its main deal source. Software spreads reportedly widened 50 to 75bp, and lenders rotated to 'industrials as a service' or 'halo' credits (heavy assets, low obsolescence, recurring maintenance revenue). Industrials made up 26% of Q3 private credit deal flow. Pricing stayed tight, at roughly 475 to 525bp. Private credit did not fill the gap left by the syndicated market in the way it did in 2022, because the BSL market was never shut for long. US BDC redemptions and a 'PR crisis' shrank the biggest tickets from about 1.5bn to about 700m, but sentiment is now improving.\n\nThe secondary loan market is polarised, with CLOs holding about 70% of European loans. Strong credits trade above par and weak ones gap down with no non-CLO bid. European CLO equity returns were poor, with a median of 2.4% for reinvesting deals according to a BofA study cited. Distressed share of the high yield bond and loan universe rose from about 7% in summer to 11.5% in December. US-style LMEs (drop-downs, with Altice, Flidair and Aston Martin as examples) and the new blockers and co-op language they prompted were discussed. The panel expects new Solvency II rules to push insurers into securitisation, potentially tightening AAAs by 5 to 10bp. Hybrid CLOs are growing; Blackstone's deal priced AAAs at 136bp.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "CLO",
+        "leveraged finance",
+        "private credit",
+        "distressed",
+        "LME",
+        "Solvency II",
+        "Europe credit",
+        "hybrid CLO"
+      ],
+      "terms": [
+        "LME -- liability management exercise, a restructuring transaction such as a drop-down or uptier that is done outside formal insolvency",
+        "BSL -- broadly syndicated loan",
+        "CLO -- collateralised loan obligation",
+        "BDC -- business development company, a vehicle that lends to mid-sized companies",
+        "WAL -- weighted average life",
+        "Omniblocker -- a document provision designed to block all LME-type transactions",
+        "Loss mitigation obligation -- a CLO feature that lets a CLO put new money into restructurings of its loans"
+      ],
+      "tier": "credit",
+      "title": "Dashing through 2026, from SaaS-pocalypse to distress",
+      "url": "https://media.transistor.fm/f52b1101/244c8791.mp3",
+      "watch": [
+        "Solvency II securitisation capital changes and any AAA CLO spread tightening",
+        "Another rate rise expected this month",
+        "European CCC refinancings, around 45bn due across 2026 and 2027, and LME activity",
+        "Hybrid CLO pricing versus BSL CLOs",
+        "Private credit's return to software deals and BDC redemption trends"
+      ]
     },
     "cb320557-3e95-4758-a395-588405337a43": {
       "feed_name": "Eurodollar University",
