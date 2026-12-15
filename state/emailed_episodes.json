@@ -5780,6 +5780,47 @@
         "Labor market data for signs markets start pricing actual Fed cuts"
       ]
     },
+    "7a053d39-5ab0-4d2e-8c89-48e0c7c8f9c9": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "Background, not a direct catalyst. The most relevant parts are the claims of multifamily stress in agency CMBS/GSE securitizations and the limits on private credit refinancing CRE. Treat both as anecdotal and unverified, and check them against delinquency data before acting.",
+      "key_claims": [
+        "Existing home sales were 3.49m in November, the second lowest on record after July 2010 (Wright and host)",
+        "NAR national median price is now negative year over year for the first time in this cycle (Wright)",
+        "Pre-foreclosure inventory is at 2007 levels (Wright)",
+        "Underwater borrowers are about 3 to 3.5%, near 2006 levels; the share went from 4% to 16% between 2006 and 2008 (Wright)",
+        "Multifamily is the next 'subprime', with stress in GSE multifamily securitizations (Wright)"
+      ],
+      "kind": "podcast",
+      "one_liner": "Housing-market bear case from a Substack author, with a multifamily/CRE credit angle; it's mostly residential and anecdotal, and it has little to do with funding or rates plumbing.",
+      "published": "2026-12-15T11:00:00+00:00",
+      "recap": "Melody Wright, author of the M3 Melody Substack, argues the US housing market is deteriorating well beyond the 'frozen' description. November existing home sales came in at 3.49 million, the second lowest on record after July 2010. She says that is no surprise, because sales lag contract signing by about 60 days and higher rates were only just feeding through. The new development is that national median prices, per the National Association of Realtors, are now down year over year. Redfin's series had already shown this, and it follows earlier declines in the South and West.\n\nShe gives two drivers for further price pressure. Foreclosure sales are rising from near zero, mostly among investors and speculators, and the pre-foreclosure pipeline is at 2007 levels, though modern rules mean it will take longer to reach market. Luxury buyers in the top 10% are also pulling back. Builders carry heavy inventory and are cutting prices and offering incentives. She claims builders understate inventory by listing one card per subdivision and not completing certificates of occupancy, and that Lennar sold homes to an affiliate, Millrose, to hit targets.\n\nOn credit, she calls multifamily the 'subprime' of this cycle. She points to class B/C value-add loans that cannot refinance, delinquencies and wiped-out bonds in Fannie Mae and Freddie Mac securitizations, and a bank failure she attributes to multifamily concentration. She also sees stress in office and hotels, and in data centers, where she cites unpaid contractor invoices. She says private credit refinanced CRE last year but cannot repeat that, because of its exposure to AI and data centers. She puts underwater borrowers at about 3 to 3.5%, near 2006 levels, when the share was 4% before it jumped to 16% in 2008. She expects spring 2027 to bring more inventory and price declines.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "housing",
+        "multifamily",
+        "CRE credit",
+        "private credit",
+        "foreclosures",
+        "GSE securitization"
+      ],
+      "terms": [
+        "NAR -- National Association of Realtors, publisher of the existing home sales series",
+        "GFC -- Global Financial Crisis",
+        "CRE -- commercial real estate",
+        "HOA -- homeowners association",
+        "BTFP -- Bank Term Funding Program, the Federal Reserve facility set up in March 2023 after the bank failures"
+      ],
+      "tier": "broad",
+      "title": "#445 Melody Wright: Home Prices Turn Negative, Underwater Loans at 2006 Levels & a Spring Panic Ahead?",
+      "url": "https://traffic.megaphone.fm/APO6663124733.mp3",
+      "watch": [
+        "Multifamily delinquencies and losses in Fannie/Freddie multifamily securitizations",
+        "Foreclosure sales and pre-foreclosure counts into Q1 2027",
+        "Whether the NAR national median price stays negative year over year",
+        "Private credit appetite for CRE refinancing and data-center funding"
+      ]
+    },
     "7a3568d9-8263-4e3a-8f8f-b4d00139959f": {
       "feed_name": "Odd Lots",
       "implications": "background, not actionable -- this is a real estate/urban-development discussion with no repo, funding, rates, or credit-market content relevant to the reader's book.",
