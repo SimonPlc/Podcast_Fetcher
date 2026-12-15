@@ -42,6 +42,56 @@
         "Equity-bond correlation, especially during AI and tech volatility",
         "Private credit leverage and underwriting quality"
       ]
+    },
+    "39d2b426-f850-11f1-9293-93cef8608139": {
+      "feed_name": "Monetary Matters",
+      "implications": "For credit and structured credit, AI-linked supply is a persistent source of IG spread pressure and CDS hedging demand, and GPU/powered-shell ABS-style paper is worth tracking. There is no direct repo or funding signal. The main financing angle is that these assets and CMBS-financed data-centre deals may become collateral and warehouse-financing candidates.",
+      "key_claims": [
+        "West says AI-related credits trade wide of their ratings, including some hyperscaler spreads wider than single-A peers.",
+        "He says GPU loans are about five-year fully amortising with a weighted average life of about 3.5 years, at 80-90% loan-to-cost. Hyperscaler-backed GPU debt was yielding 7-8% recently.",
+        "Powered shells cost about $10-15bn per gigawatt and GPUs about $30-40bn. Modular shell cost has fallen to as low as $6m per megawatt.",
+        "A recent GPU SPV lease-back to a hyperscaler priced just over 8%, with a deficiency claim against the IG parent.",
+        "He says sub-IG AI paper is not yet distressed, but upside is capped. He prefers convertibles, which price equity volatility at about 60% when stock volatility is above 100%.",
+        "He sizes the sub-IG market at about $1.5tn each for HY and loans, plus about $2tn of private credit, against about $20tn of IG, and says IG can absorb hyperscaler supply."
+      ],
+      "kind": "podcast",
+      "one_liner": "Oak Tree's Andrew West explains how AI data-centre debt (GPU financings, powered shells, converts, CDS) is pricing wide of its ratings. It is useful for credit and structured-credit context, with little on money-market plumbing.",
+      "published": "2026-12-15T14:02:00+00:00",
+      "recap": "Andrew West of Oak Tree's Value Opportunities Strategy describes a dislocation between ratings and spreads in AI-related credit. Hyperscalers, chip makers, GPU financings and Bitcoin-miner-turned-powered-shell issuers all trade wide of their ratings. Some double-B powered-shell bonds yield 10% or more. Hyperscaler-backed GPU loans have recently priced at 7-8%.\n\nHe separates two structures. GPU financings are roughly five-year fully amortising loans with a weighted average life of about 3.5 years and 80-90% loan-to-cost. They are underwritten on the offtaker's credit, not on GPU residual value. The neocloud still carries operating risk under service level agreements. Powered shells cost about $10-15bn per gigawatt, against $30-40bn for the GPUs. They carry 10-20 year leases, and modular designs have cut costs to as low as $6m per megawatt. A recent SPV lease-back to a hyperscaler priced just over 8% with a deficiency claim against the IG parent. West argues that this implies wider costs of capital for later deals.\n\nThe neocloud unsecured bonds are the \"HELOC\" funding the 10-20% equity slice. With those yields now in the teens, neoclouds are shifting to equity raises and customer rent prepayments. West says investment-grade AI paper has become more attractive than sub-IG, where upside is capped. He prefers convertibles, where the equity option gives asymmetry. CDS widening reflects uncertainty over holdco residual value, bank and vendor hedging flows, and heavy supply. He thinks IG markets of about $20tn can absorb hyperscaler issuance. Chip makers' credit support is a key swing factor for sub-IG deals.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "AI financing",
+        "private credit",
+        "CDS",
+        "high yield",
+        "leveraged loans",
+        "convertibles",
+        "structured credit",
+        "ABS/CMBS"
+      ],
+      "terms": [
+        "SLA -- service level agreement; contract performance standards the operator must meet",
+        "Neocloud -- a specialist GPU cloud provider that rents AI compute capacity",
+        "Powered shell -- a building site with power secured and ready for data-centre fit-out",
+        "Offtaker -- the counterparty contracted to pay for the capacity or output",
+        "Weighted average life -- the average time until principal is repaid, weighted by amount outstanding",
+        "Holdco -- the parent holding company above project-level subsidiaries",
+        "Cap rate -- the income yield on an asset's value, used in real-estate valuation",
+        "Loan to cost -- the loan amount as a share of project cost",
+        "Deficiency claim -- a lender's claim on a recourse party for any shortfall after collateral is realised"
+      ],
+      "tier": "plumbing",
+      "title": "AI Credit Isn\u2019t Distressed (Yet) Why Spreads Are Going Wider | Andrew West | Oaktree",
+      "url": "https://traffic.megaphone.fm/EWWMN2968455317.mp3",
+      "watch": [
+        "Hyperscaler IG issuance volumes and spreads versus single-A peers",
+        "Hyperscaler and neocloud CDS levels",
+        "Further SPV/lease-back and CMBS data-centre deals and their yields",
+        "Chip-maker credit support and residual value guarantees for neocloud deals",
+        "Customer prepayment versus HELOC-style unsecured issuance by neoclouds"
+      ]
     }
   }
 }
