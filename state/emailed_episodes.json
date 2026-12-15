@@ -367,6 +367,49 @@
       "title": "Goldman Pushes Back on \u2018Short-AI\u2019 India Narrative",
       "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/992d604b-06ca-40cb-88b2-af6c016f5aa0/10cb7e00-5ebd-45b7-9ff6-b4d5007f943e/audio.mp3?utm_source=Podcast&in_playlist=75a9f17c-2ff1-42c9-9a27-af6c016fae89"
     },
+    "11d279a0-f7d5-11f1-b03c-0b9cdcdda26d": {
+      "feed_name": "Goldman Sachs Exchanges",
+      "implications": "Background, mostly not actionable. It is a sell-side-style view that the front end will rally on dovish central banks, and that cheap receiver options are a convex hedge. The preference for securitized, amortizing paper over CCC is mildly relevant to structured credit.",
+      "key_claims": [
+        "Mueller-Glissman: US real yields are about 3% in the back end, and the equity-bond correlation has turned more negative when AI and tech are volatile.",
+        "Mueller-Glissman: MSCI World 12-month forward P/E has derated 25%, and 40 to 45% of S&P 500 stocks have negative beta.",
+        "Wilson-Elizondo: she favors higher-quality, securitized, amortizing credit and avoids CCC.",
+        "Wilson-Elizondo: gold is down about 30%, which she attributes partly to a positioning unwind.",
+        "Goldman baseline: central banks shift dovish, so front-end yields come down, and rates receiver options look reasonably cheap as a hedge.",
+        "Goldman is overweight the US and Japan, underweight Europe and neutral on Asia ex-Japan."
+      ],
+      "kind": "podcast",
+      "one_liner": "A Goldman Sachs 2027 multi-asset outlook that favors bonds as a buffer, expects central banks to turn dovish, and prefers high-quality securitized credit over CCC, but it has no money-market plumbing content.",
+      "published": "2026-12-15T05:00:00+00:00",
+      "recap": "Goldman's Christian Mueller-Glissman (head of asset allocation research) and Alexandra Wilson-Elizondo (global head of multi-asset solutions, asset management) discuss how to build a portfolio as earnings and economic growth approach a peak in 2027. The framing is that AI spending has driven markets, energy shocks have lifted prices, and the 10-year Treasury yield is above 5%.\n\nMueller-Glissman argues that peaking earnings growth worsens the risk-reward for equities and improves it for bonds, and that real yields around 3% in the US back end are a good starting point. He says the equity-bond correlation has turned more negative when AI or tech stocks wobble, so a 60/40 portfolio should work better over the next 6 to 12 months. His baseline is that central banks shift dovish, so investors should lock in front-end yields in the back end before they fall. Wilson-Elizondo expects a shallow hiking cycle that turns by late in the year. She says the coupon on bonds would take several hikes to erode, and she prefers to be dynamic on duration across regions because growth and inflation will diverge.\n\nOn credit, Wilson-Elizondo sees it as still attractive because this is a maturing expansion, not the end of the cycle. She prefers higher-quality, securitized, amortizing paper and avoids CCC credit because of technology disruption. Mueller-Glissman says credit carry is fine but convexity is poor, and he leans toward equities after a 25% derating in forward P/E. Both favor the US and Japan over Europe.\n\nOn hedges, they discuss rates receiver options, gold (down about 30%), the yen and style diversification. Wilson-Elizondo adds private secondaries and floating-rate private credit, with a warning that underwriting is critical.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "asset allocation",
+        "Treasuries",
+        "credit",
+        "securitized",
+        "private credit",
+        "Fed",
+        "outlook",
+        "hedging"
+      ],
+      "terms": [
+        "Convexity -- the nonlinear payoff profile of an asset or hedge, where gains and losses are asymmetric to market moves",
+        "Receiver options -- options to receive the fixed rate in an interest rate swap, which gain when rates fall",
+        "60/40 -- a portfolio of 60% equities and 40% bonds",
+        "Equity-bond correlation -- the co-movement between equity and government bond returns, where a negative value means bonds hedge equity selloffs"
+      ],
+      "tier": "broad",
+      "title": "Finding Balance and Opportunity in a More Demanding Market",
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD5188834367.mp3",
+      "watch": [
+        "Central bank pivot toward dovish, which would pull front-end yields lower",
+        "Credit spread widening from AI-related issuance and dispersion",
+        "Equity-bond correlation, especially during AI and tech volatility",
+        "Private credit leverage and underwriting quality"
+      ]
+    },
     "12679c06-bce8-11f1-9343-93f1955e4b30": {
       "feed_name": "Monetary Matters",
       "kind": "podcast",
