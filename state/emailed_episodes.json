@@ -8222,6 +8222,41 @@
         "Pricing action on the 2031 Guggenheim-linked first-lien loan and any affiliate purchases of the debt"
       ]
     },
+    "b34b3277-24c6-4d2d-88cb-40d5e657ac9a": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "Background, not actionable for a repo or credit book. The one tangent is the point that private credit and long-leveraged structures carry hidden equity-like beta and smoothed marks.",
+      "key_claims": [
+        "Hecht: portfolios are typically about 90% correlated with equities, even with many line items, leaving them exposed to recession and inflation shocks.",
+        "Hecht: private equity and private credit show low measured correlation because of price smoothing, so they are not true diversifiers.",
+        "Hecht: in the global financial crisis, complex portable alpha structures had betas of about 1.4 when sized for 1, and cash-management conflicts between the overlay and the hedge fund.",
+        "Hecht: trend following can have hit rates near 30% because the winners are very large, and it is not designed as fast-shock put-like insurance.",
+        "Hecht: fund hedge fund and long/short allocations out of bonds, not equities, to diversify the inflation-vulnerable bond sleeve."
+      ],
+      "kind": "podcast",
+      "one_liner": "A portfolio-construction conversation with AQR's Pete Hecht about diversification, portable alpha and trend following. It's mostly multi-asset allocation theory, with no repo, funding or credit content.",
+      "published": "2026-12-16T05:00:00+00:00",
+      "recap": "Pete Hecht of AQR (co-head of Portfolio Solutions) talks with the Top Traders Unplugged hosts about the biggest risk investors face: a lack of diversification. Most portfolios are about 90% correlated with equities, so they are exposed to both an unexpected recession, for example an AI bubble unwinding, and an inflation shock like 2022, when stocks and bonds fell together. He says tariffs and energy-price geopolitics keep inflation risk live.\n\nHe describes the total portfolio approach (TPA) as largely a rebranding of Markowitz: judge each investment by its incremental effect on total portfolio risk and return, and break down organisational silos. He recommends the appraisal ratio, which isolates the part of a new investment's return that is unique relative to what you already hold, as the practical ranking metric. He warns that private equity and private credit look diversifying only because of price smoothing, and that some managers market the low measured correlation as diversification.\n\nOn leverage, he says the word is too vague to be useful. Long/short market-neutral leverage differs sharply from borrowed long-only leverage, and prudent leverage is needed to respect Markowitz. On portable alpha, he prefers the turnkey, single-manager approach. The complex two-manager approach caused cash-management problems and understated betas (about 1.4 rather than 1) in the global financial crisis. He is sceptical of hedge fund and trend replicators that rely on backward-looking regressions. He argues that trend following delivers returns comparable to 60/40 on a risk-adjusted basis, with low correlation to it and protection in protracted drawdowns, though it is not fast-shock insurance. Hit rates are lower, around 30%, because the winners are large. He advises funding long/short diversifiers out of bonds rather than equities, and expects equities to disappoint over the next decade.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "portfolio construction",
+        "portable alpha",
+        "trend following",
+        "diversification",
+        "inflation risk",
+        "AQR"
+      ],
+      "terms": [
+        "TPA -- Total Portfolio Approach, which evaluates every investment by its incremental contribution to total portfolio risk and return",
+        "Portable alpha -- separating alpha from beta by pairing an alpha strategy with a derivatives beta overlay",
+        "Appraisal ratio -- the ratio of a strategy's return unique to the existing portfolio (alpha) to its idiosyncratic risk",
+        "CTA -- Commodity Trading Advisor, a managed-futures manager, often trend-following"
+      ],
+      "tier": "quant",
+      "title": "TTU155: The Equity Addiction Investors Can't Quit ft. Pete Hecht",
+      "url": "https://episodes.captivate.fm/episode/b34b3277-24c6-4d2d-88cb-40d5e657ac9a.mp3",
+      "watch": []
+    },
     "b358edf5-d9c1-42a3-8aad-481096951a28": {
       "feed_name": "Top Traders Unplugged",
       "implications": "For a HK-based repo/rates trader, the core takeaway is that the Fed under Warsh looks less dovish than feared and higher-for-longer term yields may be structurally justified by growth rather than dysfunction, which argues against aggressive front-end easing bets; the China/yuan and AI-capex-flows discussion is useful background for cross-asset and FX-funding context but has no direct repo or collateral-market read-through.",
