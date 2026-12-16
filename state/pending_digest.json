@@ -39,6 +39,50 @@
         "Institutional sentiment and cash allocations (BofA fund manager survey)",
         "Fed communications on inflation and the next policy meeting"
       ]
+    },
+    "abfc5a65-fbbb-4031-8664-644312cfdfe4": {
+      "feed_name": "The CLO Investor Podcast",
+      "implications": "Background and educational, not a catalyst. SRT is a growing, CLO-adjacent source of bank capital optimisation and credit supply. For structured-credit and CLO-equity relative value, it is a floating-rate, cash-funded, first-loss alternative that is insensitive to loan repricing.",
+      "key_claims": [
+        "Benamou: the SRT market covers about 350-400bn of portfolio hedged a year, with about 30-35bn of tranches sold, which is larger than European CLOs.",
+        "Benamou: the market has been growing 20-30% a year.",
+        "Benamou: about two-thirds of SRT is corporate loans, and corporate portfolios are typically 60-70% investment grade.",
+        "Benamou: a typical 1bn portfolio has about a 70m first-loss tranche paying SOFR plus roughly 7-9%.",
+        "Benamou: coupons come directly from the bank, so loan repricing does not affect them, and payouts depend only on realised credit losses.",
+        "Benamou: to his knowledge no investor has lost money in an SRT, and Credit Suisse SRTs kept performing after its AT1s were wiped out."
+      ],
+      "kind": "podcast",
+      "one_liner": "Useful explainer on significant risk transfer (SRT), a bank capital-relief and synthetic securitization product that sits close to CLO equity and CDS; it has little to say about repo or rates.",
+      "published": "2026-12-16T19:54:00+00:00",
+      "recap": "Shiloh Bates interviews Frank Benamou, head of SRT and portfolio manager at Cheyne Capital. Benamou spent 17 years at Barclays building its SRT platform before moving to the buy side. He explains that SRT, also called synthetic, credit or capital risk transfer, is a hedge on a bank's loan portfolio. The bank sells the first-loss tranche to investors and gets regulatory capital relief. It does this for capital efficiency, not because it fears the risk. He argues SRT can be cheaper than issuing equity, especially when banks trade below book.\n\nHe puts the market at roughly 350-400bn of portfolio hedged a year, with about 30-35bn of tranches sold. That makes it larger than European CLOs, and it has been growing 20-30% a year. About two-thirds of the market is corporate loans, mostly investment grade with some BB and single-B. The rest covers project finance, subscription lines, CRE, mortgages, auto and consumer loans, and now data centers. The market is spreading from Europe to the US, Canada and emerging markets.\n\nIn his illustration, a 1bn portfolio has a 70m first-loss tranche. The investor funds the 70m in cash, which sits with the bank. It earns a floating coupon of SOFR plus roughly 7-9%. Typical portfolios run from 1bn to 6-7bn across 200 to 1,000 names. Replenishment lasts two to three years, average life is four to five years, and legal maturity is eight to ten years.\n\nPayouts depend only on realised credit losses. Downgrades and mark-to-market do not matter, and loan repricing does not affect the coupon, unlike in a cash CLO. He says that to his knowledge no SRT investor has lost money. Credit Suisse SRTs kept performing after its AT1s were wiped out. He sees data-center SRTs as a motivation test: is the bank optimising capital or dumping risk it dislikes?",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "SRT",
+        "significant risk transfer",
+        "synthetic securitization",
+        "bank capital",
+        "CLO equity",
+        "structured credit",
+        "private credit",
+        "credit risk transfer"
+      ],
+      "terms": [
+        "SRT -- significant risk transfer, a bank hedging a loan portfolio by selling first-loss credit risk to investors in return for regulatory capital relief",
+        "First loss -- the junior tranche that absorbs the initial losses on a portfolio",
+        "CLO -- collateralized loan obligation, a securitization of leveraged loans",
+        "Financial guarantee -- the SRT format in which payouts depend on realised losses after workout, not a CDS-style auction or mark-to-market",
+        "Synthetic securitization -- risk is transferred through a guarantee or insurance-like contract, and the assets stay on the bank's balance sheet",
+        "CET1 -- Common Equity Tier 1, the highest-quality bank regulatory capital"
+      ],
+      "tier": "credit",
+      "title": "#44, Frank Benhamou, Portfolio Manager & Head of SRT, Cheyne Capital",
+      "url": "https://traffic.libsyn.com/secure/1302c0f6-a032-40ce-abec-d27acd45226e/Podcast_44.mp3?dest-id=4445108",
+      "watch": [
+        "Continued 20-30% annual SRT issuance growth and its spread to new regions and asset classes",
+        "SRT on data-center lending, and whether bank motives look like capital optimisation or risk offloading",
+        "Investor capital flowing into SRT versus CLO equity"
+      ]
     }
   }
 }
