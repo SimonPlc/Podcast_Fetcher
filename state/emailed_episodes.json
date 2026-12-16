@@ -7360,6 +7360,52 @@
         "Any move toward standardizing European CP settlement infrastructure (ISIN generation, denominations)"
       ]
     },
+    "ICMA.podbean.com/3b35083c-523d-30a9-9208-d6ad4bafa332": {
+      "feed_name": "ICMA Podcast",
+      "implications": "Background, not actionable. The collateral-mobilisation angle and the link to central bank money settlement (Pontus) are worth tracking for the longer-term evolution of short-term funding and collateral plumbing, but nothing here moves repo or front-end pricing now.",
+      "key_claims": [
+        "NEU CP outstanding is more than EUR 310bn, per Ousiaty.",
+        "More than 20 issuers, over 50% of the market outstanding, are engaged in Pythagore.",
+        "First issuances are expected from end-2026 through H1 2027, with scaling through 2027.",
+        "There is no migration percentage target for the first 12 to 24 months, and the model is market-driven.",
+        "The wider ECP market is about USD 950bn at end-June 2026 (Kelly's figure), of which NEU CP is roughly 30%."
+      ],
+      "kind": "podcast",
+      "one_liner": "Tokenisation/DLT infrastructure for the Euro Commercial Paper market (NEU CP) is a short-term funding-market structure story, but it is a pilot with no near-term pricing or funding impact.",
+      "published": "2026-12-16T14:48:52+00:00",
+      "recap": "Katie Kelly of ICMA interviews Benoit Ousiaty of the Banque de France and Caroline Derocle of Euroclear about Project Pythagore. This is a joint Banque de France and Euroclear initiative to move the French NEU CP (negotiable European commercial paper) market onto a DLT-based operating model. Securities would be issued, processed and settled as native digital assets. The aim is more automation, better traceability, lower operational risk, longer operating hours and a more efficient post-trade process. It is built on Euroclear's new DLT infrastructure and is designed to connect to Pontus, the Eurosystem's solution for settling DLT transactions in wholesale central bank money. Pontus is due to connect by the end of Q3 2026.\n\nOusiaty argues NEU CP suits a pilot for four reasons. It is large, at more than EUR 310bn outstanding. The instruments are simple and short-dated. Issuance is frequent and repetitive, so automation pays off quickly. The market is also concentrated, which makes it easier to reach critical mass. Derocle stresses that the market will stay hybrid and that there will be no big-bang migration. Interoperability is a design principle, so that digital and legacy NEU CP coexist and liquidity does not fragment. For example, dealers can place digital paper with investors who remain on legacy infrastructure.\n\nThere is no migration target for the first 12 to 24 months. More than 20 issuers, representing over 50% of the market outstanding, are engaged. First issuances are expected from end-2026 through H1 2027, followed by scaling in 2027 as participants move to application-to-application workflows. Participants want faster ISIN and code dissemination, T+0 settlement, extended hours and intraday issuance. They also want to mobilise CP more efficiently as collateral for repo, margin and clearing. The pair see the model as a possible template for the wider ECP market, which Kelly puts at about USD 950bn.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "NEU CP",
+        "commercial paper",
+        "DLT",
+        "tokenization",
+        "Euroclear",
+        "Banque de France",
+        "market structure",
+        "collateral"
+      ],
+      "terms": [
+        "NEU CP -- Negotiable European Commercial Paper, the French short-term commercial paper market",
+        "DLT -- distributed ledger technology",
+        "CBDC -- central bank digital currency",
+        "Pontus -- the Eurosystem's solution for settling DLT-based transactions in central bank money",
+        "ECP -- Euro Commercial Paper",
+        "ISIN -- International Securities Identification Number",
+        "T+0 -- same-day settlement",
+        "ICMA -- International Capital Market Association"
+      ],
+      "tier": "plumbing",
+      "title": "Commercial paper: Project Pythagore",
+      "url": "https://mcdn.podbean.com/mf/web/tyt8xxkk9hupjzgm/CP_Podcast_5_-_Project_Pythagore7x2jz.mp3",
+      "watch": [
+        "First Pythagore inaugural NEU CP issuances (end-2026 to H1 2027)",
+        "Pontus go-live and connection of DLT platforms to wholesale CBDC settlement (end Q3 2026 target)",
+        "Use of tokenised CP as collateral for repo, margin and clearing",
+        "Any extension of the model to ECP or other short-term European markets"
+      ]
+    },
     "ICMA.podbean.com/b563f771-b80b-3e42-ab36-fad559447398": {
       "feed_name": "ICMA Podcast",
       "implications": "Background, not actionable -- this is market-structure education on CP documentation, clearing and legal fragmentation rather than a pricing or funding catalyst, though the STEP/Eurosystem collateral-eligibility point is a minor read-through for which paper counts as eligible collateral.",
@@ -10872,6 +10918,47 @@
       "tier": "plumbing",
       "title": "BREAKING A Major Subprime Auto Lender Just Went Bankrupt",
       "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/544c22b3/63fd03c9.mp3"
+    },
+    "fda94078-d7e8-40af-bf4d-cc877245ebda": {
+      "feed_name": "Eurodollar University",
+      "implications": "Background, not actionable. The framing of dollar funding stress and the 2s/5s inversion may be worth a glance, but the causal claims are one commentator's thesis, and none of the data cited here is independently verified.",
+      "key_claims": [
+        "Host says the RBA has sold about 37 tons, nearly half of its gold reserves, citing a need for liquid reserves amid dollar-shortage risk",
+        "Host says the RBA's last FX intervention was in 2008 and its last big gold sale was in 1997",
+        "Host cites the US 2-year/5-year Treasury curve and the German curve as inverted, with 1s/2s near inversion",
+        "Host says Australian payrolls fell in three of the last four months through October and unemployment is the highest since 2021",
+        "Host attributes the AUD weakness since early September to a commodity reversal (copper and aluminium down since about Sept 8-9), not to Fed rate differentials"
+      ],
+      "kind": "podcast",
+      "one_liner": "Eurodollar-theory commentary linking an RBA gold sale to dollar shortage and curve inversions; some rates/dollar-funding relevance but the claims are unverified and heavily promotional.",
+      "published": "2026-12-16T12:00:00+00:00",
+      "recap": "The host says the Reserve Bank of Australia has sold roughly 37 tons, almost half of its gold reserves. He argues the story is not about gold. In his view it is a pre-emptive move to hold liquid reserves because a dollar shortage is becoming more likely. The RBA reportedly said its last FX intervention was in 2008, and the host notes its last big gold sale was in 1997, both periods of global dollar stress.\n\nHe argues that dollar strength reflects dollar funding tightness and bank balance-sheet constraints in the offshore system, not interest-rate differentials. As support he cites New York Fed custody data, which shows foreign official Treasury holdings falling in stress episodes (2019, March 2020, March 2023, and again from 2025). He also cites a chart of US bank liabilities to offshore entities. He says central banks use reserve assets through swaps, repo, direct lending or gold swaps (Turkey is his example) to supply dollars to local banks.\n\nFrom Australia's side he points to three negative payroll months out of the last four through October, unemployment at its highest since 2021, a housing downturn, weak business confidence, and an Australian dollar falling since early September. He ties that fall to a commodity reversal, with copper and aluminium down since about September 8-9, and to demand fears. He also notes Druckenmiller shorting copper.\n\nHe says the US 2-year/5-year Treasury curve and the German curve have inverted, and that 1s/2s is close to inverting. He reads this as the market pricing a downturn despite hawkish Fed talk (Waller, Warsh). He expects rates to fall in 2027 for the wrong reasons, and he says gold should benefit from safe-haven demand. The video ends with promotion of a webinar and a paid subscription.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "RBA",
+        "dollar funding",
+        "eurodollar",
+        "yield curve",
+        "reserves",
+        "commodities"
+      ],
+      "terms": [
+        "RBA -- Reserve Bank of Australia, Australia's central bank",
+        "DXY -- US Dollar Index, a trade-weighted measure of the dollar against a basket of major currencies",
+        "FX -- foreign exchange",
+        "Eurodollar system -- the global market of US dollar-denominated banking and credit held outside US jurisdiction",
+        "FOMC -- Federal Open Market Committee, the Fed's rate-setting body"
+      ],
+      "tier": "plumbing",
+      "title": "ALERT: Australia JUST Sold Nearly Half Its Gold to Prepare for Something MASSIVE",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/9e6c8c29/03417e48.mp3",
+      "watch": [
+        "Confirmation from RBA or official sources of the gold sale and its size",
+        "US 1s/2s curve inversion and the 2s/5s spread",
+        "NY Fed custody holdings of Treasuries for foreign official accounts",
+        "AUD and copper direction, and any central bank FX swap or repo facility use"
+      ]
     },
     "fe4550bd-8ca4-47f4-9ba0-c17aa1038245": {
       "feed_name": "Macro Hive Conversations",
