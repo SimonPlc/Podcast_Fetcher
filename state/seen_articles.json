@@ -60,6 +60,9 @@
     "1e17bcb17474020f8f4bc7e8cc91717bd10b220e7e7a41964ef6100e6f6b2a3b": {
       "feed_name": "Bank Policy Institute"
     },
+    "2c960a6fa7dfeb1b0e0bdbd2dd24812412196bb6d86a73cf76830ed02f8eb7c5": {
+      "feed_name": "Fed FEDS Notes"
+    },
     "2f49cbad521ae1a4e15e5c7eaae1909b72ee3e3ff58227bc9d8deb120eda5999": {
       "feed_name": "Bank Policy Institute"
     },
@@ -110,6 +113,9 @@
     },
     "536140b9ade5ff17e5d3a63ae06475deaff754577edba726eb2ac26ef758e2b4": {
       "feed_name": "Fed FEDS Notes"
+    },
+    "54734a7d16649dade436e20fc2dd5e7e3c8397eddad9bef283c371a8db2df6d2": {
+      "feed_name": "NY Fed Liberty Street Economics"
     },
     "54be157077e02400588fc783bb0b2084aa7bb0422d4c3ce79fad02137dfa3e52": {
       "feed_name": "Bank Policy Institute"
@@ -272,6 +278,9 @@
     },
     "d6b88cd8403b971c9b1ca2b4a1e30e83c828ad6424c6512da9d62be5e66ccc1a": {
       "feed_name": "FT Alphaville (Substack)"
+    },
+    "d6e470dd97eb1c2a15f22c2e9f5e4737bf91fb9fdbda467a6b86f39526538eaa": {
+      "feed_name": "Concoda"
     },
     "da3be26cb090e9a1d4bfd871e9a8fd1ccadf994e8095f3ccbd5d16d61c4d1897": {
       "feed_name": "BoE Bank Underground"
