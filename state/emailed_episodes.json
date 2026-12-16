@@ -7598,6 +7598,49 @@
       "title": "BREAKING: China Is Bailing Out Its ENTIRE Financial System",
       "url": "https://pdcn.co/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/032a8294/5e42806e.mp3"
     },
+    "a45d8f69-cef6-4198-bb40-b522009566eb": {
+      "feed_name": "Asia Centric",
+      "implications": "The repo-above-fed-funds signal, repo window use and the balance-sheet question under a new Fed chair are the points to track for funding spreads and year-end pressure. For credit, the steep short-versus-long spread curve and tight absolute spreads favour short duration, with wider spreads expected in 1H27. QE would reverse the rates view.",
+      "key_claims": [
+        "Tan: repo rates spiked above fed funds at end-November and banks continue to use the Fed repo window, resembling last year's November-December stress.",
+        "Tan: Asia USD credit spreads are about 82bp versus a long-run average of roughly 144-150bp, and he expects a return above 100bp in 1H27.",
+        "Tan: the 1-3 year versus 7-10 year Asian credit spread curve is about 50bp steeper, the widest in 15 years.",
+        "Chu: the Fed hike merely aligned with market pricing, and two more hikes are priced; carry limits dollar downside.",
+        "Tan: the Fed may have to restart QE, citing weak new home sales and liquidity stress.",
+        "Tan: hyperscalers issued about $200bn of debt this year."
+      ],
+      "kind": "podcast",
+      "one_liner": "Year-ahead panel flags a Fed that has hiked, repo rates spiking above fed funds again, and possible QE, which matters directly to funding desks.",
+      "published": "2026-12-16T21:00:00+00:00",
+      "recap": "Bloomberg Intelligence's Asia Centric year-end panel reviewed 2026 and made calls for 2027. The backdrop is a war in Iran that pushed oil higher, two-decade-high yields in US, Japanese and European government bonds, and a sharp unwind of the AI trade. Equity strategist Marvin Chen sees AI-trade risks rising, tied to a change in the US Congress and the Nvidia saga. Korean EPS growth is expected to cool from about 400% to 40-50%, and he sees China as a possible rotation beneficiary.\n\nFX strategist Stephen Chu called the Fed's 25bp hike a catch-up to market pricing rather than a hawkish surprise. The market prices two more hikes. He expects dollar consolidation rather than a broad sell-off, because carry supports the dollar if the Fed doesn't cut. He prefers structural calls: CNY, KRW (which is moving toward an offshore market) and SGD.\n\nCredit strategist Timothy Tan was the most relevant for funding. He argued the Fed faces conflicting mandates: a weakening labour market against inflation that may break 4%. He is also worried about liquidity. Repo rates spiked above fed funds at end-November, banks keep using the repo window, and he sees a repeat of last year's November-December stress. He said that if the next Fed chair, Kevin Walsh, doesn't expand the balance sheet, liquidity stress will rise. He said the Fed may have to return to QE, or act as in March 2020 if markets dislocate. That would be bullish for duration.\n\nOn Asian USD credit, IG is negative year to date. Spreads are about 82bp, against a long-run average of roughly 144-150bp. The 1-3 year versus 7-10 year spread curve has steepened to 50bp, the most in 15 years, as investors flee duration for carry. He expects spreads back above 100bp in 1H27. Hyperscaler issuance of about $200bn this year is cheapening US tech debt. Chinese issuance is shrinking in the Asian USD market.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "repo",
+        "Fed",
+        "liquidity",
+        "Asia credit",
+        "rates",
+        "FX",
+        "QE"
+      ],
+      "terms": [
+        "Repo window -- the Fed's standing repo facility, where banks borrow cash against collateral",
+        "QE -- quantitative easing, central-bank asset purchases that expand its balance sheet and reserves",
+        "Excess returns -- bond returns over duration-matched government bonds, i.e. the credit spread component",
+        "CNH -- offshore, freely tradable renminbi"
+      ],
+      "tier": "asia",
+      "title": "AI Risk, FX Decoupling, China Bounce \u2013 2027 Views",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/992d604b-06ca-40cb-88b2-af6c016f5aa0/a45d8f69-cef6-4198-bb40-b522009566eb/audio.mp3?utm_source=Podcast&in_playlist=75a9f17c-2ff1-42c9-9a27-af6c016fae89",
+      "watch": [
+        "Repo rates versus fed funds and standing repo facility usage into year-end",
+        "Reserve levels and any Fed balance-sheet or reserve-management signals from the new chair",
+        "US CPI prints, with inflation potentially above 4%",
+        "Asian USD IG spreads moving back above 100bp",
+        "Hyperscaler bond issuance and spreads"
+      ]
+    },
     "a4a4c956-84d5-458f-87e0-9d7d31709f58": {
       "feed_name": "The Julia La Roche Show",
       "implications": "The CDS widening on SoftBank and bank-stock underperformance tied to data-center financing exposure are the only concrete credit signals here and worth a sanity-check against actual spread data rather than the show's framing; the Fed/debt-ceiling and 'financial repression' narrative is a background macro view, not a near-term rates catalyst for repo or front-end positioning.",
