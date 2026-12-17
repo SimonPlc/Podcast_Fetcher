@@ -3126,6 +3126,46 @@
       "url": "https://episodes.captivate.fm/episode/546da203-2c14-4527-ae89-9c63736b1dfe.mp3",
       "watch": []
     },
+    "54acf407-3331-4398-87a1-3dd72edb2028": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "Background, not actionable for financing or repo. The only relevant thread is the claim that retirement structure pushes long real yields higher and lowers demand for debt, and that the Tier One approach is moving into credit securities.",
+      "key_claims": [
+        "Michael Green says passive share of the US equity market is about 56-57%, and his March paper with Hari Krishnan and Stefan Sturm finds volatility scaling cubically at roughly 83%.",
+        "Green says the semiconductor rally was substantially flow-driven and that about 50% of the move can be explained without fundamentals; rotating from the S&P 500 into SOX ETFs produced no net buying of Nvidia.",
+        "Green says the shift from pensions to 401(k)s increases demand for equities as perpetuals, lowers demand for debt, and helps keep long-term real rates near 3.5%.",
+        "Green says index-inclusion rule changes make it easier to IPO a trillion-dollar company than a $500 million one."
+      ],
+      "kind": "podcast",
+      "one_liner": "Michael Green argues passive/index flows distort equity pricing, with only a brief nod to fixed income and retirement-driven real yields, so it is mostly equity market structure and social commentary with little for a repo or rates desk.",
+      "published": "2026-12-17T11:00:00+00:00",
+      "recap": "Michael Green, now CEO and CIO of Tier One Alpha Asset Management, returns to discuss his decade-long thesis that passive investing has broken price discovery. His key insight, reached last September, is that in an index-dominated world a fund is better thought of as a liquidity aggregation vehicle than a securities-selection exercise. Retirement contributions flow into index funds and are pushed into stocks in proportion to index weights, leaving a market-impact residual that traditional active management cannot offset. Tier One has built technology that tracks flows through roughly 3,500 to 4,000 ETFs into each underlying security, so it can estimate how a stock responds to the next dollar in or out. It processes a security in about a tenth of a second and plans to extend this to about 35,000 credit securities.\n\nHe illustrates the idea with sector rotations. Selling the S&P 500 to buy a semiconductor ETF produces no net buying of Nvidia, but it channels heavy flows into Micron, including through a triple-levered SOX product. In the same way, rotating into a staples ETF makes Walmart a net buy. He says passive share is around 56 to 57%. A paper he co-wrote in March gives a closed-form threshold near 83% passive share, beyond which volatility scales cubically and the market becomes uninvestable. Green expects index-inclusion rule changes to ease big IPOs such as SpaceX, Anthropic and OpenAI, and he expects private equity roll-ups built to qualify for indices. He criticizes Vanguard's plan to put private capital into target-date funds.\n\nHe also argues the shift from defined benefit pensions to 401(k)s raises demand for perpetual assets (equities) and lowers demand for debt. That lowers the cost of equity and pushes up long-term real rates, which he puts near 3.5%, and this feeds a K-shaped economy. The rest covers generational stress, tax policy and social solutions.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "passive flows",
+        "equity market structure",
+        "index funds",
+        "retirement system",
+        "real yields",
+        "macro"
+      ],
+      "terms": [
+        "Passive bid -- persistent buying pressure from index and passive funds that allocate by market-cap weight regardless of valuation",
+        "DDM -- dividend discount model, a valuation method that discounts expected dividends to present value",
+        "DCF -- discounted cash flow, a valuation method that discounts projected free cash flows to present value",
+        "SPIVA -- S&P Indices Versus Active, S&P's scorecard comparing active funds' performance with indices",
+        "Defined benefit vs defined contribution -- a pension that guarantees retirement income vs a 401(k)-type plan where the individual bears investment and longevity risk",
+        "Reflexivity -- George Soros's idea that market prices feed back into the fundamentals they are meant to reflect"
+      ],
+      "tier": "broad",
+      "title": "#446 Mike Green: The Old Are Afraid, the Young Are Furious \u2014 How Passive Is Breaking Markets & Society",
+      "url": "https://traffic.megaphone.fm/APO2670953495.mp3",
+      "watch": [
+        "Tier One's extension of flow analysis into credit and fixed income",
+        "Vanguard's rollout of private-credit and private-equity exposure in target-date funds",
+        "Index-inclusion rule changes and mega-IPOs such as SpaceX, Anthropic and OpenAI"
+      ]
+    },
     "54c43503-a590-4601-af6f-b51c0156f731": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable. The only loose link is the sovereign and political-risk angle of asset freezes and de-dollarization, and the episode gives no market-level detail on it.",
@@ -10660,6 +10700,45 @@
       "tier": "plumbing",
       "title": "Oil CEOs Just Issued a Really Grim Warning",
       "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/d4db789b/8f5f0621.mp3"
+    },
+    "f2baaa70-2619-4ea0-8b0b-b5220152993f": {
+      "feed_name": "Odd Lots",
+      "implications": "Background, not actionable. It is a useful colour check on neocloud credit stress, since rising prepayment demands signal tighter lending to GPU-backed borrowers, which matters if you hold or finance AI data-centre credit and ABS.",
+      "key_claims": [
+        "Bernhardsson: neocloud prepayment on three-year GPU deals rose from about 30% six months ago to 40-50% now, and up to 50% on five-year deals, as credit markets pull back.",
+        "Bernhardsson says there is no real GPU spot market; short-term capacity is thin and rental indices match direction but not levels.",
+        "Alloway cites a Citigroup chart showing AI financing forecasts for 2027 still rising while free cash flow falls, after more than $1tn raised in 2026 across HY, IG, loans and ABS.",
+        "Bernhardsson says Modal is considering buying GPUs because prepayment terms have shifted the economics toward ownership.",
+        "Modal's sandbox product is about a $400m run rate, around a third of revenue."
+      ],
+      "kind": "podcast",
+      "one_liner": "Odd Lots interview with Modal's CEO on GPU rental markets and neocloud financing; only tangentially touches credit via neocloud prepayment terms and credit-market pullback, with no rates or plumbing content.",
+      "published": "2026-12-17T09:00:00+00:00",
+      "recap": "Joe Weisenthal and Tracy Alloway interview Erik Bernhardsson, co-founder and CEO of Modal, an AI infrastructure provider that rents GPUs from hyperscalers and about 30 neoclouds and resells them with a developer-friendly software layer. They open by noting a Citigroup chart showing AI financing forecasts for 2027 still rising while free cash flow falls, with more than a trillion dollars raised across high yield, investment grade, loans and ABS in 2026.\n\nBernhardsson says there is no real GPU spot market. Capacity is fixed multi-year contracts or thin short-term deals, sourced through a fragmented, relationship-driven market of about 300 neoclouds. Rental indices are directionally right but the levels don't match what he sees. Prices rose over the past year after falling for two years, with some recent easing as chips return from Chinese labs in Southeast Asia following a crackdown on remote access.\n\nThe finance-relevant point is that credit markets have pulled back from neoclouds, so they are pushing credit risk onto customers. Prepayment on three-year deals went from none two years ago, to about 30% of contract value six months ago, to 40-50% now, and up to 50% on five-year deals. That pushes buyers toward shorter, pricier deals, which the hosts liken to backwardation. Modal is considering buying GPUs itself, since prepayment terms have shifted the economics toward ownership and higher LTV financing. He argues GPU economic life is now six to seven years but that hardware ultimately depreciates, and calls Nvidia-circularity worries overplayed, saying Nvidia uses selective discounts to keep the market fragmented. The rest covers sandboxes (about a $400m run rate), cybersecurity, and open versus frontier models.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "AI infrastructure",
+        "neoclouds",
+        "GPU",
+        "private credit",
+        "AI capex financing"
+      ],
+      "terms": [
+        "Neocloud -- a cloud provider specialising in GPU compute for AI workloads, distinct from the hyperscalers",
+        "Prepayment -- cash paid upfront by a customer as a share of total contract value",
+        "Backwardation -- a forward curve where near-term prices are higher than longer-dated prices",
+        "LTV -- loan-to-value ratio, the loan amount relative to the value of the collateral",
+        "KYC -- know your customer, identity and due-diligence checks on clients"
+      ],
+      "tier": "plumbing",
+      "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/f2baaa70-2619-4ea0-8b0b-b5220152993f/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": [
+        "Neocloud prepayment terms and credit availability",
+        "Multi-year B200 contract pricing versus rental indices",
+        "Issuance of GPU-backed and AI data-centre debt in 2027"
+      ]
     },
     "f462d0a2-5837-4195-8aca-cf17994e861b": {
       "feed_name": "Cloud 9fin",
