@@ -4382,6 +4382,46 @@
       "title": "BANK TREASURERS TALK TURKEY",
       "url": "https://www.thebanktreasurynewsletter.comstatic1.squarespace.com/static/64fba1090e18127fa361f051/t/6afe324996bcd47f3260c3f8/1795043919137/Bank+Treasurers+Talk+Turkey.mp3"
     },
+    "655f34f8-f8d6-11f1-bfb0-7f7aa74c426c": {
+      "feed_name": "Goldman Sachs Exchanges",
+      "implications": "Background, not actionable. The only direct points for a rates and credit book are the view that term premium is too thin and the AI-capex financing overhang. Neither comes with a specific trade or any money-market detail.",
+      "key_claims": [
+        "Tropin: 10-year term premium is only about 60bp over 1\u20132 year risk, which he regards as mispriced.",
+        "Tropin: financing AI capex is 'shaky' with risk-free rates near 4.5%, and tighter credit conditions are an overhang.",
+        "Graham manages about $21bn, split roughly $11bn systematic and $11bn discretionary, with about 75\u201380% of risk in macro.",
+        "Tropin: bonds no longer reliably diversify equities in a sticky-inflation, high-deficit environment.",
+        "Tropin: Brent was around $90, having ranged from roughly $70 to $110 this year."
+      ],
+      "kind": "podcast",
+      "one_liner": "A general macro hedge-fund CEO interview with a few rates and term-premium comments, but little on money-market plumbing, repo or credit structure.",
+      "published": "2026-12-17T05:00:00+00:00",
+      "recap": "Goldman's Tony Pascarello interviews Ken Tropin, founder and chairman of Graham Capital, which manages about $21bn. The money is split roughly evenly between about $11bn systematic and $11bn discretionary strategies. Tropin says the market is hard to read because geopolitics are unusually fluid. He points to a Democratic 'blue wave' in the midterms, a volatile president, a Middle East conflict involving Iran, and a possible change of leadership in Israel. He says macro is a richer opportunity set than the dull 2010\u20132020 years. Central banks (the Fed, ECB, BoE and BoJ) are all live, with some chance of a hike at each meeting. Energy is volatile. Brent has ranged from about $70 to $110 and is now around $90.\n\nOn AI, he calls the sustainability of capex financing 'shaky'. With risk-free rates around 4.5%, credit is much more expensive than it was four years ago, and he sees that as an overhang. He is not a stock-picker on AI winners, and equities are only about 15% of Graham's risk. Roughly 75\u201380% of Graham's risk is macro, and a lot of it is in rates.\n\nOn rates, he thinks term premium is mispriced. He puts it at about 60bp for 10-year versus 1\u20132 year risk, which he calls too low given large deficits that neither party will address and sticky inflation. He says bonds have stopped working as an equity diversifier, so investors may hold cash or turn to macro managers. He notes that the quant side lets discretionary traders see CTA and momentum flows, for example trend followers moving from short to long bonds. The rest covers risk management (a daily 9:30 risk meeting), succession, philanthropy, and a closing view that rates will eventually fall.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "macro",
+        "term premium",
+        "Fed",
+        "inflation",
+        "hedge funds",
+        "AI capex financing",
+        "CTA flows"
+      ],
+      "terms": [
+        "CTA -- Commodity Trading Advisor, a systematic, often trend-following futures manager",
+        "Term premium -- extra yield investors demand for holding longer-maturity bonds instead of rolling short-term ones",
+        "Multi-strat -- multi-strategy, multi-manager hedge fund platform with high leverage and tight risk limits"
+      ],
+      "tier": "broad",
+      "title": "Graham Capital on Macro Investing, AI, and Market Volatility",
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD2338969950.mp3",
+      "watch": [
+        "Term premium on 10-year versus 2-year Treasuries, which Tropin puts near 60bp",
+        "Central-bank hike odds at the Fed, ECB, BoE and BoJ meetings",
+        "Brent crude and Middle East developments as drivers of inflation expectations",
+        "Credit spreads and funding costs for AI-related capex issuance"
+      ]
+    },
     "658b2e56-b820-11f1-951d-f7f30964c274": {
       "feed_name": "Monetary Matters",
       "implications": "For a repo/financing desk, the core signal is a credit market splitting into an ultra-liquid, easy-financing segment (IG, hyperscaler/AI issuance, high-grade collateral) versus a tightening, opaque segment (private credit, triple-C, consumer ABS) where mark-to-market and default visibility are poor \u2014 this argues for staying up in quality/seniority (AAA CLO tranches, senior structured product) and treating private-credit and BDC exposure as a monitoring risk for hidden losses and forced deleveraging rather than a financing opportunity; the higher-for-longer rates call also supports front-end/belly duration positioning over long-end exposure.",
