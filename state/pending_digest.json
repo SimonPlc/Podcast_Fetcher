@@ -1,3 +1,144 @@
 {
-  "queued": {}
+  "queued": {
+    "3d92ce5c-7ac2-4a5b-a594-0678dd74d010": {
+      "feed_name": "Eurodollar University",
+      "implications": "Mostly context for front-end rates positioning: a flat or inverted 12m-2y and a SOFR futures frown point to the market fading hike risk beyond the near term. The September funding/basis-trade seasonality point is a useful reminder when reading year-end and quarter-end repo moves. Treat the credit-cycle claims as a narrative, not new data.",
+      "key_claims": [
+        "The 2-year/5-year Treasury spread inverted last week, and the 12-month bill yield met the 2-year yield, giving a zero spread (host's claim).",
+        "Germany and the UK show inversions in the same part of their curves.",
+        "Intermediate yields have fallen sharply since the November payroll report.",
+        "Eurodollar futures inverted about six months before the 2s5s spot curve in 2018-19.",
+        "SOFR futures show a frown, with near-term policy pressure and lower implied rates further out.",
+        "The host attributes the September sell-off to seasonality, mid-month settlement and collateral pressure, repo friction and basis-trade positioning rather than a fundamental repricing."
+      ],
+      "kind": "podcast",
+      "one_liner": "Curve-inversion narrative (2s5s, 12m/2y, Germany/UK, SOFR futures frown) is useful for front-end rates context, with a September repo/basis-trade seasonality explainer, but the framing is promotional and light on hard data.",
+      "published": "2026-12-17T12:00:00+00:00",
+      "recap": "The host argues that the bond-market panic of September, which predicted a Treasury rout, a buyers' strike and runaway inflation, was largely technical rather than fundamental. He says seasonal weakness in Treasuries from late August into October, mid-month settlement and collateral demands, repo friction and leveraged basis-trade positioning amplified the sell-off and made it look like a verdict on US debt. Once September passed, buyers returned, the curve bull steepened, and bonds rallied even as oil jumped.\n\nHe then says the curve has moved the other way. Last week the 2s5s spread inverted, and the 12-month bill yield has now met the 2-year yield, a zero spread. He describes this as a progression from the middle of the curve that resembles earlier full inversions, and says intermediate yields have fallen sharply since the November payroll report. Germany and the UK show inversions in the same part of their curves, which he reads as a shared global signal rather than a US-specific story.\n\nSOFR futures show a frown. Near-term pricing still allows for policy pressure, including talk of a Fed hike in January, but the implied path bends lower further out. He notes that in 2018-19, Eurodollar futures inverted about six months before the 2s5s spot curve did.\n\nHis explanation is a deepening credit cycle (Tricolor, First Brands, Dimon's cockroach remark), a labor market with low hiring and few separations, and disinflation caused by demand destruction rather than productivity. He stresses that inversions need confirmation, that curves can reverse, and that markets can be wrong. The episode also promotes a webinar and a gold-yield sponsor.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "yield curve",
+        "inversion",
+        "SOFR futures",
+        "Treasury",
+        "basis trade",
+        "repo",
+        "credit cycle",
+        "September seasonality"
+      ],
+      "terms": [
+        "2s5s -- the spread between 2-year and 5-year Treasury yields",
+        "SOFR -- Secured Overnight Financing Rate, the USD secured overnight benchmark rate",
+        "Basis trade -- a leveraged trade that is long cash Treasuries and short futures to capture the price gap, usually financed in repo",
+        "Bull steepening -- a steeper curve driven by short-end yields falling faster than long-end yields",
+        "Eurodollar futures -- the legacy short-term USD rate futures contracts, since replaced by SOFR futures",
+        "TIPS -- Treasury Inflation-Protected Securities"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: Yield Curves Just Inverted AGAIN",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/e3ed65aa/0d24a53a.mp3",
+      "watch": [
+        "Whether the 12m-2y and 2s5s inversions persist or spread to 2s10s",
+        "German and UK curve inversions",
+        "SOFR futures frown: near-term hike pricing against cuts further out",
+        "Next payroll report after the November one",
+        "Credit stress signals following Tricolor and First Brands"
+      ]
+    },
+    "41a674a8-fa2b-11f1-a2f7-0bc1368394c2": {
+      "feed_name": "Monetary Matters",
+      "implications": "Treat this as a macro-liquidity framing rather than a catalyst. It argues for caution on credit and spread products, especially high yield, into H1 2027. It sees no large central-bank backstop soon, and it keeps front-end funding supply (bills) and RMP size on the watch list. It supports a duration-long bias, with the Fed's eventual response seen as slow.",
+      "key_claims": [
+        "Howell expects a trough in the global liquidity cycle around Q2 2027, from a roughly 65-month cycle.",
+        "Howell says the Fed's resumed RMP of about $10bn a month is minimal against needs measured in trillions.",
+        "Howell says 2027 will see about $9trn of Treasury bills to roll, plus about $800bn of marketable issuance.",
+        "Howell puts bills at about 23-24% of marketable debt and thinks Bessent's target is about 30%.",
+        "Howell says PBOC liquidity flatlined this year after rising from about 22-23trn to nearly 40trn RMB, and links that to gold weakness.",
+        "Howell says high yield spreads widened about 100bp over two months (the host's figure), and that credit dislocations, not an equity fall, would trigger the Fed.",
+        "Howell expects 10-year yields could fall toward 4%, with 3% possible but not his base case."
+      ],
+      "kind": "podcast",
+      "one_liner": "Michael Howell (GLI Indexes) argues global liquidity is in a downswing, with the Fed's new $10bn/month reserve management purchases too small, and that the trough comes around Q2 2027. He is bullish on bonds and wary of credit.",
+      "published": "2026-12-17T15:05:00+00:00",
+      "recap": "Michael Howell of GLI Indexes explains why his global liquidity index (GLI) is falling. Asset prices are weak: equities, credit, gold and Bitcoin are down, the dollar is up, the curve is flattening and term premia are shrinking. He says these are all outputs of the liquidity measure rather than inputs to it. The measure tracks flows: cross-border flows, central bank interventions, bank and shadow-bank credit growth, and repo activity.\n\nHis central point is that central banks have not tightened much. Liquidity has instead been pulled out of financial markets by strong real-economy demand, including the AI capex build-out and US growth. In his words, money is either in the real economy or in financial markets. Using spectral analysis he finds a roughly 65-month cycle that points to a trough around Q2 2027. He expects the next few months to be difficult.\n\nOn the Fed, he calls the resumed reserve management purchases (RMP) of about $10bn a month a drop in the bucket. He says trillions are needed, given heavy Treasury issuance and refinancing. He cites about $800bn of marketable issuance and $9trn of bills to roll in 2027. He thinks the balance sheet must grow with the debt stock, despite Warsh's hawkishness on it. He thinks Bessent's target is effectively 3-3-3 plus 30% of marketable debt in bills, versus about 23-24% now. Bank purchases of bills amount to backdoor monetization.\n\nHe blames China for much of the gold weakness. PBOC open-market liquidity was flat this year after rising from about 22-23trn to nearly 40trn RMB. He expects a bull flattening now, a steepening by late 2027, and 10-year Treasury yields near 4% (3% is possible). He is cautious on commodities in the near term. He says credit dislocations, not equity falls, would force the Fed to act.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "liquidity",
+        "Fed",
+        "RMP",
+        "balance sheet",
+        "repo",
+        "credit spreads",
+        "yield curve",
+        "PBOC",
+        "gold",
+        "T-bills"
+      ],
+      "terms": [
+        "GLI -- Global Liquidity Index, Howell's proprietary measure of liquidity flows through global financial markets",
+        "RMP -- Reserve Management Purchases, Fed asset purchases to keep bank reserves ample",
+        "Term premium -- extra yield investors require for holding longer-maturity bonds rather than rolling short-term ones",
+        "Bull flattening -- curve flattening driven by falling long-term yields",
+        "Bear steepening -- curve steepening driven by rising long-term yields",
+        "QE -- Quantitative easing, central bank asset purchases to expand the balance sheet",
+        "Repo -- repurchase agreement, short-term secured borrowing against collateral such as Treasuries"
+      ],
+      "tier": "plumbing",
+      "title": "Michael Howell: AI CapEx is Sucking Global Liquidity Out of The Monetary System, Q2 2027 is When I Think Liquidity Will Bottom",
+      "url": "https://traffic.megaphone.fm/EWWMN2364078394.mp3",
+      "watch": [
+        "Size and pace of Fed RMP beyond $10bn a month, and any move toward larger balance sheet expansion",
+        "Bills share of US marketable debt versus about 23-24% now, and Q1 2027 Treasury issuance and auctions",
+        "High yield and credit spread widening, and any dislocation (mortgage lenders, failed Treasury auctions, AI/tech credit) that could prompt Fed action",
+        "PBOC open-market liquidity injections and whether China eases early in 2027",
+        "2s10s bull flattening and 10-year yield moving toward 4%"
+      ]
+    },
+    "8ff686f9-0075-4606-8de8-3095dfb2fab4": {
+      "feed_name": "Cloud 9fin",
+      "implications": "Background on sterling high yield and CCC dispersion, with Stonegate's asset sales and deleveraging as a case study in organic repair after an LME. Not a catalyst for repo or rates positioning.",
+      "key_claims": [
+        "Moody's has Stonegate's interest coverage at about 1x, meaning EBITDA is largely absorbed by interest (Abhinav Ramnarayan).",
+        "Stonegate is rated CCC+ by Fitch while Punch was affirmed at B-; Punch tapped \u00a360m of notes in November.",
+        "Heineken is reportedly buying about 300 Stonegate pubs for roughly \u00a3300m, with most proceeds expected to go to deleveraging.",
+        "On a \u00a35.01 pint, VAT is 80p, beer duty 49p, other taxes 23p and costs about 328p.",
+        "CCC spreads are at some of their highest levels ever, with a large HY maturity wall in 2027-28 (Felicity Dukes)."
+      ],
+      "kind": "podcast",
+      "one_liner": "A credit-focused look at UK pub high-yield (Stonegate CCC+, Punch B-) that illustrates CCC/single-B dispersion and leveraged-finance restructuring paths, but it is a sector case study with no direct link to money-market plumbing or rates.",
+      "published": "2026-12-17T12:07:54+00:00",
+      "recap": "A 9Fin Distress Diaries episode on the struggling UK pub sector. The hosts note roughly one pub a day has closed in 2026, and BrewDog went into administration and was bought by Tilray for \u00a333m. The sector is still worth about \u00a325bn. The explanation for the weak post-Covid recovery is the squeeze from high interest rates on disposable income, plus higher minimum wages, business rates, leases and energy costs. On a \u00a35.01 pint, about 80p is VAT, 49p is beer duty and 23p other taxes, and operating costs are about 328p, leaving thin margins (the host cites about 15p of profit per pint). Demand is seen as resilient because pubs offer a cheap social third space. Pub owners are shifting from managed pubs to leased and tenanted, operator-led and partnership models to push labour and operating risk onto publicans. The government is now moving toward relief, with a promised 20% business rate cut and youth employment incentives. The central credit point is that external shocks matter most because of leverage. Stonegate (owned by TDR) has interest coverage near 1x per Moody's, so EBITDA is largely consumed by interest. It did a 2024 drop-down LME with Apollo against the Platinum pubs and is rated CCC+ by Fitch. It is turning around by moving to leased and tenanted, selling pubs, and a recent roughly \u00a3300m Heineken deal for about 300 pubs, with proceeds mainly to deleveraging. The view is that it is operating its way out rather than heading for a new LME. Punch (Fortress) is rated B- and recently tapped \u00a360m of notes. The ratings gap reflects model transition and capital structure leverage. The market treats CCCs very differently from single-Bs, with CCC spreads near record highs and a 2027-28 maturity wall looming.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "high yield",
+        "distress",
+        "LME",
+        "UK",
+        "sterling HY",
+        "CCC",
+        "private equity"
+      ],
+      "terms": [
+        "LME -- liability management exercise, a transaction restructuring a company's debt outside formal insolvency",
+        "TLB -- Term Loan B, a leveraged loan typically sold to institutional investors",
+        "EBITDA -- earnings before interest, taxes, depreciation and amortization",
+        "Drop-down transaction -- an LME moving assets into a new entity to back new, senior-ranking debt",
+        "Whole business securitization -- financing secured on a business's operating cash flows through a securitization structure",
+        "Interest coverage ratio -- earnings divided by interest expense, a measure of ability to service debt"
+      ],
+      "tier": "credit",
+      "title": "Distressed Diaries \u2014 Britain\u2019s pubs are on tap for trouble",
+      "url": "https://media.transistor.fm/f0044050/6ee7185b.mp3",
+      "watch": [
+        "Completion of the Heineken purchase of about 300 Stonegate pubs and how much proceeds go to debt paydown",
+        "Stonegate interest coverage and Fitch rating direction",
+        "CCC versus single-B spread dispersion in sterling and European HY ahead of the 2027-28 maturity wall",
+        "UK business rate cut implementation by April"
+      ]
+    }
+  }
 }
