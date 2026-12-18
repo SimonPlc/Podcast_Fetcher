@@ -7911,6 +7911,46 @@
       "title": "BREAKING: China Is Bailing Out Its ENTIRE Financial System",
       "url": "https://pdcn.co/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/032a8294/5e42806e.mp3"
     },
+    "a3c9dd3b-175c-4c4d-9adf-3be7ac04d1ec": {
+      "feed_name": "Macro Hive Conversations",
+      "implications": "Background, not actionable for repo or credit. The one useful point is a contrarian rates view of Fed hikes from January 2027, which would matter for front-end pricing and funding costs if it proved right. It is one strategist's call and has no supporting plumbing analysis.",
+      "key_claims": [
+        "Dwarfico: BEA data show profits, not wages or unit labor costs, have been the growing driver of the GDP deflator and inflation over the past 20 years.",
+        "Dwarfico: AI-related capex contributions to growth are offset by negative contributions from computer and AI-goods imports, and data centers add only about 10bp.",
+        "Dwarfico: 2027 US growth of about 1.5-2%, below trend but not a recession.",
+        "Dwarfico: core inflation likely stays around 3% through 2027, because weaker energy prices won't pull core down.",
+        "Dwarfico: the Fed will front-load hikes, starting in January 2027, with a couple more through the year."
+      ],
+      "kind": "podcast",
+      "one_liner": "A macro-outlook chat that calls for Fed hikes in 2027 and sticky ~3% core inflation, but it has no money-market, repo or credit content, so it is mostly background for front-end rates.",
+      "published": "2026-12-18T08:59:00+00:00",
+      "recap": "Dominique Dwarfico, a Macrohive macro strategist, gives a 2027 US outlook and reviews 2026. Her main lesson from 2026 is that inflation is driven by profit margins and not by wages. She cites the BEA breakdown of the GDP deflator into wages, profits and other costs. It shows profits have become a bigger driver of inflation over the past 20 years, even though unit labor costs slowed to target-consistent levels. She is also relaxed about the AI capex slowdown. She argues AI-related capex's contribution to growth is matched by a negative contribution from imports of computers and other AI capital goods. Data centers add only about 10bp to growth. Consumption held up in 2026 because households saved less, helped by strong balance sheets and equity wealth. With equities weaker, she expects the savings rate to recover. A partial rebound in hiring should offset some of that, so she sees growth of about 1.5-2% in 2027 and no recession. She thinks the productivity boom began before AI, as a post-COVID efficiency and reallocation effect. She doubts AI will deliver an instant step-up, since firms need to reorganize around it. She expects inflation to stay near 3% in 2027 because pricing power is high, antitrust is weak, and a modest slowdown won't compress margins. Headline inflation has decoupled from core since the Iran war. She therefore expects the Fed to front-load hikes, starting in January with a couple more during the year. This would set up cuts in 2028, which the Fed's projections show. Finally, she flags regulatory and political risk. She sees a populist turn, more pro-labor and antitrust-minded policy, and possible health-care reform.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "inflation",
+        "US macro",
+        "2027 outlook",
+        "rates",
+        "AI capex"
+      ],
+      "terms": [
+        "GDP deflator -- broad price index for all domestic output, which can be decomposed into labor costs, profits and other costs",
+        "PMI -- Purchasing Managers' Index, a survey-based indicator of business activity",
+        "Core PCE -- Personal Consumption Expenditures price index excluding food and energy, the Fed's preferred inflation gauge",
+        "Capex -- capital expenditure"
+      ],
+      "tier": "macro",
+      "title": "Ep. 389: Dominique Dwor-Frecaut on Profit-Driven Inflation, AI Productivity, and 2027 Growth",
+      "url": "https://traffic.libsyn.com/secure/macrohive/MH_w_DEF_.mp3?dest-id=1929056",
+      "watch": [
+        "January 2027 FOMC decision and whether hikes get priced",
+        "Core PCE and GDP-deflator profit-share data",
+        "Fed projections for 2027 hikes and 2028 cuts",
+        "Health-care reform and antitrust policy developments"
+      ]
+    },
     "a45d8f69-cef6-4198-bb40-b522009566eb": {
       "feed_name": "Asia Centric",
       "implications": "The repo-above-fed-funds signal, repo window use and the balance-sheet question under a new Fed chair are the points to track for funding spreads and year-end pressure. For credit, the steep short-versus-long spread curve and tight absolute spreads favour short duration, with wider spreads expected in 1H27. QE would reverse the rates view.",
@@ -10079,6 +10119,15 @@
       "tier": "asia",
       "title": "JP Morgan on AI CapEx and the Tech Deal Boom",
       "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/992d604b-06ca-40cb-88b2-af6c016f5aa0/ddabe2b4-7edd-4a6a-b929-b504004cc785/audio.mp3?utm_source=Podcast&in_playlist=75a9f17c-2ff1-42c9-9a27-af6c016fae89"
+    },
+    "de3959e2-dacd-4f20-8a58-b524002a39d6": {
+      "feed_name": "Odd Lots",
+      "kind": "podcast",
+      "published": "2026-12-18T09:00:00+00:00",
+      "status": "failed",
+      "tier": "plumbing",
+      "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/de3959e2-dacd-4f20-8a58-b524002a39d6/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83"
     },
     "df2bcdc4-b79e-11f1-a9e2-d733ccd909db": {
       "feed_name": "Goldman Sachs Exchanges",
