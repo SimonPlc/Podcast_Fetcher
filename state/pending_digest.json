@@ -1,5 +1,46 @@
 {
   "queued": {
+    "0f97ec08-faf8-11f1-8eca-7b3b3996a2b3": {
+      "feed_name": "The Macro Trading Floor",
+      "implications": "For the rates book, the view is that the front end may be priced for too few cuts if an AI-funding accident comes, so left-tail SOFR exposure could be underpriced. For credit, it flags neo-cloud, hyperscaler and private credit spreads as the likely transmission channel. It is a discretionary macro opinion, not a catalyst.",
+      "key_claims": [
+        "Muir: AI capex is about 3.63% of GDP, versus about 1.1% for the dotcom telecom build-out",
+        "Muir: S&P 500 operating margin is about 23%, against a 2006-2024 range of about 12.5-17.5%",
+        "Peccatiello: debt- and equity-funded AI capex is about on par with Japan's 1989-91 bubble and about twice the dotcom bubble",
+        "Muir: Google did the largest secondary offering in history and Amazon is doing a convert",
+        "Muir: the Fed is likely to stay hawkish until a financial accident, then cut sharply, with the left tail of SOFR underpriced"
+      ],
+      "kind": "podcast",
+      "one_liner": "Macro Tourist's Kevin Muir argues AI capex is inflating aggregate profits and sets up a late-cycle hawkish Fed followed by a credit accident and sharp cuts, which matters for front-end rates and AI-linked credit, but it is a thesis discussion rather than plumbing.",
+      "published": "2026-12-18T15:30:00+00:00",
+      "recap": "Kevin Muir (Macro Tourist) joins Alfonso Peccatiello and Brent Donnelly to explain a bearish thesis built on the Kalecki-Levy profit equation. Aggregate profits equal net investment, minus household saving, plus the government deficit, plus net exports, plus dividends. Muir says he earlier focused on the deficit term and neglected net investment. His point is that when a hyperscaler spends $100bn on data centres, the suppliers book that revenue now, while the buyer depreciates it over years. Aggregate profits are therefore pulled forward, and full first-year expensing under the tax bill adds to that. He says S&P operating margins of about 23% compare with a 12.5\u201317.5% range from 2006 to 2024, and he calls this an earnings bubble rather than a multiple bubble. He puts AI capex at about 3.6% of GDP, against roughly 1.1% for the dotcom telecom build-out.\n\nAlf adds that the debt- and equity-funded part of capex is now about on par with Japan's 1989-91 real estate bubble and about twice the dotcom bubble. He notes that Nvidia guarantees and leases are only transferring credit risk, and that neo-cloud spreads have widened by 200-300bp. Muir says funding is shifting from free cash flow to bonds, then to record equity issuance and converts. He adds that credit managers are saying they are not paid enough, and he is wary of SPVs and private credit exposure, including life insurers. Alf thinks capex continues in the near term, supported by a trillion-dollar primary deficit.\n\nOn the Fed, Muir argues it is more serious about inflation than the market believes. Core PCE is rising, unemployment is below the natural rate, and payroll breakevens are very low because population growth has stalled. His base case is one or two more hikes, or possibly none. He expects a financial accident, then a sharp reversal toward cuts of 50bp or more and a left tail in SOFR, with term premium rising later. He expresses views with long-dated options and baskets.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "SOFR",
+        "AI capex",
+        "credit",
+        "private credit",
+        "rates",
+        "Kalecki-Levy profit equation"
+      ],
+      "terms": [
+        "Kalecki-Levy profit equation -- a national-accounts identity linking aggregate corporate profits to net investment, saving, the government deficit, net exports and dividends",
+        "SPV -- special purpose vehicle, an off-balance-sheet entity used to hold and finance assets",
+        "SOFR -- Secured Overnight Financing Rate, the US overnight repo benchmark rate",
+        "Breakeven (payrolls) -- the monthly job growth needed to hold the unemployment rate steady"
+      ],
+      "tier": "macro",
+      "title": "It's A Bear Market (ft. special guest Kevin Muir)",
+      "url": "https://traffic.megaphone.fm/ALFINVESTMENTSTRATEGYBV8791380732.mp3",
+      "watch": [
+        "Core PCE and the Fed's hike versus hold signals",
+        "Spreads on neo-cloud and AI-linked bonds, and converts and equity issuance by hyperscalers",
+        "Funding appetite for AI data-centre SPVs and private credit",
+        "Pricing of the SOFR left tail and 2027 cuts"
+      ]
+    },
     "82db5db4-44d5-4921-bc74-b5230124cbe7": {
       "feed_name": "The Credit Edge",
       "implications": "Expect heavy IG and chip-financing supply, with spreads likely to be dispersed by issuer rather than moving with the index. The Fed hike pricing of two to three hikes is the main rates risk. There is little direct repo or funding content, so this is mostly background for credit positioning.",
