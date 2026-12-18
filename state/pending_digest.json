@@ -46,6 +46,56 @@
         "Return of hyperscaler issuance to the USD market",
         "LBO and take-private pipeline, including software"
       ]
+    },
+    "marketmatters.podbean.com/07c0f203-05e5-3c2f-94c9-8cf17d25940b": {
+      "feed_name": "Making Sense (J.P. Morgan)",
+      "implications": "Expect continued heavy IG supply from AI issuers to keep new-issue concessions and spreads under pressure. Loan-market stress, especially in software, favours selectivity in leveraged finance and CLO exposure. Hybrid CLO pricing and 2027-28 software maturities are structured credit points to track.",
+      "key_claims": [
+        "JPM expects about $450bn of hyperscaler parent-level issuance in 2027, with a similar amount in data centre/GPU-related financing (Delake)",
+        "About $2tn of global leveraged loans, with about $500bn maturing in three years and software roughly 30% of that (Pollock)",
+        "2027 software loans trade wide of 1000bp; about half of 2028s do too (Pollock)",
+        "Software share of private credit origination fell from 20%+ to 5-8%, and prices 50bp+ wider (Pollock)",
+        "Defaults expected to exit the year near 2.5%, with loans rising more than bonds (Pollock)",
+        "Hybrid CLOs now priced pro rata between private and BSL AAA levels, e.g. 40% private (Pollock)"
+      ],
+      "kind": "podcast",
+      "one_liner": "A JPMorgan credit trading/research discussion of 2027 credit outlook covering AI-related issuance supply, software leveraged loan stress, private credit, CLO hybrids and default expectations, directly relevant to credit and structured credit.",
+      "published": "2026-12-18T14:25:17+00:00",
+      "recap": "Steve Delake (JPMorgan fundamental research) and Jake Pollock (head of North American credit trading and global credit financing) review credit markets heading into 2027, recorded the day of the December FOMC. Pollock says positioning carries scar tissue from this year's volatility: the Iran conflict in March, and a sharp October-November episode with high yield dispersion and hyperscaler IG spreads widening. IG and HY spreads are now wider than at the March peak. Market functioning stayed orderly. Volumes, CDS and index market-making, portfolio trading and electronic trading are up, with e-trading near half of IG volume. Primary markets stayed open.\n\nOn yields versus spreads, investors are more focused on spread because of siloed mandates. Heavy supply lets buyers wait for the next deal, which pushes spreads wider. For 2027 JPM expects about $450bn of hyperscaler parent-level issuance, with a similar amount in data centre and GPU-related financing. Pollock sees capex growth flattening, tighter documents, differentiation between offtakers, and more equity in the mix (Amazon, and a CoreWeave deal with warrants). Hyperscalers are high quality, while monoline neoclouds are more exposed to a capex slowdown.\n\nOn private credit and software, roughly 20% of public software trades at distressed levels. Of about $2tn of leveraged loans, around $500bn matures within three years, and software is roughly 30% of that. 2027 software maturities trade wide of 1000bp, and about half of the 2028s do too. Software's share of private origination has fallen from above 20% to 5-8%, and software paper prices 50bp+ wider. Defaults are expected to exit the year near 2.5%, with a small rise in bonds and a larger rise in loans. CLO managers face scarce loan supply and weak arbitrage. Hybrid BSL/private CLOs are now priced pro rata on the AAA tranche rather than as fully private.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "IG",
+        "high yield",
+        "AI capex",
+        "hyperscalers",
+        "private credit",
+        "leveraged loans",
+        "CLO",
+        "defaults",
+        "software"
+      ],
+      "terms": [
+        "BSL -- broadly syndicated loan",
+        "BDC -- business development company",
+        "CLO -- collateralized loan obligation",
+        "Neocloud -- specialised AI compute/GPU cloud provider, typically monoline and capital-intensive",
+        "Offtaker -- the customer contractually committing to buy capacity or output",
+        "Hyperscaler -- very large cloud providers such as Amazon, Microsoft, Google",
+        "CDS -- credit default swap",
+        "Liability management -- issuer actions restructuring existing debt outside formal bankruptcy"
+      ],
+      "tier": "quant",
+      "title": "Credit markets in 2027: AI, software and defaults in a high-for-long world",
+      "url": "https://mcdn.podbean.com/mf/web/2zk584anpw7seged/1226_Making_Sense_Credit_Markets_Outlook_Podcast_FINAL7ddqq.mp3",
+      "watch": [
+        "Hyperscaler and neocloud issuance cadence and new-issue concessions in 2027",
+        "Software loan restructurings and the 2027-28 maturity wall",
+        "Loan default rates versus bonds",
+        "Hybrid BSL/private CLO issuance and AAA pricing",
+        "CLO loan supply and arbitrage"
+      ]
     }
   }
 }

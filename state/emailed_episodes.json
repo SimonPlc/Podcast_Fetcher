@@ -3589,6 +3589,46 @@
         "Diesel/energy prices feeding into upcoming CPI/PPI prints"
       ]
     },
+    "58144ea8-9197-4f71-b18a-997bbbcdf4bd": {
+      "feed_name": "Eurodollar University",
+      "implications": "Background, not actionable. It supports a cautious view on offshore dollar funding conditions and a possible rate-cut pivot priced into SOFR futures. The evidence is thin and the framing is promotional, so don't trade on it.",
+      "key_claims": [
+        "SAFE: cross-border dollar receipts hit about $421 billion in November, a record since 2010",
+        "China fixed asset investment fell nearly 9% and real estate investment fell 22% over the first 11 months",
+        "November new bank loans were 220 billion yuan versus 390 billion a year earlier; outstanding loan growth hit a record low of 4.6%",
+        "Households repaid a net 770 billion yuan across October and November",
+        "The speaker says the dollar is rising against the CAD, NZD and JPY even as those central banks hike, and that US and German 2s5s curves briefly inverted"
+      ],
+      "kind": "podcast",
+      "one_liner": "A macro-bearish take linking a weakening yuan, a strong dollar, falling commodities and curve inversions to a global risk-off. It touches rates and dollar funding, but it is mostly narrative and has little on money-market plumbing.",
+      "published": "2026-12-18T12:00:00+00:00",
+      "recap": "The host asks why the yuan is weakening against the dollar after rising for about a year and a half. China's cross-border dollar receipts hit a record of about $421 billion in November (SAFE data, series from 2010), and goods exports are strong in nominal terms. On the usual trade-flow and surplus logic the yuan should keep strengthening. It is instead on track for its longest losing streak in more than seven years.\n\nHe puts this down partly to China's domestic weakness. Fixed asset investment fell nearly 9% over the first 11 months, retail sales grew only 0.5% in nominal terms, and industrial production slowed to 4.6%. Real estate investment fell 22%. Banks made only 220 billion yuan of new loans in November, against 390 billion a year earlier. The growth rate of outstanding loans hit a record low of 4.6%, and households repaid a net 770 billion yuan over October and November. He calls this a banking crisis, with banks de-risking into government bonds, which pushes yields to record lows.\n\nHe then widens the frame. The dollar is spiking, including against the Canadian dollar, New Zealand dollar and yen, even though those central banks are raising rates. In his reading this is demand for dollar assets and tighter eurodollar liquidity, meaning offshore dollar funding. It is not a Fed-driven move. Industrial commodities (copper, steel, aluminium, iron) and oil are falling together, which he reads as demand destruction rather than benign supply improvement. Yield curves are inverting across the US (2s to 5s, briefly), Germany and the UK, and term SOFR futures show a pronounced frown, meaning near-term rates stay high but are expected to reverse. He concludes that these signals together point to a synchronized shift toward safety, and he promotes a webinar on the AI bubble.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "China",
+        "yuan",
+        "USD",
+        "eurodollar",
+        "yield curve",
+        "commodities",
+        "macro"
+      ],
+      "terms": [
+        "SAFE -- State Administration of Foreign Exchange, China's FX regulator",
+        "SOFR -- Secured Overnight Financing Rate, the US overnight repo-based benchmark rate",
+        "Eurodollar -- US dollars held or lent outside the US banking system, here meaning offshore dollar funding",
+        "Yield curve inversion -- shorter-maturity yields above longer-maturity yields"
+      ],
+      "tier": "plumbing",
+      "title": "What Just Happened In China Is Much Worse Than You Think",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/df4886e4/1e259364.mp3",
+      "watch": [
+        "Offshore dollar funding conditions and USD/CNH",
+        "Whether the US 2s5s inversion and the SOFR futures 'frown' persist",
+        "China credit data and government bond yields at record lows"
+      ]
+    },
     "586f23f8-81a9-4a68-93b3-f3e423ad4a30": {
       "feed_name": "Macro Hive Conversations",
       "implications": "The Treasury buyback/Fed reserve-management dynamic and potential 'stealth QE' are directly relevant to repo and bill supply/funding conditions, while the capex-financing-driven back-end selloff and hawkish ECB view argue for watching term premium and cross-market duration positioning rather than pure directional rates calls.",
@@ -11540,6 +11580,56 @@
       "tier": "quant",
       "title": "Blackstone on hedge funds: Why multi-strats are back",
       "url": "https://mcdn.podbean.com/mf/web/vpmu3uxsvh4v6ft6/JPM_Making_Sense_Navigating_the_Hedge_Fund_Frontier_EP_2_FINAL8j538.mp3"
+    },
+    "marketmatters.podbean.com/07c0f203-05e5-3c2f-94c9-8cf17d25940b": {
+      "feed_name": "Making Sense (J.P. Morgan)",
+      "implications": "Expect continued heavy IG supply from AI issuers to keep new-issue concessions and spreads under pressure. Loan-market stress, especially in software, favours selectivity in leveraged finance and CLO exposure. Hybrid CLO pricing and 2027-28 software maturities are structured credit points to track.",
+      "key_claims": [
+        "JPM expects about $450bn of hyperscaler parent-level issuance in 2027, with a similar amount in data centre/GPU-related financing (Delake)",
+        "About $2tn of global leveraged loans, with about $500bn maturing in three years and software roughly 30% of that (Pollock)",
+        "2027 software loans trade wide of 1000bp; about half of 2028s do too (Pollock)",
+        "Software share of private credit origination fell from 20%+ to 5-8%, and prices 50bp+ wider (Pollock)",
+        "Defaults expected to exit the year near 2.5%, with loans rising more than bonds (Pollock)",
+        "Hybrid CLOs now priced pro rata between private and BSL AAA levels, e.g. 40% private (Pollock)"
+      ],
+      "kind": "podcast",
+      "one_liner": "A JPMorgan credit trading/research discussion of 2027 credit outlook covering AI-related issuance supply, software leveraged loan stress, private credit, CLO hybrids and default expectations, directly relevant to credit and structured credit.",
+      "published": "2026-12-18T14:25:17+00:00",
+      "recap": "Steve Delake (JPMorgan fundamental research) and Jake Pollock (head of North American credit trading and global credit financing) review credit markets heading into 2027, recorded the day of the December FOMC. Pollock says positioning carries scar tissue from this year's volatility: the Iran conflict in March, and a sharp October-November episode with high yield dispersion and hyperscaler IG spreads widening. IG and HY spreads are now wider than at the March peak. Market functioning stayed orderly. Volumes, CDS and index market-making, portfolio trading and electronic trading are up, with e-trading near half of IG volume. Primary markets stayed open.\n\nOn yields versus spreads, investors are more focused on spread because of siloed mandates. Heavy supply lets buyers wait for the next deal, which pushes spreads wider. For 2027 JPM expects about $450bn of hyperscaler parent-level issuance, with a similar amount in data centre and GPU-related financing. Pollock sees capex growth flattening, tighter documents, differentiation between offtakers, and more equity in the mix (Amazon, and a CoreWeave deal with warrants). Hyperscalers are high quality, while monoline neoclouds are more exposed to a capex slowdown.\n\nOn private credit and software, roughly 20% of public software trades at distressed levels. Of about $2tn of leveraged loans, around $500bn matures within three years, and software is roughly 30% of that. 2027 software maturities trade wide of 1000bp, and about half of the 2028s do too. Software's share of private origination has fallen from above 20% to 5-8%, and software paper prices 50bp+ wider. Defaults are expected to exit the year near 2.5%, with a small rise in bonds and a larger rise in loans. CLO managers face scarce loan supply and weak arbitrage. Hybrid BSL/private CLOs are now priced pro rata on the AAA tranche rather than as fully private.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "IG",
+        "high yield",
+        "AI capex",
+        "hyperscalers",
+        "private credit",
+        "leveraged loans",
+        "CLO",
+        "defaults",
+        "software"
+      ],
+      "terms": [
+        "BSL -- broadly syndicated loan",
+        "BDC -- business development company",
+        "CLO -- collateralized loan obligation",
+        "Neocloud -- specialised AI compute/GPU cloud provider, typically monoline and capital-intensive",
+        "Offtaker -- the customer contractually committing to buy capacity or output",
+        "Hyperscaler -- very large cloud providers such as Amazon, Microsoft, Google",
+        "CDS -- credit default swap",
+        "Liability management -- issuer actions restructuring existing debt outside formal bankruptcy"
+      ],
+      "tier": "quant",
+      "title": "Credit markets in 2027: AI, software and defaults in a high-for-long world",
+      "url": "https://mcdn.podbean.com/mf/web/2zk584anpw7seged/1226_Making_Sense_Credit_Markets_Outlook_Podcast_FINAL7ddqq.mp3",
+      "watch": [
+        "Hyperscaler and neocloud issuance cadence and new-issue concessions in 2027",
+        "Software loan restructurings and the 2027-28 maturity wall",
+        "Loan default rates versus bonds",
+        "Hybrid BSL/private CLO issuance and AAA pricing",
+        "CLO loan supply and arbitrage"
+      ]
     },
     "marketmatters.podbean.com/15e8e7b4-cac1-310d-ac54-befcf10909e3": {
       "feed_name": "Making Sense (J.P. Morgan)",
