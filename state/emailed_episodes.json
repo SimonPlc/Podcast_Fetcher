@@ -5594,6 +5594,43 @@
         "Fed communications on inflation and the next policy meeting"
       ]
     },
+    "6b242fba0651d777db4ee7ee": {
+      "feed_name": "Unhedged",
+      "implications": "Background, not actionable. The one piece of relevance is the Fed supervision warning on opaque, circular AI financing, which is a theme to keep in mind for private credit and structured-credit exposure. The hawkish-Fed and no-Fed-put framing is also relevant to front-end rate-cut pricing.",
+      "key_claims": [
+        "US stocks are down about 10% from their peak and tech is down nearly 20% (hosts).",
+        "Fed supervision chief Michelle Bowman warned that AI build-out financing relies on off-balance-sheet liabilities, circular deals and complex structures.",
+        "Armstrong says that in 2001, 2007, 2018 and 2022 the sell-offs began while unemployment, GDP and S&P 500 earnings looked fine.",
+        "The Bank of England held rates despite expectations of a quarter-point hike, but said it could raise next time.",
+        "Armstrong argues Fed chair Kevin Warsh is ideologically against a Fed put and that inflation is too high to cut into a market crisis."
+      ],
+      "kind": "podcast",
+      "one_liner": "General markets chat on the autumn 2026 equity correction, AI-financing worries and Fed/BoE policy; only tangentially relevant to rates and credit, with no plumbing content.",
+      "published": "2026-12-17T21:00:00+00:00",
+      "recap": "Katie Martin and Robert Armstrong discuss the equity correction of autumn 2026. US stocks are down about 10% from their peak, tech is near a bear market at roughly 20% down, and Nvidia has roughly halved. The last couple of days have brought a risk-on rally led by tech, with bonds selling off. Armstrong still says the correction may not be over.\n\nThe hosts raise two worries. The first is cyber risk. A Chinese researcher claims to have used a new OpenAI model to find an attack on encryption algorithms. Bank stocks have sold off indiscriminately, which they read as the market not separating banks with strong cyber defences from weak ones. They also float the possibility that the cyber scare is a Y2K-style non-event. They compare the situation to autumn 2001, when a shock hit in the middle of a tech correction.\n\nThe second worry is a speech by Fed supervision chief Michelle Bowman. She warned about AI build-out financing: off-balance-sheet liabilities, circular financing deals and complex structures that obscure who bears the risk. Armstrong accepts the echoes of 2007-08 but says AI capex, in the single-digit trillions, is far smaller than the US housing market.\n\nArmstrong notes that sell-offs in 2001, 2007, 2018 and 2022 began while growth, unemployment and earnings looked fine. On why markets have steadied, he cites the Bank of England holding rates when a hike was widely expected, and easing oil prices. He argues that the Fed under Kevin Warsh is unlikely to offer a put because Warsh is ideologically opposed to one and inflation is too high. The episode ends with light Long/Short segments.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "equities",
+        "AI financing",
+        "Fed",
+        "Bank of England",
+        "Warsh",
+        "cyber risk",
+        "correction"
+      ],
+      "terms": [
+        "Fed put -- the market belief that the central bank will cut rates or otherwise support markets when asset prices fall sharply"
+      ],
+      "tier": "credit",
+      "title": "Do dead robots bounce?",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b242fba0651d777db4ee7ee/media.mp3",
+      "watch": [
+        "Next US inflation readings, given the suggestion that the Fed may need only one or two more hikes",
+        "Further regulator commentary on off-balance-sheet and circular AI financing",
+        "Bank of England's next meeting, where a hike remains possible"
+      ]
+    },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a legal-industry structural story with no money-market, rates, or credit market relevance for the reader's book.",
@@ -6625,6 +6662,53 @@
       "tier": "broad",
       "title": "#419 Chris Whalen: Mortgage Funeral, No Bond Rally & the Deficit Washington Won\u2019t Talk About",
       "url": "https://traffic.megaphone.fm/APO6384737840.mp3"
+    },
+    "82db5db4-44d5-4921-bc74-b5230124cbe7": {
+      "feed_name": "The Credit Edge",
+      "implications": "Expect heavy IG and chip-financing supply, with spreads likely to be dispersed by issuer rather than moving with the index. The Fed hike pricing of two to three hikes is the main rates risk. There is little direct repo or funding content, so this is mostly background for credit positioning.",
+      "key_claims": [
+        "Shah: US IG issuance is about $2.25 trillion this year, and Morgan Stanley research forecasts another 8 to 10% rise in 2027.",
+        "Morgan Stanley research forecasts north of $400 billion of hyperscaler issuance next year.",
+        "Shah: AI-driven issuance is likely above 15% of all credit issuance, public and private.",
+        "Shah: $140 to $150 billion of chip financings have been announced and syndicated recently, mostly five-year amortizing structures.",
+        "Shah: markets are pricing two to three Fed hikes next year, and he flags the Fed and AI capex as his top risks.",
+        "Shah: 2027 may be near the peak of external AI funding, with Morgan Stanley research forecasting some abatement in issuance in 2028.",
+        "Shah: about 80% of a sponsor portfolio company's debt is floating rate, and the 10-year Treasury yield is about 5%."
+      ],
+      "kind": "podcast",
+      "one_liner": "Morgan Stanley's DCM head gives a useful read on 2027 credit supply (record IG, AI financing, LBO revival) and flags Fed hikes as a key risk, but there's no money-market or repo content.",
+      "published": "2026-12-17T21:00:00+00:00",
+      "recap": "Anish Shah, Morgan Stanley's global head of debt capital markets, talks to Bloomberg's Credit Edge hosts about the state of primary credit markets. He splits the business into flow (refinancing and repricing), events (M&A and LBOs) and a new third bucket, AI financing. Opportunistic refinancing has been quiet because rates are the highest in 15 to 20 years. Corporate M&A has been very active, with record bridge loans, mostly in investment grade. Sponsor LBOs have underwhelmed, partly because software, about a third of LBO volume, has been shut. He expects a pickup in 2027, helped by roughly $1 trillion of private equity dry powder and about $130 billion of backlog that cleared after Labor Day.\n\nOn AI, he says hyperscalers are now more predictable issuers: they pre-announce timing and size, diversify across currencies, and have funded part of the build with equity to protect ratings. He expects hyperscaler issuance above $400 billion next year, and US IG supply of about $2.25 trillion this year, up another 8 to 10% in 2027, which would be another record. AI could account for over 15% of all credit issuance. Chip financings of $140 to $150 billion have been absorbed well, with short, roughly five-year, amortizing structures, while data centers get longer tenors. Rating agency turnaround is now a bottleneck, and some IG-rated structures trade like high yield. He expects a return to the dollar market in 2027, since foreign markets regenerate capacity more slowly. He also sees heavy hybrid issuance, especially from utilities. He thinks 2027 may be near peak external funding, with cash flow easing supply in 2028. Triple-C stress is limited, and about 80% of sponsor debt is floating rate. The risks he names are AI capex and the Fed, with markets pricing two to three hikes.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "IG credit",
+        "AI financing",
+        "leveraged finance",
+        "DCM",
+        "Fed",
+        "private credit",
+        "hybrids",
+        "LBO"
+      ],
+      "terms": [
+        "DCM -- debt capital markets, the bank function that underwrites and syndicates bonds and loans",
+        "LBO -- leveraged buyout, an acquisition financed largely with debt",
+        "Hybrid -- junior subordinated debt that gets partial equity credit from rating agencies",
+        "Bridge loan -- short-term loan that backs an acquisition until permanent financing is raised",
+        "Dry powder -- committed but undeployed capital held by private equity funds",
+        "Convertible bond -- debt that can be converted into equity"
+      ],
+      "tier": "credit",
+      "title": "AI Bond Boom May Hit a Peak in 2027, Morgan Stanley\u2019s Shah Says",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/82db5db4-44d5-4921-bc74-b5230124cbe7/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+      "watch": [
+        "Hyperscaler and chip-financing issuance pace in early 2027",
+        "Fed hike pricing of two to three hikes",
+        "High-yield data center deal pipeline and secondary performance",
+        "Return of hyperscaler issuance to the USD market",
+        "LBO and take-private pipeline, including software"
+      ]
     },
     "8354e0ec-c86f-4277-92fa-f97dd89cd92e": {
       "feed_name": "Cloud 9fin",

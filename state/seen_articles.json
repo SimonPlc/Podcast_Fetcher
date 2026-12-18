@@ -240,8 +240,14 @@
     "a5195facef08570ea462edec1ec0a6b53e80533aa5fd5d1069bbf74ea631a356": {
       "feed_name": "NY Fed Liberty Street Economics"
     },
+    "a6ae017efa1bdf1441e27ea89246bf843a9b2f9c2c126c212fe9352d77600604": {
+      "feed_name": "Bank Policy Institute"
+    },
     "a8a7ea2dd73e320b9a66c14daee05146eebc6877d8389886dc281df377ac9802": {
       "feed_name": "Bank Policy Institute"
+    },
+    "af06a3bd1bd75e298ca0aa1100afad22bb1a0871d0335a9a8be3e81a5e06b8fb": {
+      "feed_name": "NY Fed Liberty Street Economics"
     },
     "b4f67b6883ead27d731e7a7ba1e0569715536c5befbb313776f9274816520c7e": {
       "feed_name": "Net Interest"
@@ -302,6 +308,9 @@
     },
     "dce313ce692ee74c98d0dc83374d0b34050227ce3bfe6da438bd1ddc114e172d": {
       "feed_name": "BoE Bank Underground"
+    },
+    "dd07a8e3a1b8a486bb6e393ca335ee421880c0c9b30df91092ad816bc2bc4907": {
+      "feed_name": "Bank Policy Institute"
     },
     "e34b51f533455a52344385f0d4f8b4573d78654a35bc29195411c9c0f1b034f4": {
       "feed_name": "Fed FEDS Notes"
