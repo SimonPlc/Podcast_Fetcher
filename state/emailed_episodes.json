@@ -10814,6 +10814,44 @@
         "Vistra/Constellation leverage trajectory toward stated 2x net debt/EBITDA targets"
       ]
     },
+    "e92f95f4-6466-407a-a717-92935361ed85": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "Background, not actionable for repo or credit positioning. The only macro takeaways are the Q3 bond sell-off, the long-dollar trend and Fed-hike pricing, and these are second-hand colour from a trend-follower's view.",
+      "key_claims": [
+        "Niels: the main CTA indices are up about 10.6-12.5% for 2026 through mid-December, versus MSCI World up about 2.7% and world government bonds down about 2.18%.",
+        "Harry: 2026 trends were long energies after the Iran War, a historic Q3 bond sell-off, and a long US dollar breakout in Q4.",
+        "Harry (Winton paper): faster trend speeds and shorter horizons give more convexity, and adding non-trend models dilutes it.",
+        "Harry (Man paper): cross-sectional equity-basket trend has about 0.2-0.3 correlation to stock index trend, versus about 0.8 for directional basket trend.",
+        "Harry (Quantica paper): capping equity longs gives up disproportionate upside for the extra defensiveness."
+      ],
+      "kind": "podcast",
+      "one_liner": "A CTA/trend-following podcast on convexity, position sizing and trend as a bond replacement. It has almost no repo, funding or credit content, so it only gives some macro colour on bonds and the dollar.",
+      "published": "2026-12-19T05:00:00+00:00",
+      "recap": "This is the year-end Systematic Investors episode, with Niels Kastrup-Larsen and Harry Mohr of Man Group. Harry says 2026 had three defining trend-following themes. The first was long energies after the Iran War broke out in Q1. The second was a historic bond sell-off in Q3, after trend-following's short-bond payoff had faded earlier in the year. The third was a long US dollar breakout in Q4, even as markets price Fed hikes. Harry suggests bonds have held up reasonably because markets credit central banks with fighting inflation. Niels reports that the main CTA indices are up roughly 10-12.5% for the year. Over the same period world equities are up about 2.7% and world government bonds are down about 2.2%. He also notes world government bonds have returned roughly nothing over 13-14 years. Both hosts say this makes a pitch for trend as a bond replacement and diversifier easier.\n\nThey answer listener questions on position sizing. Harry favours continuous volatility-targeted rebalancing as NAV changes, rather than periodic adjustment. Position sizing starts from 1/N, adjusted for volatility, correlation and liquidity. Niels says positions are built as more sub-signals agree.\n\nThe main topics are three research pieces. First, Winton's paper on convexity: faster trend speeds and shorter horizons give more convexity, and adding non-trend models dilutes it. Second, Quantica's 2024 paper on capped equity momentum, which argues that capping equity longs gives up disproportionate upside for the extra defensiveness. Third, a Man paper on cross-sectional trend in cash-equity baskets and factors, which has about 0.2-0.3 correlation to standard trend, against about 0.8 for directional baskets. They also discuss the value of a diversifier being liquid enough to rebalance.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "trend following",
+        "CTA",
+        "managed futures",
+        "convexity",
+        "bonds",
+        "macro"
+      ],
+      "terms": [
+        "CTA -- Commodity Trading Advisor, a managed-futures manager, often trend-following",
+        "Convexity (in trend following) -- a payoff that accelerates in the tails, e.g. performance improving as equities fall further",
+        "Volatility targeting -- scaling position sizes so portfolio risk stays at a fixed volatility level",
+        "Cross-sectional momentum -- going long the strongest and short the weakest assets relative to each other, giving a market-neutral position"
+      ],
+      "tier": "quant",
+      "title": "SI431: The Hedge You Can't Afford to Abandon ft. Harry Moore",
+      "url": "https://episodes.captivate.fm/episode/e92f95f4-6466-407a-a717-92935361ed85.mp3",
+      "watch": [
+        "Whether the long-USD trend and Fed-hike pricing persist into 2027",
+        "Further bond-market moves that would shift CTA rates positioning"
+      ]
+    },
     "eac96156-c193-11f1-981c-4b26d5758027": {
       "feed_name": "Monetary Matters",
       "kind": "podcast",
