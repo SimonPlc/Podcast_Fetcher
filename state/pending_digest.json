@@ -41,6 +41,52 @@
         "Pricing of the SOFR left tail and 2027 cuts"
       ]
     },
+    "5fc79768-50ef-45d5-ac9c-ce2ede953dfd": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "A flat curve with Fed hikes and renewed Fed securities purchases points to year-end funding pressure and a larger reserve base. That matters for repo and front-end spreads around the turn and in January. The credit warning centres on NDFI and private-credit exposure, consumer credit, and refinancing of CRE and multifamily debt. Treat it as one commentator's view rather than a catalyst.",
+      "key_claims": [
+        "Whalen expects at least one more Fed hike early in 2027 and possibly one or two more by year-end, leading to a flat curve.",
+        "He says the 10-year is unlikely to rise much above about 5% because demand for the yield is strong, and T-bills are heading toward 4%.",
+        "The Fed has started buying securities again, which Whalen reads as liquidity support into year-end and a sign of discomfort with current reserve levels.",
+        "He is short or neutral on banks, citing NDFI exposure, loans recharacterized as C&I, and consumer affordability stress.",
+        "PennyMac Mortgage Trust trades at roughly half of book value, and PennyMac Financial at about 0.7x book, which he reads as a market warning.",
+        "He describes CRE as K-shaped, with trophy offices strong and B, C and D assets at deep discounts."
+      ],
+      "kind": "podcast",
+      "one_liner": "Whalen's 2027 outlook flags a flat curve, further Fed hikes, a Fed balance-sheet pivot back to securities purchases for year-end liquidity, and credit and non-bank stress, which is directly relevant to funding and credit books.",
+      "published": "2026-12-19T11:00:00+00:00",
+      "recap": "Chris Whalen gives his 2027 outlook. His view is that credit is still the top risk. Corporate defaults will keep arriving, and AI-linked tech and equity valuations are overhyped. He expects earnings to be quieter, and expects Wall Street's out-year estimates (2028 and 2029) to be walked back.\n\nOn rates, he thinks the bond market has already repriced toward a pre-COVID shape. He doesn't expect the 10-year to rise much once it is above about 5%, because demand for that yield is strong. T-bills are heading toward 4% as the Fed hikes. He expects at least one more hike early in the year and possibly one or two more by the end of 2027. That would leave a flat curve and a Fed with no ammunition. He doubts the Fed has the stomach to push the economy into recession to reach 2% inflation, and he sees rising recession risk and a risk of a surprise break.\n\nOn the balance sheet, the Fed has begun buying securities again after letting it run off over the summer, with mortgage-backed securities rolling off and being replaced by bills. Whalen reads this as a liquidity signal, mostly for year-end, when large banks close their books and smaller dealers and banks can't borrow. He notes that Warsh favours a smaller balance sheet with banks holding bills for liquidity instead of reserves, and that the reserve-level debate is ongoing. He compares it to the end-2018 pivot.\n\nOn banks, he calls them dead money and advises being short or neutral. Large-cap managers are not adding to the sector. Loan growth is concentrated in non-depository financial institutions (private equity and private credit), and loans to them are being recharacterized as C&I. Citi is outsourcing loan underwriting to Blackstone and Apollo. He is short consumer lenders. CRE is K-shaped: trophy offices do well while B, C and D assets trade at deep discounts. He also covers mortgage REITs: Annaly is more diversified, and PennyMac is trading at about half of book value.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "repo",
+        "reserves",
+        "yield curve",
+        "credit",
+        "banks",
+        "mortgage REITs",
+        "NDFI",
+        "CRE"
+      ],
+      "terms": [
+        "NDFI -- non-depository financial institution, such as a private equity or private credit fund that borrows from banks",
+        "REIT -- real estate investment trust; mortgage REITs hold mortgage assets and are leveraged to interest rates and spreads",
+        "FOMC -- Federal Open Market Committee, the Fed's rate-setting body",
+        "SOMA -- System Open Market Account, the Fed's securities portfolio (spoken as the 'open market account')",
+        "C&I -- commercial and industrial loans"
+      ],
+      "tier": "broad",
+      "title": "#447 Chris Whalen: Are We Short Enough on Banks? Credit Cracks, K-Shaped Real Estate & the 2027 Outlook",
+      "url": "https://traffic.megaphone.fm/APO8875128981.mp3",
+      "watch": [
+        "Whether the Fed keeps buying securities into January, and how repo and year-end funding behave",
+        "Fed rate path: another hike early in 2027 and the resulting curve shape",
+        "Fed release of third-quarter bank data, including NDFI exposure",
+        "Mortgage REIT and non-bank lender price-to-book discounts, such as PennyMac",
+        "Corporate default flow and refinancing stress in CRE and multifamily"
+      ]
+    },
     "82db5db4-44d5-4921-bc74-b5230124cbe7": {
       "feed_name": "The Credit Edge",
       "implications": "Expect heavy IG and chip-financing supply, with spreads likely to be dispersed by issuer rather than moving with the index. The Fed hike pricing of two to three hikes is the main rates risk. There is little direct repo or funding content, so this is mostly background for credit positioning.",
