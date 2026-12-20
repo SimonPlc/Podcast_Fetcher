@@ -3399,6 +3399,54 @@
       "url": "https://episodes.captivate.fm/episode/55675f73-8d68-49cf-b1f6-22dc52dbf2f6.mp3",
       "watch": []
     },
+    "55d45c18-3108-4066-bf36-8caccf14624b": {
+      "feed_name": "Eurodollar University",
+      "implications": "Mostly background colour on credit-cycle risk. The forbearance and PIK point is a useful reminder that private credit default data lag real stress, which matters for any lending against BDC or private credit paper. There is nothing on repo, funding or front-end plumbing, and the macro view is one-sided and promotional.",
+      "key_claims": [
+        "KBRA: 6.6% of lower middle market borrowers were in default or close to default in November, versus 5.8% in October and 4.8% in Q2",
+        "More than half of newly added distressed names had already signed forbearance agreements",
+        "Small borrowers default at about 4x the rate of larger ones and make up under 25% of names but 38% of distress",
+        "November payrolls were -6k, with September cut from 60k to 3k and October from 165k to 144k (a 78k combined downward revision)",
+        "Bloomberg: about $270bn of software and services leveraged loans, private credit and junk bonds mature by 2030, over $100bn by end-2028",
+        "44% of listed application software firms with relevant data have interest coverage below 1"
+      ],
+      "kind": "podcast",
+      "one_liner": "A macro-bear monologue citing rising lower-middle-market private credit distress and a software debt maturity wall, but it's thin on plumbing or rates mechanics and partly a webinar promo.",
+      "published": "2026-12-20T07:05:28+00:00",
+      "recap": "The host argues that the apparent economic resilience after the spring energy shock was an artificial high from pulled-forward activity, and that payback is now arriving. The lead datapoint is KBRA's lower middle market private credit measure (borrowers with roughly $25m or less of earnings and no more than $100m of debt). 6.6% were in default or close to default in November, up from 5.8% in October and 4.8% in Q2. More than half of the newly added names had already defaulted and signed forbearance agreements, so the stress was building quietly through waived covenants, PIK interest and amendments. Small borrowers default at about four times the rate of larger ones and are under a quarter of the names but 38% of the distressed ones. He says private marks rest on assumptions, and he points to depressed BDC share prices as the market's verdict on those marks.\n\nMacro data are said to confirm the turn. S&P PMIs, led by services, have given back their gains. The ADP weekly series has fallen back toward zero. November payrolls fell by 6,000, with September revised from +60k to +3k and October from +165k to +144k, a combined cut of 78k. He also notes that the Treasury curve briefly inverted, with 2s5s around 1bp and 2s10s around 18-20bp, and he warns that falling inflation alongside weak labor data is bad disinflation, not a soft landing. The last section covers software. Bloomberg reports about $270bn of leveraged loans, private credit and high-yield bonds tied to software and services mature by 2030, with over $100bn by end-2028. He cites 44% of listed application software firms with interest coverage below one. He links all this to AI capex funding and promotes a webinar.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "private credit",
+        "credit cycle",
+        "default rates",
+        "BDC",
+        "software debt",
+        "yield curve",
+        "leveraged loans",
+        "labor market"
+      ],
+      "terms": [
+        "KBRA -- Kroll Bond Rating Agency, a credit rating agency that publishes private credit default and distress data",
+        "PIK -- payment-in-kind interest, where interest accrues to the principal instead of being paid in cash",
+        "BDC -- business development company, a listed vehicle that lends to middle-market companies",
+        "Forbearance -- a lender's agreement to hold off enforcing remedies on a defaulted loan",
+        "Non-accrual -- a loan on which the lender no longer recognizes interest income because payment is doubtful",
+        "Interest coverage -- earnings divided by interest expense, where a ratio below 1 means earnings do not cover interest",
+        "PMI -- purchasing managers' index, a survey-based activity gauge",
+        "TIPS -- Treasury Inflation-Protected Securities, whose yields and breakevens indicate real rates and inflation expectations"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: Corporate Defaults Just EXPLODED\u2026",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/a158cf81/0fa78138.mp3",
+      "watch": [
+        "Further KBRA distress readings and the pace of forbearance moving into formal restructuring",
+        "BDC share prices versus NAV, and non-accrual and PIK trends",
+        "Software and services refinancing as the 2028 maturities get priced in 2027",
+        "Curve shape (2s10s, 2s5s) and whether inversion persists",
+        "Payroll revisions and weekly ADP data"
+      ]
+    },
     "560d2bd4-d4f6-44da-bef5-278c8824a999": {
       "feed_name": "Eurodollar University",
       "implications": "For a repo/financing desk, the key signal is credit, not equities: Oracle and hyperscaler CDS widening, private-credit NAV gating, and CoreWeave-style circular financing are early stress indicators worth tracking alongside CLO/CDO-adjacent structures reappearing in AI infrastructure funding; a yen-funded carry unwind would be the more likely near-term catalyst for a broader repo/collateral squeeze than an equity-market crash per se.",
