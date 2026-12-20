@@ -9019,6 +9019,46 @@
       "url": "https://traffic.libsyn.com/secure/macromusings/MM-572-Lowe-Harden-Harikumar-Podcast.mp3?dest-id=865793",
       "watch": []
     },
+    "b3b7105a-fc8f-11f1-b32a-c3ef17660468": {
+      "feed_name": "Monetary Matters",
+      "implications": "Background, not directly actionable. The useful parts are the idea that the Fed funds minus 2y spread marks policy error and the link between AI capex funding and credit spreads. Nothing here is specific on repo or funding markets.",
+      "key_claims": [
+        "Delphi's regime model turned risk-off in November, driven by falling G3 liquidity (Scott Freeman).",
+        "Base case is a 2018-style cycle: one more hike possible in January, then credit markets force the Fed to pause or cut (Freeman).",
+        "Inflation has risen only from about 2.7% to 3.5%, far less than the 2022 move (Freeman).",
+        "The Fed funds minus 2-year yield spread bottomed near 84bp in early December and is now about 53bp. Delphi wants it back at zero as a bottom signal.",
+        "They favour long-duration bonds cyclically, but not nominal bonds structurally, expecting negative real rates and a Fed-Treasury accord (Will Clemente).",
+        "About 13% of Bitcoin supply is in vulnerable addresses (Ceteris)."
+      ],
+      "kind": "podcast",
+      "one_liner": "Mostly a crypto and risk-asset macro discussion; the liquidity and Fed-policy-error framing touches rates, but the content is thin on money-market plumbing and credit detail.",
+      "published": "2026-12-20T16:09:00+00:00",
+      "recap": "Delphi Digital's strategists (Scott Freeman, Will Clemente and Ceteris) lay out a 2027 outlook. Scott says their leading-indicator regime model flipped to risk-off in November. It is driven by a slow drain in G3 liquidity, meaning central bank balance sheets and commercial bank loans. He frames this through a 'hierarchy of money': in stress, people rush up the pyramid from loans and securities into reserves and deposits, which turns ordinary absorption into forced deleveraging. He also points to tightening in the price of liquidity. Their policy indicator says the Fed should be hiking, and the market is pricing a hike in January. Their base case is a 2018-style cycle, not 2022. Inflation has moved only from about 2.7% to 3.5%, a fraction of the 2022 shock. They expect credit markets, especially high yield, to force the Fed to pause or cut. The speakers tie credit stress to the supply of AI financing: hyperscaler and neocloud borrowing, SoftBank bonds due November trading below par, and margin pressure at frontier labs. They like long-end duration as growth slows. Structurally, they expect negative real rates, a Fed-Treasury accord and unanchored inflation, so they favour real assets and Latin American equities. Their signal for adding risk is the spread between the Fed funds rate and the two-year yield closing back to zero. The second half is a long discussion of Bitcoin's quantum and AI cryptography risk. About 13% of supply sits in exposed old addresses. The debate is whether to freeze those coins, and it could end in a fork. Positioning is washed out.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "liquidity",
+        "macro regime",
+        "credit spreads",
+        "Bitcoin",
+        "AI capex"
+      ],
+      "terms": [
+        "LEI -- leading economic indicator",
+        "HY -- high yield credit",
+        "IV -- implied volatility"
+      ],
+      "tier": "plumbing",
+      "title": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
+      "url": "https://traffic.megaphone.fm/EWWMN9907537899.mp3",
+      "watch": [
+        "Fed funds minus 2-year yield spread (cited at about 53bp, from a cycle low of about 84bp) moving back toward zero",
+        "US high yield spreads versus the 2018 hiking-cycle analog",
+        "Whether a January Fed hike is priced and delivered",
+        "AI-linked issuance and SoftBank bond pricing as a credit stress gauge"
+      ]
+    },
     "b614da06-213b-4d27-ae05-b4c101309140": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- the content concerns AI safety, regulation, and one large asset manager's internal AI build-out rather than funding markets, rates, or credit; the only oblique relevance is the reminder that systematic/AI-driven flows are becoming a larger share of market participants over time.",
