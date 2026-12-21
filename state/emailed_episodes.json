@@ -646,6 +646,33 @@
       "url": "https://episodes.captivate.fm/episode/153a3635-56fb-44e4-a989-da1b2d2822ab.mp3",
       "watch": []
     },
+    "15fec185-7b02-4d40-8df1-b524013b0c88": {
+      "feed_name": "Odd Lots",
+      "implications": "Background, not actionable. The only loosely relevant thread is the European fiscal and defense-spending debate, but there is no concrete rates, funding or credit content here.",
+      "key_claims": [
+        "Tooze: not one reallocation of steel in the German war economy was made without Hitler's approval.",
+        "Tooze: US GDP fell by about a third over three to four years after 1929, a deflationary shock he says is not comparable to today.",
+        "Tooze: if German and French defense plans are realized over the next five years, the gap between German and French military spending would be the largest in modern history.",
+        "Tooze: converting car factories to weapons production is largely 'comfort blanket' talk; he would rather see VW sold to the Chinese."
+      ],
+      "kind": "podcast",
+      "one_liner": "A live Odd Lots conversation with historian Adam Tooze on the 20th anniversary of 'Wages of Destruction' (Nazi war economy, AI in historical research, German/European defense spending) has no money-market, rates or credit content.",
+      "published": "2026-12-21T09:00:00+00:00",
+      "recap": "This is a special live Odd Lots episode recorded in New York, marking the 20th anniversary of Adam Tooze's book Wages of Destruction on the Nazi economy. Tooze discusses how the book was received, noting its odd cult following among fathers and grandfathers, and how his West German upbringing shaped an approach that links economic, military and Holocaust history. He explains the title's origin, which came from a suggestion by a Cambridge colleague, and its echo of a guns-versus-butter trade-off. He describes the book's central thesis: Nazi leadership was acutely aware of American economic dominance, a view he supports with archival finds such as German armaments officials trying to benchmark purchasing-power-adjusted GDP, and steel allocation decisions that all required Hitler's personal sign-off.\n\nThe hosts then press him on modern parallels. Tooze rejects loose analogies to the 1930s, arguing that the interwar period was defined by total war, real revolution and extreme economic shocks such as hyperinflation and a deflationary collapse that cut US GDP by about a third, none of which exist today. He prefers genealogical history over analogy. He talks at length about using AI in teaching and research, praising its speed and multilingual archive reading while worrying about its effect on mathematics and calling the current leveraged, privately driven AI race a dangerous analogue to a competitive hydrogen-bomb era. Finally, he calls the idea of converting German car plants to arms production largely a placebo, and argues that European debt rules act like a salary cap. He warns that German and French defense plans will open an unprecedented military spending gap between the two.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "economic history",
+        "defense spending",
+        "Europe fiscal",
+        "AI"
+      ],
+      "terms": [],
+      "tier": "plumbing",
+      "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/15fec185-7b02-4d40-8df1-b524013b0c88/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": []
+    },
     "1663826c-c3ef-11f1-bb9f-93cc6b9e7474": {
       "feed_name": "The Macro Trading Floor",
       "kind": "podcast",
@@ -6049,6 +6076,42 @@
         "Delinquency and default data in consumer and middle-market credit",
         "Further Nvidia moves on conditioning or pulling back from financing arrangements"
       ]
+    },
+    "713f8e4a-dbc8-42a1-bd45-c802e61b889b": {
+      "feed_name": "Macro Musings",
+      "implications": "Background, not actionable. It is a conceptual reminder that rate transmission through household spending is weaker and more dependent on mortgage structure and fiscal financing than textbook models imply, which is mildly relevant to how you think about the effect of front-end rates on the economy.",
+      "key_claims": [
+        "Kaplan: average household MPC out of small payments is roughly 20 to 25 percent, and the distribution is near bimodal, with some households near zero and others above 50 percent.",
+        "Kaplan: a third to 40 percent of US households are hand-to-mouth (2025 Survey of Consumer Finances), most of them wealthy hand-to-mouth, which weakens the direct interest-rate channel.",
+        "Kaplan: how fiscal footprints from rate changes are financed can matter more for the effect of monetary policy than the rate change itself.",
+        "Kaplan: removing automatic stabilizers would not make output much more volatile (McKay and Reis), but households would be worse off because the support disappears."
+      ],
+      "kind": "podcast",
+      "one_liner": "Academic macro discussion of HANK models and why representative-agent/IS-LM views overstate central bank power; useful conceptual background on monetary transmission but nothing on plumbing, credit or markets.",
+      "published": "2026-12-21T10:00:00+00:00",
+      "recap": "David Beckworth interviews Greg Kaplan of the University of Chicago about his new book Macro and his work on heterogeneous agent New Keynesian (HANK) models. Kaplan contrasts two families of workhorse models. The old Keynesian IS-LM framework assumes a very high marginal propensity to consume (MPC), which implies large fiscal multipliers and ignores government budget constraints. The modern representative-agent New Keynesian model rests on the consumption Euler equation, which implies a very low MPC, makes Ricardian equivalence hold so that debt-financed stimulus does nothing, and gives interest rates a strong, direct grip on spending through intertemporal substitution. Micro data show neither is right: the average MPC out of small payments is roughly 20 to 25 percent, and it is highly heterogeneous, with one group near zero and another above 50 percent. A third to 40 percent of US households are hand-to-mouth, mostly wealthy hand-to-mouth, meaning they hold illiquid wealth such as housing and retirement accounts but spend all their liquid income. For them, interest rates work only indirectly, through labor-market income effects and mortgage payments, and fiscal transfers matter more. Kaplan draws several lessons. Central banks should be humble about their ability to steer real activity. Policy works largely through redistribution, which includes QE and stimulus payments financed by borrowing. Recessions are costly mainly because shocks are unequally felt, so the welfare gains come from relieving individual hardship rather than from aggregate stabilization, and automatic stabilizers are better seen as automatic support. HANK also makes the fiscal theory of the price level less theoretically controversial. It also shows that fiscal footprints, meaning the interest cost of rate changes and how it is financed, can matter more than the rate move itself. He closes on computation getting much easier with AI, and on how he teaches an integrated monetary-fiscal course.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "HANK",
+        "monetary policy",
+        "fiscal policy",
+        "macro models",
+        "MPC",
+        "fiscal theory"
+      ],
+      "terms": [
+        "HANK -- Heterogeneous Agent New Keynesian model, a New Keynesian macro model with households that differ in wealth, income and borrowing constraints",
+        "MPC -- marginal propensity to consume, the share of an extra dollar of income that a household spends",
+        "Euler equation -- the optimality condition equating the marginal value of spending today with the discounted marginal value of spending tomorrow",
+        "Ricardian equivalence -- the proposition that households treat debt-financed government spending as equivalent to future taxes, so the timing of taxes does not affect spending",
+        "Wealthy hand-to-mouth -- households with substantial illiquid wealth but little liquid wealth, who spend nearly all of their liquid income each period",
+        "Fiscal theory of the price level -- the theory that the price level is determined by the need to equate the real value of government debt with the present value of future primary surpluses"
+      ],
+      "tier": "plumbing",
+      "title": "Greg Kaplan on \"Macro: The Economic Models That Shape Our World\"",
+      "url": "https://traffic.libsyn.com/secure/macromusings/MM-574-GregKaplan-Podcast.mp3?dest-id=865793",
+      "watch": []
     },
     "72c0bc4d-2ecb-4a64-bded-492c3254119c": {
       "feed_name": "The Julia La Roche Show",
