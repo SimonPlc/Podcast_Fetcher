@@ -9856,6 +9856,53 @@
         "Private credit's return to software deals and BDC redemption trends"
       ]
     },
+    "cb202660-8562-410d-9844-27ba45449880": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "Supports a case for adding intermediate duration into a slowdown and for caution on multifamily and CMBS exposure, including bank lenders to apartments. It offers no funding or repo content and little data, so treat it as one investor's view rather than a catalyst.",
+      "key_claims": [
+        "Oakley: sell any rally in the first month or two of 2027; a slowdown is likely and recession possible but not assured",
+        "Oakley: a market correction would likely exceed 20%, and could reach 30-50% depending on the depth of selling and any recession",
+        "Oakley: apartments and CMBS are a major risk, and banks holding apartment loans face a wake-up call in 2027",
+        "Oakley: the Fed is hiking into a slowdown, which they call a policy error",
+        "Oxbow extended Treasuries into 3-, 5-, 7- and some 10-year (10-year bought around 4.90%; might add above 5%); Treasuries average about 60% across strategies",
+        "Oakley: the duration trade is temporary, as they expect inflation to return after the Fed eases",
+        "Oakley, citing a David Rosenberg chart: household equity exposure is around 73%, a record",
+        "Oakley: private equity will likely disappoint, and Wall Street is pushing to get it into 401(k)s",
+        "US national debt is nearing $41 trillion with deficits of about $2 trillion, per the discussion"
+      ],
+      "kind": "podcast",
+      "one_liner": "Mostly a defensive equity outlook, but it has relevant views on Treasury duration, Fed policy error and CRE/multifamily credit stress, all argued at a high level with little detail.",
+      "published": "2026-12-22T11:00:00+00:00",
+      "recap": "Ted Oakley of Oxbow Advisors argues that any early-2027 rally from oversold levels should be sold. Oakley expects a clear slowdown, with recession possible but not certain, citing softer manufacturing and wage growth, weak existing home sales, possibly weak auto sales, and AI earnings falling short of expectations. Oakley sees the biggest credit trouble in commercial mortgage-backed securities and apartments, expecting banks that have been extending and pretending on apartment loans to get a wake-up call in 2027.\n\nIn their view the Fed is making a policy error by raising rates into a slowdown, relying on backward-looking data. They would rather it target money supply. They expect slowing growth to bring disinflation and eventually easing, followed within a year or so by renewed inflation.\n\nOxbow has therefore extended Treasury maturities from mostly two years and under into three-, four-, five- and seven-year paper, plus some 10-year bought around 4.90%. Oakley might add above 5% and calls this a rented position. Treasuries average roughly 60% across strategies. The firm trimmed six energy holdings by about 20% each, sold oil service names, and cut gold and silver trades back to core holdings.\n\nOakley's main underappreciated risk is household overexposure to equities, especially among boomers. They also expect private equity to disappoint, see active management as clearly superior in fixed income, and warn that $2 trillion deficits are unlikely to be fixed without a crisis, such as a failure to attract bids for government bonds.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "Treasuries",
+        "Fed",
+        "CMBS",
+        "multifamily",
+        "private equity",
+        "equities",
+        "gold"
+      ],
+      "terms": [
+        "CMBS -- commercial mortgage-backed securities, bonds backed by pools of loans on commercial property",
+        "Extend and pretend -- lenders extending maturities or modifying troubled loans to defer recognising losses",
+        "Disinflation -- a slowing in the rate of inflation, as distinct from falling prices",
+        "Stepped-up basis -- US tax rule resetting an inherited asset's cost basis to its value at death"
+      ],
+      "tier": "broad",
+      "title": "Ted Oakley",
+      "url": "https://traffic.megaphone.fm/APO9561330673.mp3",
+      "watch": [
+        "10-year Treasury yield moving back above 5%, where Oakley might add",
+        "Fed rate path in 2027: further hikes versus a turn to easing as growth slows",
+        "Bank apartment loan extensions and multifamily/CMBS delinquencies in 2027",
+        "Signs of disinflation and slowing company activity",
+        "AI earnings shortfalls and pullback in AI-related financing"
+      ]
+    },
     "cb320557-3e95-4758-a395-588405337a43": {
       "feed_name": "Eurodollar University",
       "implications": "For a repo/financing desk this is mostly background on private-credit and structured-credit stress rather than a money-market catalyst, but the bank bridge-to-bond-market financing for the $22bn AI chip deal and insurer affiliated-loan cleanups are worth tracking as potential sources of primary IG issuance and collateral/counterparty risk; rising PIK usage and stressed maturity extensions are useful early-warning signals for CLO/leveraged-loan collateral quality.",
