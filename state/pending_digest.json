@@ -93,6 +93,49 @@
         "Signs of disinflation and slowing company activity",
         "AI earnings shortfalls and pullback in AI-related financing"
       ]
+    },
+    "omfif.podbean.com/bf2fc2eb-0fb5-372f-8780-25846d8eaab7": {
+      "feed_name": "Invested: The OMFIF Podcast",
+      "implications": "Background, not actionable for financing, credit or rates positioning. The transferable ideas are atomic PvP reducing FX settlement risk and tokenised deposits coexisting with wholesale central bank money; bear in mind the speaker's firm supplies CBDC technology.",
+      "key_claims": [
+        "Hartinger: developing economies received about $730 billion in remittances last year.",
+        "Hartinger, citing G20 monitoring: a $200 remittance to sub-Saharan Africa costs about 6.6% (more than $13), versus a UN target of 3%.",
+        "Hartinger: mBridge showed multi-jurisdictional wholesale CBDC PvP settlement is technically feasible; governance, participation, legal framework and dispute resolution are the harder problems.",
+        "Hartinger: a hub-and-spoke model avoids bilateral links (45 for 10 countries, more than 100 for 20), with the hub coordinating atomic PvP but not issuing currency.",
+        "Hartinger: banks, PSPs or specialist liquidity providers would supply multi-currency liquidity and compete on FX rates."
+      ],
+      "kind": "podcast",
+      "one_liner": "An explainer on cross-border payments and CBDC design in Africa that is useful for learning settlement, PvP and tokenised-money plumbing, but has no direct repo, rates or credit catalyst.",
+      "published": "2026-12-22T15:45:54+00:00",
+      "recap": "OMFIF's Mariam Khan interviews Roman Hartinger, a digital currency specialist at G+D, a technology provider involved in several CBDC projects. Hartinger argues that Africa's domestic successes, such as mobile money, now need to connect across borders. Payments remain costly: sending $200 to sub-Saharan Africa averages about 6.6% on G20 data, against a UN target of 3%. Fragmented infrastructure, FX conversion, multiple intermediaries, reliance on the dollar as a bridge currency and thin competition in small corridors drive the cost.\n\nHartinger outlines three BIS models: compatible domestic CBDCs sharing standards, domestic systems interlinked through a hub, and a shared multi-CBDC platform. mBridge showed that multi-currency wholesale payment-versus-payment settlement is feasible, but governance and legal questions proved harder than technology. Nexus links instant payment systems rather than CBDCs. Agor\u00e1 explores wholesale central bank money interacting with tokenised deposits.\n\nAfrican examples include a Ghana\u2013Singapore trade project combining Ghana's CBDC infrastructure with a Singapore dollar stablecoin, and a Rwanda proof of concept simulating remittances with Ghana. Hartinger favours one central bank money token serving wholesale and later retail uses, differentiated by access rules. For regional blocs, the preferred design is hub-and-spoke: countries keep control of their own systems, a hub coordinates atomic PvP, and banks or payment firms compete to supply FX liquidity. This avoids 45 bilateral links among ten countries. Over five years, Hartinger expects coexisting, interoperable forms of money rather than a single winner.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "payments",
+        "CBDC",
+        "settlement",
+        "tokenised money",
+        "FX",
+        "Africa",
+        "BIS projects"
+      ],
+      "terms": [
+        "CBDC -- central bank digital currency, a digital form of sovereign money that is a direct liability of the central bank",
+        "PvP -- payment versus payment, settlement in which one currency leg is final only if the other is too",
+        "BIS -- Bank for International Settlements",
+        "Wholesale CBDC -- CBDC restricted to banks and other financial institutions",
+        "Retail CBDC -- CBDC available to the general public and merchants",
+        "Tokenised deposits -- commercial bank deposits represented as tokens on a programmable ledger",
+        "PSP -- payment service provider"
+      ],
+      "tier": "macro",
+      "title": "Making money move across Africa",
+      "url": "https://mcdn.podbean.com/mf/web/afr3inurp7kquc8y/G_D_mixdown7f92o.mp3",
+      "watch": [
+        "East African Community cross-border payment system master plan, including its CBDC pillar",
+        "Ghana\u2013Rwanda cooperation following their fintech passport agreement",
+        "Further work on BIS-originated projects such as Agor\u00e1 and Nexus"
+      ]
     }
   }
 }

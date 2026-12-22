@@ -11304,6 +11304,41 @@
         "Pace of AI-related capex financing and any capital markets pushback"
       ]
     },
+    "ed59c278-fdb4-11f1-be66-ff0c4080fe4a": {
+      "feed_name": "Monetary Matters",
+      "implications": "Background, not actionable for financing, rates or credit; the episode discusses no debt issuance, funding conditions or credit spreads.",
+      "key_claims": [
+        "Rao: biotech has outperformed every other part of healthcare this year, after lagging in the post-COVID period.",
+        "Rao: some AI-enabled drug developers show bubble-like dynamics, with valuations potentially disconnected from economic fundamentals.",
+        "Rao: smaller and mid-cap single-product or easily commoditised technology companies are especially vulnerable to a reset in risk perception.",
+        "Rao: China's biotech ecosystem is a real competitive threat, and several global biopharma multinationals are likely to emerge from it.",
+        "Rao: AI might cut drug development from 10-12 years to roughly 8-9 over the next decade.",
+        "Rao: US healthcare spending is almost 20% of GDP, and affordability and coverage are likely to be priorities for the next Congress."
+      ],
+      "kind": "podcast",
+      "one_liner": "A healthcare and biotech investing interview with no rates, funding or credit content; its only tangential hooks are talk of froth in AI-enabled drug developers and of US health spending and coverage policy.",
+      "published": "2026-12-22T14:00:00+00:00",
+      "recap": "Max interviews Dr. Jay Rao, CIO and founder of Integral Health, a healthcare manager with about $1.8 billion in assets. Rao separates defensive healthcare, such as large pharma, which has worked as a counterweight to AI volatility, from biotech, which has outperformed the rest of healthcare this year after lagging since the COVID bubble. He credits AI-enabled drug development and August's Moderna melanoma cancer-vaccine data, and also highlights a breakthrough in pancreatic cancer that relied mainly on conventional drug development.\n\nHe explains how Moderna selects 34 patient-specific targets, and argues its proprietary data could make high margins unusually resistant to generic competition. He warns that valuations for some AI drug-discovery names look disconnected from economics, especially where technology is easily replicated or exposed to Chinese competition. Single-product and mid-cap companies look most vulnerable.\n\nOn constraints, he says biology itself is the main bottleneck. Development might shorten from 10-12 years to perhaps 8-9 over the next decade. He expects the FDA to adapt, sees payment incentives favouring treatment over prevention, and views GLP-1 drugs as improving population health.\n\nHealth spending is near 20% of GDP, and he expects affordability, expired exchange subsidies and Medicaid cuts to be on the next Congress's agenda.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "biotech",
+        "healthcare equities",
+        "AI",
+        "drug development",
+        "off-topic"
+      ],
+      "terms": [
+        "CAR-T -- chimeric antigen receptor T-cell therapy, in which a patient's T cells are engineered to attack cancer and reinfused",
+        "GLP-1 -- glucagon-like peptide-1; drugs acting on its receptor are used to treat diabetes and obesity",
+        "LDL -- low-density lipoprotein cholesterol",
+        "FDA -- US Food and Drug Administration"
+      ],
+      "tier": "plumbing",
+      "title": "Healthcare Hedge Fund Manager & Former Cancer Researcher Sees AI Drug Discovery Bubble | Dr. Jay Rao",
+      "url": "https://traffic.megaphone.fm/EWWMN6148592722.mp3",
+      "watch": []
+    },
     "eee35f63-91d3-4b60-85e5-aabc8ccd7e80": {
       "feed_name": "Eurodollar University",
       "implications": "For a repo/rates desk, the framing supports fading hawkish repricing at the front end (2yr sold off to ~4.35-4.37% on Warsh) as inconsistent with underlying labor and breakeven data, and flags curve re-inversion risk if the Fed leans further hawkish into the September FOMC and Friday's payrolls print.",
@@ -12815,6 +12850,49 @@
       "title": "The IMF and World Bank\u2019s most candid debt review",
       "url": "https://mcdn.podbean.com/mf/web/dupmkxf8xp9mhagh/IMF-WB_mixdown.mp3",
       "watch": []
+    },
+    "omfif.podbean.com/bf2fc2eb-0fb5-372f-8780-25846d8eaab7": {
+      "feed_name": "Invested: The OMFIF Podcast",
+      "implications": "Background, not actionable for financing, credit or rates positioning. The transferable ideas are atomic PvP reducing FX settlement risk and tokenised deposits coexisting with wholesale central bank money; bear in mind the speaker's firm supplies CBDC technology.",
+      "key_claims": [
+        "Hartinger: developing economies received about $730 billion in remittances last year.",
+        "Hartinger, citing G20 monitoring: a $200 remittance to sub-Saharan Africa costs about 6.6% (more than $13), versus a UN target of 3%.",
+        "Hartinger: mBridge showed multi-jurisdictional wholesale CBDC PvP settlement is technically feasible; governance, participation, legal framework and dispute resolution are the harder problems.",
+        "Hartinger: a hub-and-spoke model avoids bilateral links (45 for 10 countries, more than 100 for 20), with the hub coordinating atomic PvP but not issuing currency.",
+        "Hartinger: banks, PSPs or specialist liquidity providers would supply multi-currency liquidity and compete on FX rates."
+      ],
+      "kind": "podcast",
+      "one_liner": "An explainer on cross-border payments and CBDC design in Africa that is useful for learning settlement, PvP and tokenised-money plumbing, but has no direct repo, rates or credit catalyst.",
+      "published": "2026-12-22T15:45:54+00:00",
+      "recap": "OMFIF's Mariam Khan interviews Roman Hartinger, a digital currency specialist at G+D, a technology provider involved in several CBDC projects. Hartinger argues that Africa's domestic successes, such as mobile money, now need to connect across borders. Payments remain costly: sending $200 to sub-Saharan Africa averages about 6.6% on G20 data, against a UN target of 3%. Fragmented infrastructure, FX conversion, multiple intermediaries, reliance on the dollar as a bridge currency and thin competition in small corridors drive the cost.\n\nHartinger outlines three BIS models: compatible domestic CBDCs sharing standards, domestic systems interlinked through a hub, and a shared multi-CBDC platform. mBridge showed that multi-currency wholesale payment-versus-payment settlement is feasible, but governance and legal questions proved harder than technology. Nexus links instant payment systems rather than CBDCs. Agor\u00e1 explores wholesale central bank money interacting with tokenised deposits.\n\nAfrican examples include a Ghana\u2013Singapore trade project combining Ghana's CBDC infrastructure with a Singapore dollar stablecoin, and a Rwanda proof of concept simulating remittances with Ghana. Hartinger favours one central bank money token serving wholesale and later retail uses, differentiated by access rules. For regional blocs, the preferred design is hub-and-spoke: countries keep control of their own systems, a hub coordinates atomic PvP, and banks or payment firms compete to supply FX liquidity. This avoids 45 bilateral links among ten countries. Over five years, Hartinger expects coexisting, interoperable forms of money rather than a single winner.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "payments",
+        "CBDC",
+        "settlement",
+        "tokenised money",
+        "FX",
+        "Africa",
+        "BIS projects"
+      ],
+      "terms": [
+        "CBDC -- central bank digital currency, a digital form of sovereign money that is a direct liability of the central bank",
+        "PvP -- payment versus payment, settlement in which one currency leg is final only if the other is too",
+        "BIS -- Bank for International Settlements",
+        "Wholesale CBDC -- CBDC restricted to banks and other financial institutions",
+        "Retail CBDC -- CBDC available to the general public and merchants",
+        "Tokenised deposits -- commercial bank deposits represented as tokens on a programmable ledger",
+        "PSP -- payment service provider"
+      ],
+      "tier": "macro",
+      "title": "Making money move across Africa",
+      "url": "https://mcdn.podbean.com/mf/web/afr3inurp7kquc8y/G_D_mixdown7f92o.mp3",
+      "watch": [
+        "East African Community cross-border payment system master plan, including its CBDC pillar",
+        "Ghana\u2013Rwanda cooperation following their fintech passport agreement",
+        "Further work on BIS-originated projects such as Agor\u00e1 and Nexus"
+      ]
     },
     "omfif.podbean.com/c14167df-0da2-3e71-bef3-90174367e88d": {
       "feed_name": "Invested: The OMFIF Podcast",
