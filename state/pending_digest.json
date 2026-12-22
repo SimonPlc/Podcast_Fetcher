@@ -1,3 +1,51 @@
 {
-  "queued": {}
+  "queued": {
+    "26932014-f9c0-11f1-b834-2b155fd894e0": {
+      "feed_name": "Goldman Sachs Exchanges",
+      "implications": "Mostly background: the useful thread for your book is that Goldman expects AI infrastructure to keep driving debt issuance, chip financing syndication and bank loan demand, which bears on credit supply and financing opportunities. On rates, the house view of one hike and a possibly flatter curve contrasts with the risk Ramsden flags of the Fed overtightening into recession.",
+      "key_claims": [
+        "Ramsden: US consumer spending is running at roughly 5% year on year and corporate loan growth is close to 10%.",
+        "Ramsden: banks typically pass about 50% of rate increases to depositors; about 50% of their loans and securities are fixed rate, typically with three to five year duration.",
+        "Ramsden: most banks say two or three more hikes would have limited impact; loan demand could weaken in some areas after perhaps three or four.",
+        "Goldman economists expect one Fed hike next year and possibly some curve flattening.",
+        "Ramsden: consumer and corporate credit losses have fallen and are very low, including manageable commercial real estate losses.",
+        "Blosting: 2026 was a record private markets fundraising year for publicly traded firms.",
+        "Blosting: alternative managers' AI infrastructure exposure averages low to mid single digits of AUM, at most about 6-7%.",
+        "Blosting: large firms such as Apollo and Blackstone are among those syndicating tens of billions of dollars of chip financing."
+      ],
+      "kind": "podcast",
+      "one_liner": "A broad Goldman read on bank and alternative-manager exposure to higher rates, private credit and AI infrastructure financing, useful for credit and rates context but with nothing on repo, funding markets or central bank balance sheets.",
+      "published": "2026-12-22T05:00:00+00:00",
+      "recap": "Goldman's Allison Nathan speaks with Richard Ramsden (banks) and Alex Blosting (asset managers) after the firm's financial services conference, in an episode recorded on 11 December 2026.\n\nRamsden says bank executives were upbeat: consumer spending is up roughly 5% year on year, corporate loan growth is near 10% and credit losses are very low. He argues bank shares have de-rated on fears that the Fed hikes too far, not on falling earnings estimates. Higher rates help margins because assets reprice faster than deposits, which pass through about half of policy moves. The offsets are weaker loan demand, perhaps after three or four more hikes, and unrealised securities losses. Goldman expects one hike next year and possibly a flatter curve, which he calls manageable. The biggest risk is a Fed policy mistake causing recession.\n\nBlosting says private markets had a record fundraising year for listed firms despite private credit fears, with momentum in infrastructure, private credit and secondaries. Private equity exits should recover only gradually, held back by stale marks, high entry multiples and rate volatility. Real estate may stay weak longer.\n\nOn AI, both see opportunity and risk. Bank exposure is described as manageable, while alternative managers have low to mid single-digit AUM exposure and earn fees syndicating chip financing. Ramsden expects AI-driven debt and equity issuance to continue into 2027 and beyond. The episode closes on consumer pricing transparency from AI agents, cyber risk and regulation.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "banks",
+        "Fed",
+        "credit",
+        "private credit",
+        "AI financing",
+        "yield curve",
+        "capital markets"
+      ],
+      "terms": [
+        "NII (net interest income) -- interest earned on assets minus interest paid on liabilities",
+        "ECM -- equity capital markets",
+        "DCM -- debt capital markets",
+        "LP (limited partner) -- an investor who commits capital to a private fund with limited liability",
+        "NAV -- net asset value, the value of a fund's assets minus its liabilities",
+        "Secondaries -- purchases of existing private fund interests or assets from current investors"
+      ],
+      "tier": "broad",
+      "title": "What Rising Rates and AI Mean for US Banks and Asset Managers in 2027",
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9097459451.mp3",
+      "watch": [
+        "Fed hike path and curve shape in 2027 against Goldman's call for one hike and possible flattening",
+        "AI infrastructure debt issuance and chip financing syndication volumes",
+        "Early credit stress in low-end consumers and highly levered borrowers facing refinancing",
+        "Whether the AI capex cycle slows in 2028-29 and hits loan demand and delinquencies",
+        "Pace of private equity exits and pressure on private asset marks"
+      ]
+    }
+  }
 }
