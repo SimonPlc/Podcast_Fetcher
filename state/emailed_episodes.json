@@ -5913,6 +5913,44 @@
         "Bank of England's next meeting, where a hike remains possible"
       ]
     },
+    "6b256bbaad7843f3895a3f81": {
+      "feed_name": "Unhedged",
+      "implications": "Background, not actionable: the CDS levels and capex figure are a useful marker of the AI-related credit and funding theme, but the episode offers no analysis to trade on. Check current CDS levels on your own screens, since the figures date from around the 10 December recording and were quoted loosely in a quiz.",
+      "key_claims": [
+        "Katie Martin: Oracle CDS started 2026 at about 140bp and is now about 400bp",
+        "Katie Martin: CoreWeave CDS is at 1,160bp",
+        "Goldman Sachs estimate, as cited by Martin: hyperscaler capex of $8.5 trillion from 2026 to 2031",
+        "Martin: year to date in local currency (recorded 10 December), Nikkei 225 +19%, FTSE 100 +10%, S&P 500 +6%, with the CAC 40 behind all three",
+        "Martin: the yen is 4.6% weaker against the dollar since Bessent's 10 September \"house\" remark",
+        "Delphi Digital, as cited by Martin: $143 billion wagered on Kalshi and Polymarket combined in November, three times August's volume"
+      ],
+      "kind": "podcast",
+      "one_liner": "A festive year-end quiz that is mostly trivia, with only a few useful data points for you: Oracle and CoreWeave CDS levels and a Goldman estimate of hyperscaler capex.",
+      "published": "2026-12-22T21:00:00+00:00",
+      "recap": "This is the FT Unhedged year-end quiz, hosted by Katie Martin with Rob Armstrong and John Foley of Lex competing. Much of it is light material: tech executives' quotes, a genetically enhanced dog venture, a proposed ETF of low-profile CEOs (ticker DORK), banknote damage claims and internet meme characters. Foley wins on a tiebreaker.\n\nThe market content is brief. On credit, Martin says Oracle's CDS began 2026 at about 140bp and is now about 400bp, and gives CoreWeave's as 1,160bp. No tenor is stated and the drivers are not analysed. She also cites a Goldman Sachs estimate of $8.5 trillion of hyperscaler capital spending from 2026 to 2031, above the panel's guesses.\n\nOn equities, in local currency as of the 10 December recording, Japan's Nikkei 225 is up 19% year to date, the UK's FTSE 100 up 10% and the S&P 500 up 6%. France's CAC 40 ranks last.\n\nIn FX, the yen is 4.6% weaker against the dollar since 10 September, when US Treasury Secretary Scott Bessent, then trying to push it higher, described himself as \"the house\".\n\nThe show also cites Delphi Digital data showing $143 billion wagered on Kalshi and Polymarket combined in November, a record and three times August's volume.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "AI capex",
+        "CDS",
+        "credit",
+        "equities",
+        "yen",
+        "quiz"
+      ],
+      "terms": [
+        "CDS -- credit default swap, a derivative that pays the protection buyer if a reference entity suffers a credit event such as default",
+        "ETF -- exchange-traded fund, a pooled investment fund whose shares trade on an exchange",
+        "CapEx -- capital expenditure, spending on long-lived assets such as equipment and infrastructure"
+      ],
+      "tier": "credit",
+      "title": "The Unhedged 2026 year-end quiz",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b256bbaad7843f3895a3f81/media.mp3",
+      "watch": [
+        "Oracle and CoreWeave CDS spreads as a gauge of market concern about AI-related credit",
+        "How the large hyperscaler capex estimate gets funded, particularly through debt issuance"
+      ]
+    },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a legal-industry structural story with no money-market, rates, or credit market relevance for the reader's book.",
