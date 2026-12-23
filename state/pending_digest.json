@@ -1,3 +1,44 @@
 {
-  "queued": {}
+  "queued": {
+    "7f7acb9c-d061-4e9a-8474-2d4dfc44430e": {
+      "feed_name": "Cloud 9fin",
+      "implications": "Background, not a direct catalyst. It is a useful check for private credit, BDC and CLO exposure to sponsor-backed healthcare roll-ups where revenue depends on insurer reimbursement, since lender takeovers and severe marks show how thin recovery value can become.",
+      "key_claims": [
+        "Montenido's lenders agreed to take the keys, wiping out nearly all of Revelstoke Capital Partners' equity and replacing the board (Heater, 9fin)",
+        "Apollo has marked loans to Eating Recovery Center at 10% of initial value, per public BDC filings cited by Heater",
+        "Sources told Heater that Eating Recovery Center restructured in 2025 and Apax Partners lost control",
+        "Lenders including HPS, now owned by BlackRock, were reported this spring to be in litigation to take over Discovery Behavioral Health",
+        "PE firms and their portfolio companies bought at least seven US eating disorder clinics in 2020-2022 and have owned at least five of the largest providers in the last five years",
+        "Discovery Behavioral Health had three CEOs in under a year; Montenido had four in five years, as did Emily Program owner Accanto Health"
+      ],
+      "kind": "podcast",
+      "one_liner": "A distressed private credit case study: private equity roll-ups of eating disorder clinics are passing to lenders, with deep loan marks, though it is a single niche healthcare sub-sector with no rates or funding angle.",
+      "published": "2026-12-23T09:26:03+00:00",
+      "recap": "9fin's Sasha Padbijri interviews senior reporter Maria Heater on why private equity's bet on eating disorder clinics is unravelling. Sponsors applied the healthcare roll-up playbook used in dental and veterinary practices, buying founder-led providers from around 2012-2014. Buying accelerated in 2020-2022 as COVID drove a surge in cases, with at least seven clinic acquisitions funded with debt.\n\nDistress is now visible. Montenido's lenders agreed to take control, wiping out nearly all of Revelstoke Capital Partners' equity, replacing the board and installing a turnaround lead director. Apollo's BDC filings mark loans to Eating Recovery Center at 10% of initial value, and sources say a 2025 restructuring cost Apax Partners control. Lenders including HPS were also in litigation to take over Discovery Behavioral Health.\n\nHeater's explanation centres on revenue uncertainty. Insurers frequently deny or downgrade costly round-the-clock care once patients regain weight, although recovery can take around seven years. Disputes delay payment and undermine the predictable cash flows sponsors underwrote. Insurers are also steering patients to cheaper virtual care; Optum, owned by UnitedHealth, is an investor in one provider, Equip. A former Equip employee's lawsuit alleges it accepted higher-risk patients after removing screening criteria. Executive turnover has been heavy across several operators.\n\nThe outlook is unclear: lenders now holding these businesses may struggle to find buyers, and closures or sales are both possible.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "private credit",
+        "leveraged finance",
+        "distressed",
+        "BDCs",
+        "private equity",
+        "healthcare",
+        "restructuring"
+      ],
+      "terms": [
+        "BDC -- Business Development Company, a US closed-end investment vehicle that lends to and invests in smaller and mid-sized companies and publicly reports its holdings and marks",
+        "Roll-up -- a strategy of acquiring many small businesses in one industry and combining them to gain scale and cost savings before exit"
+      ],
+      "tier": "credit",
+      "title": "Inside private equity\u2019s push into eating disorder care",
+      "url": "https://media.transistor.fm/da4a34da/8f4fa768.mp3",
+      "watch": [
+        "Sales or closures of clinics now controlled by lenders",
+        "Further BDC marks on eating disorder and behavioral health loans",
+        "Outcome of the lender litigation over Discovery Behavioral Health",
+        "Insurer steering toward virtual care and its effect on residential providers' revenue"
+      ]
+    }
+  }
 }

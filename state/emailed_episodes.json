@@ -2045,6 +2045,35 @@
       "title": "There's a Mind-Boggling Number of Rich People in America",
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/3715cbfc-b4cf-4840-bf1b-b4c8010bc9bb/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83"
     },
+    "37871910-5a4b-4187-9373-9bd9c67a2a30": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "Background, not actionable: there is nothing here on repo, funding, rates or credit positioning.",
+      "key_claims": [
+        "Zhao: beef and lamb are roughly 10 times worse for emissions than other meats.",
+        "Zhao: EV battery production emissions are offset after about 15,000 miles of driving.",
+        "Zhao: most carbon offsets do not actually offset carbon; she cites African clean cookstove programmes as an exception, at about $20 per tonne.",
+        "Zhao: simple chatbot queries are about 2% of data-centre energy use, and agentic tasks are about 30 times more energy-intensive."
+      ],
+      "kind": "podcast",
+      "one_liner": "A year-end lifestyle and sustainability interview about personal carbon footprints, with no financing, rates or credit content.",
+      "published": "2026-12-23T05:00:00+00:00",
+      "recap": "Kevin Coldiron of Top Traders Unplugged interviews Dr. Jiaying Zhao, a University of British Columbia professor of psychology and sustainability, about Leave the Lights On, her book with happiness researcher Elizabeth Dunn. The argument is that people are more likely to cut emissions when the choices also make them happier.\n\nOn food, Zhao says beef and lamb are far more carbon-intensive than other meats because of land clearing, feed and methane. She suggests treating steak as an occasional treat rather than going vegan. Reusing beats recycling, and an organic cotton tote needs very heavy use to justify its production.\n\nShe argues EVs clearly beat petrol cars over their life cycle, with battery production offset after about 15,000 miles of driving. Visible choices spread, as with EVs and rooftop solar. For travel, she advises bundling trips, flying direct and packing light. She is sceptical of most carbon offsets but buys clean cookstove credits.\n\nShe also calls ordinary chatbot use negligible in energy terms, though agentic tasks cost considerably more. About two office days and three home days (as she first put it, then reversed) is described as the balance for remote work. With climate sceptics, she recommends talking about bills, health and home safety instead.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "climate",
+        "sustainability",
+        "behavioral science",
+        "off-topic"
+      ],
+      "terms": [
+        "EV -- electric vehicle"
+      ],
+      "tier": "quant",
+      "title": "IL56: Saving the Planet Shouldn't Make You Miserable ft. Jiaying Zhao",
+      "url": "https://episodes.captivate.fm/episode/37871910-5a4b-4187-9373-9bd9c67a2a30.mp3",
+      "watch": []
+    },
     "386b6eab-9784-4ed4-b005-64d1ba2f79a2": {
       "feed_name": "Eurodollar University",
       "implications": "Mostly macro background rather than a financing catalyst: for a rates desk it reinforces a bearish-growth, dovish-central-bank narrative (ECB/Fed 'resilience' rhetoric being overtaken by weak real-economy data) that could support duration and risk-off credit positioning, but it contains no actionable repo, funding, or credit-instrument detail.",
@@ -6866,6 +6895,46 @@
       "tier": "plumbing",
       "title": "What Actually Happens When a Life Insurer Fails (It's Worse Than a Bank) | Pranjal Drall and Andrew Granato on How Private Equity Turned Life Insurance Into a Taxpayer Backstop",
       "url": "https://traffic.megaphone.fm/EWWMN5766761981.mp3"
+    },
+    "7f7acb9c-d061-4e9a-8474-2d4dfc44430e": {
+      "feed_name": "Cloud 9fin",
+      "implications": "Background, not a direct catalyst. It is a useful check for private credit, BDC and CLO exposure to sponsor-backed healthcare roll-ups where revenue depends on insurer reimbursement, since lender takeovers and severe marks show how thin recovery value can become.",
+      "key_claims": [
+        "Montenido's lenders agreed to take the keys, wiping out nearly all of Revelstoke Capital Partners' equity and replacing the board (Heater, 9fin)",
+        "Apollo has marked loans to Eating Recovery Center at 10% of initial value, per public BDC filings cited by Heater",
+        "Sources told Heater that Eating Recovery Center restructured in 2025 and Apax Partners lost control",
+        "Lenders including HPS, now owned by BlackRock, were reported this spring to be in litigation to take over Discovery Behavioral Health",
+        "PE firms and their portfolio companies bought at least seven US eating disorder clinics in 2020-2022 and have owned at least five of the largest providers in the last five years",
+        "Discovery Behavioral Health had three CEOs in under a year; Montenido had four in five years, as did Emily Program owner Accanto Health"
+      ],
+      "kind": "podcast",
+      "one_liner": "A distressed private credit case study: private equity roll-ups of eating disorder clinics are passing to lenders, with deep loan marks, though it is a single niche healthcare sub-sector with no rates or funding angle.",
+      "published": "2026-12-23T09:26:03+00:00",
+      "recap": "9fin's Sasha Padbijri interviews senior reporter Maria Heater on why private equity's bet on eating disorder clinics is unravelling. Sponsors applied the healthcare roll-up playbook used in dental and veterinary practices, buying founder-led providers from around 2012-2014. Buying accelerated in 2020-2022 as COVID drove a surge in cases, with at least seven clinic acquisitions funded with debt.\n\nDistress is now visible. Montenido's lenders agreed to take control, wiping out nearly all of Revelstoke Capital Partners' equity, replacing the board and installing a turnaround lead director. Apollo's BDC filings mark loans to Eating Recovery Center at 10% of initial value, and sources say a 2025 restructuring cost Apax Partners control. Lenders including HPS were also in litigation to take over Discovery Behavioral Health.\n\nHeater's explanation centres on revenue uncertainty. Insurers frequently deny or downgrade costly round-the-clock care once patients regain weight, although recovery can take around seven years. Disputes delay payment and undermine the predictable cash flows sponsors underwrote. Insurers are also steering patients to cheaper virtual care; Optum, owned by UnitedHealth, is an investor in one provider, Equip. A former Equip employee's lawsuit alleges it accepted higher-risk patients after removing screening criteria. Executive turnover has been heavy across several operators.\n\nThe outlook is unclear: lenders now holding these businesses may struggle to find buyers, and closures or sales are both possible.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "private credit",
+        "leveraged finance",
+        "distressed",
+        "BDCs",
+        "private equity",
+        "healthcare",
+        "restructuring"
+      ],
+      "terms": [
+        "BDC -- Business Development Company, a US closed-end investment vehicle that lends to and invests in smaller and mid-sized companies and publicly reports its holdings and marks",
+        "Roll-up -- a strategy of acquiring many small businesses in one industry and combining them to gain scale and cost savings before exit"
+      ],
+      "tier": "credit",
+      "title": "Inside private equity\u2019s push into eating disorder care",
+      "url": "https://media.transistor.fm/da4a34da/8f4fa768.mp3",
+      "watch": [
+        "Sales or closures of clinics now controlled by lenders",
+        "Further BDC marks on eating disorder and behavioral health loans",
+        "Outcome of the lender litigation over Discovery Behavioral Health",
+        "Insurer steering toward virtual care and its effect on residential providers' revenue"
+      ]
     },
     "80319f14-2de0-4590-a613-dedd930dc772": {
       "feed_name": "Eurodollar University",
