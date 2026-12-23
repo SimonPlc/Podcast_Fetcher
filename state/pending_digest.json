@@ -39,6 +39,51 @@
         "Outcome of the lender litigation over Discovery Behavioral Health",
         "Insurer steering toward virtual care and its effect on residential providers' revenue"
       ]
+    },
+    "f4658b99-e57a-420d-a206-71e8d5e2d4d9": {
+      "feed_name": "Eurodollar University",
+      "implications": "The argument favours watching 2s5s across AUD, USD, EUR and GBP curves for a policy-error then easing path, rather than taking the equity rebound as an all-clear. For credit, Australian property-linked private credit is the pressure point to check for exposure, collateral valuation and fund gating risk.",
+      "key_claims": [
+        "Australian government 2s5s is about 13bp inverted, the deepest so far; it first inverted at the end of May and turned negative again in late October (host)",
+        "AMP's Shane Oliver raised recession probability from 40% to 55% (as cited by host)",
+        "AMP's Diana Mussina said Australia is in a mild recession now, with official confirmation not expected until mid-next year (as cited by host)",
+        "Unemployment rose from 4.1% at the start of the year to 4.9% in October, then 4.8% in November; 43,500 jobs were lost in October",
+        "Cotality: national home values down 8.5% from peak and 5.8% year on year in November; Sydney down almost 12% and Melbourne nearly 9%",
+        "Auction clearance was 41% in one recent week, the lowest since April 2020; other reporting put it nearer one third",
+        "Bathla Group had about A$3.3 billion of debt from more than 40 private credit funds; some funds restricted withdrawals (host)"
+      ],
+      "kind": "podcast",
+      "one_liner": "Australia's deepening 2s5s inversion, housing slump and rising unemployment are framed as an early warning for global growth, with direct links to rates curves and property-linked private credit.",
+      "published": "2026-12-23T12:00:00+00:00",
+      "recap": "The host asks whether Australia, long known for avoiding recessions, is now an early warning for the world. AMP chief economist Shane Oliver put recession risk at 40% in late November, then raised it to 55%. Deputy chief economist Diana Mussina said a mild recession is already under way, though official data would not confirm it until mid-next year.\n\nThe evidence offered: October job losses of 43,500 with only a modest November rebound, unemployment up from 4.1% to 4.9% before easing to 4.8%, and national home values 8.5% below peak in November, with weak auction clearance. The host links housing to private credit, citing developer Bathla Group's insolvency, about A$3.3 billion owed across more than 40 private credit funds, and fund withdrawal restrictions.\n\nThe market signal is the government 2s5s spread. It first inverted in late May, briefly uninverted in July, turned negative again in late October and is now about 13bp inverted, its deepest yet. The host reads this as markets allowing further near-term RBA hikes while expecting eventual reversal. Similar flat or inverted segments appear in US, German and UK curves despite the equity rebound.\n\nThe transmission channel is China: Australia's largest trading partner has weak domestic demand and relies on exports, leaving both exposed if global demand softens. The host cautions that no single signal is conclusive and recessions are only confirmed in hindsight.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "yield curve",
+        "RBA",
+        "Australia",
+        "private credit",
+        "housing",
+        "China",
+        "commodities",
+        "macro"
+      ],
+      "terms": [
+        "RBA -- Reserve Bank of Australia, the country's central bank",
+        "2s5s -- the yield spread between five-year and two-year government bonds; negative means inverted"
+      ],
+      "tier": "plumbing",
+      "title": "Australia\u2019s Economic Crisis Is the Everything Crisis",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/82768999/a826a911.mp3",
+      "watch": [
+        "Australia 2s5s spread beyond the current roughly 13bp inversion",
+        "RBA policy path and market pricing of hikes versus later cuts",
+        "Australian unemployment and employment prints over the next couple of months",
+        "Further withdrawal restrictions or defaults in Australian property private credit",
+        "2s5s inversions in US, German and UK curves",
+        "China export momentum and commodity prices"
+      ]
     }
   }
 }
