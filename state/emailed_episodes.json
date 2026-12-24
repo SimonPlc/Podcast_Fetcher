@@ -1195,6 +1195,42 @@
         "Further FOMC dissents given inflation running in the mid-3s"
       ]
     },
+    "24bffb37-1230-4bf7-b34b-b529013285e3": {
+      "feed_name": "Odd Lots",
+      "implications": "Background, not actionable: no pricing, spread or funding information. It is a reminder to check affiliated-party exposure and disclosure quality at asset-manager-linked insurers that fund or buy private and structured credit.",
+      "key_claims": [
+        "Pablo Torre says his reporting shows insurer money under Mark Walter's control was lent to related entities to help buy the Dodgers and was not reported as affiliated transactions (an allegation)",
+        "Torre puts the Dodgers purchase at a record $2bn",
+        "The SportsNet LA local TV rights deal was $8.35bn, guaranteed by Time Warner Cable, and the buyers borrowed against it, per Torre's account",
+        "Torre says former Guggenheim employees, including one who worked in compliance, described the transfers as the same party on both sides"
+      ],
+      "kind": "podcast",
+      "one_liner": "Mostly sports-business and media talk, with a short but relevant segment on alleged undisclosed affiliated-party lending from life insurers, a live issue for insurer-funded private credit.",
+      "published": "2026-12-24T09:00:00+00:00",
+      "recap": "In a live Odd Lots recording, Tracy Alloway and Joe Weisenthal interview journalist Pablo Torre.\n\nThe financially relevant part concerns Mark Walter and Guggenheim. Torre says his reporting indicates that money from life insurers under Walter's control, ultimately backing policyholders' annuities and retirement savings, was lent to related entities, including to buy the Los Angeles Dodgers, without being disclosed as affiliated transactions. He says an insurer sold to Magic Johnson was part of money moving back and forth, and cites former Guggenheim employees, including a compliance staffer, who described it as one hand paying the other. These are reported allegations. Torre also recounts Michael Milken praising the Dodgers purchase: the buyers borrowed against a record $8.35bn local TV rights deal, guaranteed by Time Warner Cable, that existed only because they were buying the team. The hosts note that insurers have driven much private credit and private equity growth.\n\nThe rest covers Torre's investigative method, which requires documents before publishing; NBA salary caps and enforcement; his Clippers and Kawhi Leonard reporting, including a sponsor contract whose only real condition was that Leonard play for the Clippers; a possible federal securities angle; European fan resistance to the Super League; and podcast formats.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "insurance",
+        "private credit",
+        "affiliated lending",
+        "sports finance",
+        "disclosure"
+      ],
+      "terms": [
+        "Affiliated-party transaction -- a transaction between entities under common ownership or control, such as an insurer lending to a company its owner controls",
+        "Annuity -- an insurance contract in which the policyholder pays premiums or a lump sum in exchange for future payments",
+        "NIL -- name, image and likeness, the basis on which US college athletes can be paid"
+      ],
+      "tier": "plumbing",
+      "title": "How Pablo Torre Transformed Sports Media",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/24bffb37-1230-4bf7-b34b-b529013285e3/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": [
+        "Any federal or state insurance regulatory action on alleged undisclosed affiliated lending linked to Mark Walter's insurers",
+        "Whether scrutiny widens to affiliated investments at other asset-manager-linked insurers",
+        "The Eastern District of New York inquiry Torre mentions in connection with the Clippers matter"
+      ]
+    },
     "24d835eb-811c-4827-8fd8-0e2869eaf812": {
       "feed_name": "The Julia La Roche Show",
       "implications": "The SOMA reinvestment detail and the 10yr-yield call (5-5.5%) are useful background for a rates desk, and the AGNC/Annaly repo-leverage mechanics are a decent refresher on MBS repo funding, but there is no actionable credit, CLO, or CDS content here -- treat as background context, not a catalyst for positioning.",
@@ -8418,6 +8454,45 @@
         "Fed policy statements on reducing reserve demand or narrowing the ample-reserves regime",
         "Any Fed/Treasury discussion of using balance-sheet tools (e.g., repo facilities) to manage long-end yields",
         "Riksbank dialogue with banks on reviving interbank repo/unsecured markets as QT completes"
+      ]
+    },
+    "a31a0c14-3b32-4c79-9c8a-2c0245dcbaf2": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "Background, not actionable: the fiscal-supply and foreign-demand argument for higher term yields is a familiar one, offered without new data on auctions, funding or spreads. The passing mention of leveraged hedge funds absorbing Treasuries touches repo, but it is not developed.",
+      "key_claims": [
+        "Grandich: US federal debt is about to reach $41tn, with deficits of $2-3tn a year",
+        "Grandich: CBO projects debt of $63tn by 2035",
+        "Grandich: 5% interest on $50tn of debt would be $2.5tn a year, against roughly $5.3tn of revenue",
+        "Grandich: most foreign investors are lowering Treasury exposure, notably China, with some of the gap taken up by US buyers and leveraged hedge funds",
+        "Grandich: rates are more likely to move higher than lower but won't skyrocket; he holds only T-bills of one year or less",
+        "Grandich: 80% of predicted earnings growth for next year comes from three technology companies"
+      ],
+      "kind": "podcast",
+      "one_liner": "A long, broad bearish macro and faith-and-finance interview with only a light rates view (higher-for-longer on deficits, stick to T-bills) and nothing on funding plumbing or credit markets in any depth.",
+      "published": "2026-12-24T11:00:00+00:00",
+      "recap": "Peter Grandich, a macro strategist with 43 years' experience who now does financial planning, tells Julia La Roche he has never been this concerned. He cites geopolitical risk, AI and a likely political shift to the left in 2027, and argues the next bear market could be worse than usual because of passive flows and advisers who have never lived through one. His advice is capital preservation over appreciation, budgeting and tax planning.\n\nOn rates, he puts federal debt near $41 trillion with annual deficits of $2-3 trillion. At 5% on $50 trillion, interest alone would be $2.5 trillion against $5.3 trillion of revenue. He argues foreign holders are largely reducing exposure, partly offset by US buyers and leveraged hedge funds, so Treasuries will need to offer higher yields. He expects rates to drift higher rather than spike, sees the Fed staying tighter than markets expected a year ago, and personally holds only T-bills of one year or less.\n\nHe also sees housing stress, high consumer credit card rates and earnings growth concentrated in three tech companies. He favors capped equity annuity products, rejects crypto, treats physical gold as insurance, likes copper on expected shortages and Canadian mining. The closing section covers faith and money.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "Treasury supply",
+        "fiscal deficit",
+        "Fed",
+        "gold",
+        "passive investing",
+        "macro"
+      ],
+      "terms": [
+        "T-bill -- US Treasury bill, a discount security with a maturity of one year or less",
+        "Passive investing -- investing that tracks an index rather than selecting securities actively",
+        "RILA -- registered index-linked annuity, an insurance contract with index-linked returns subject to a cap and partial downside protection"
+      ],
+      "tier": "broad",
+      "title": "#449 Peter Grandich: Capital Preservation Over Appreciation \u2014 Why I've Never Seen This Degree of Concern",
+      "url": "https://traffic.megaphone.fm/APO8732154239.mp3",
+      "watch": [
+        "Foreign holdings of US Treasuries versus hedge fund leveraged positioning",
+        "Whether the Fed stays tighter than market pricing into 2027"
       ]
     },
     "a386b652-3a7d-4d3d-9572-46ed0acb66ba": {
