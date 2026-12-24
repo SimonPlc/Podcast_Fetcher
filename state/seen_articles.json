@@ -93,6 +93,9 @@
     "401c37da846d025b5f75d4530cfddecb453f6fdfd43046bd9b4e34b4b51f41ef": {
       "feed_name": "BoE Bank Underground"
     },
+    "41bae0ec90ae4ada6d161a36c6137b8288b4179095f35c5671ec48bec9472ce2": {
+      "feed_name": "NY Fed Liberty Street Economics"
+    },
     "43dd95e490e23c906399beb5676f205a2aacd138d74d0ed7bfa8c02c4923c7c2": {
       "feed_name": "Bank Policy Institute"
     },
@@ -254,6 +257,9 @@
     },
     "a8a7ea2dd73e320b9a66c14daee05146eebc6877d8389886dc281df377ac9802": {
       "feed_name": "Bank Policy Institute"
+    },
+    "ac2f9740ee0ea0b1c1be78b5504abf0966e493dcb61c0880d80ce1a7db37fc8b": {
+      "feed_name": "BoE Bank Underground"
     },
     "af06a3bd1bd75e298ca0aa1100afad22bb1a0871d0335a9a8be3e81a5e06b8fb": {
       "feed_name": "NY Fed Liberty Street Economics"

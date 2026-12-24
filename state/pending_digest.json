@@ -1,187 +1,48 @@
 {
   "queued": {
-    "79812ce4-fef7-11f1-b148-1303caa76d47": {
-      "feed_name": "Monetary Matters",
-      "implications": "His framework argues against adding outright duration on a strategic view and favours flatteners, with only a tactical long window while equities and commodities stay weak. For your credit book, the host's point about widening AI-capex names (Oracle, CoreWeave, Nebius) versus less-widened high yield is worth monitoring; there is nothing direct on repo or funding.",
-      "key_claims": [
-        "Menon: the median hiking cycle since the early 1960s is about 270bp, and far less than 200bp has been delivered so far",
-        "Menon: it has historically taken about 200bp of hikes to cool inflation by 100bp",
-        "Menon: in 12 of 12 disinflation cycles, as stated by the host, hiring slowed",
-        "Menon: flatteners have worked this year and fit the hiking-cycle template, while outright bonds remain unattractive strategically",
-        "Menon: household sources of funds turn negative around 7000 on the S&P (rough estimate), and must stay negative for a while to matter",
-        "Menon: as of December 16 the macro cycle portfolio is 100% cash, up about 15% year-over-year before fees versus about 1% for a risk parity mix",
-        "Menon: a US recession is not imminent on current hard data",
-        "Host: Oracle spreads are widening massively and CDS on CoreWeave, Oracle and Nebius are very high and rising, more than broad high yield"
-      ],
-      "kind": "podcast",
-      "one_liner": "A macro quant's case that the Fed hiking cycle has much further to run, with direct implications for front-end rates, curve shape and risk assets, though it has little on repo plumbing or credit.",
-      "published": "2026-12-23T17:37:00+00:00",
-      "recap": "Ahan Menon of Prometheus Macro, recorded December 16, argues this is a typical hiking cycle with much further to go. Across roughly 15 cycles since the early 1960s, the median ran about 270bp. Historically, about 200bp of hikes bought 100bp of disinflation, mainly via slower nominal spending and higher unemployment.\n\nMarkets repeatedly price a reversal too early: the further into a cycle, the more cuts the curve expects. That favours flatteners, but not outright bonds, because rising short rates dominate returns. He sees a tactical bond window from lower oil and weaker equities, but no strategic all-clear.\n\nHe thinks rate sensitivity may be lower now because large private holdings of Treasuries and cash mean hikes add income.\n\nOn equities, he warns the second year is typically where trouble builds. The trigger is household \"sources of funds\" (income plus asset changes) turning negative, roughly below 7000 on the S&P. If sustained, saving rises, business investment slows and profits fall, turning a correction into a bear market.\n\nHe is now 100% cash. He calls this a growth scare, not a recession, and ties it to doubts over 2027-28 AI capex. The host notes widening Oracle, CoreWeave and Nebius credit spreads.",
-      "score": 4,
-      "status": "ok",
-      "tags": [
-        "Fed",
-        "rates",
-        "hiking cycle",
-        "yield curve",
-        "equities",
-        "macro",
-        "AI capex",
-        "credit spreads"
-      ],
-      "terms": [
-        "CDS -- credit default swap, a derivative that transfers the credit risk of a reference entity",
-        "PCE -- Personal Consumption Expenditures price index, the Fed's preferred inflation gauge",
-        "CPI -- Consumer Price Index",
-        "Flattener -- a curve trade that profits when the spread between long-term and short-term yields narrows",
-        "Flow of funds -- the Federal Reserve's Financial Accounts, tracking sectoral balance sheets and financial flows",
-        "Risk parity -- a portfolio approach that allocates across assets by risk contribution"
-      ],
-      "tier": "plumbing",
-      "title": "\"We're On The Way To Cooked\" | Aahan Menon on Why Stocks and Bonds Are Probably A Trap While The Fed Continues To Hike Rates",
-      "url": "https://traffic.megaphone.fm/EWWMN5612270699.mp3",
-      "watch": [
-        "Whether the S&P stays below roughly 7000 long enough to turn household sources of funds negative",
-        "Pass-through of lower oil into headline CPI and PCE, which underpins the tactical bond window",
-        "Unemployment, saving rates and business investment as signs of a correction becoming a bear market",
-        "Delivery on AI earnings and 2027-28 capex expectations",
-        "Credit spreads and CDS on Oracle, CoreWeave and Nebius versus broad high yield"
-      ]
-    },
-    "7f7acb9c-d061-4e9a-8474-2d4dfc44430e": {
+    "3923ce50-c204-4390-b60f-39957388828c": {
       "feed_name": "Cloud 9fin",
-      "implications": "Background, not a direct catalyst. It is a useful check for private credit, BDC and CLO exposure to sponsor-backed healthcare roll-ups where revenue depends on insurer reimbursement, since lender takeovers and severe marks show how thin recovery value can become.",
+      "implications": "Background rather than a catalyst: for leveraged loan, private credit or CLO collateral, watch 2028 maturities and documents that lower consent thresholds for post-LM actions, both of which affect recovery and holdout value. Nothing here bears directly on repo or rates.",
       "key_claims": [
-        "Montenido's lenders agreed to take the keys, wiping out nearly all of Revelstoke Capital Partners' equity and replacing the board (Heater, 9fin)",
-        "Apollo has marked loans to Eating Recovery Center at 10% of initial value, per public BDC filings cited by Heater",
-        "Sources told Heater that Eating Recovery Center restructured in 2025 and Apax Partners lost control",
-        "Lenders including HPS, now owned by BlackRock, were reported this spring to be in litigation to take over Discovery Behavioral Health",
-        "PE firms and their portfolio companies bought at least seven US eating disorder clinics in 2020-2022 and have owned at least five of the largest providers in the last five years",
-        "Discovery Behavioral Health had three CEOs in under a year; Montenido had four in five years, as did Emily Program owner Accanto Health"
+        "A Kirkland speaker estimates roughly half of A&Es work out in giving companies time to execute; fewer end with no bankruptcy and lenders repaid in full.",
+        "Most post-LM restructurings the speakers have handled were straightforward pre-packs.",
+        "Sponsors and companies transacting more than two years before maturity generally get better terms.",
+        "Illustratively, an LME might capture 10-15 points of discount at best, while three years of runway with 50% EBITDA growth could lift company value 75-100%.",
+        "Newer post-LM documents are lowering 100% consent requirements on some enhanced protections (e.g. to 90, 85 or 75%), provided the opportunity is offered to all holders.",
+        "One speaker expects a slight uptick in filings in 2027 and into 2028, tied to difficult structures with 2028 maturities from the 2021-22 vintages.",
+        "A speaker says private credit is probably in the 'third inning' of its downturn cycle."
       ],
       "kind": "podcast",
-      "one_liner": "A distressed private credit case study: private equity roll-ups of eating disorder clinics are passing to lenders, with deep loan marks, though it is a single niche healthcare sub-sector with no rates or funding angle.",
-      "published": "2026-12-23T09:26:03+00:00",
-      "recap": "9fin's Sasha Padbijri interviews senior reporter Maria Heater on why private equity's bet on eating disorder clinics is unravelling. Sponsors applied the healthcare roll-up playbook used in dental and veterinary practices, buying founder-led providers from around 2012-2014. Buying accelerated in 2020-2022 as COVID drove a surge in cases, with at least seven clinic acquisitions funded with debt.\n\nDistress is now visible. Montenido's lenders agreed to take control, wiping out nearly all of Revelstoke Capital Partners' equity, replacing the board and installing a turnaround lead director. Apollo's BDC filings mark loans to Eating Recovery Center at 10% of initial value, and sources say a 2025 restructuring cost Apax Partners control. Lenders including HPS were also in litigation to take over Discovery Behavioral Health.\n\nHeater's explanation centres on revenue uncertainty. Insurers frequently deny or downgrade costly round-the-clock care once patients regain weight, although recovery can take around seven years. Disputes delay payment and undermine the predictable cash flows sponsors underwrote. Insurers are also steering patients to cheaper virtual care; Optum, owned by UnitedHealth, is an investor in one provider, Equip. A former Equip employee's lawsuit alleges it accepted higher-risk patients after removing screening criteria. Executive turnover has been heavy across several operators.\n\nThe outlook is unclear: lenders now holding these businesses may struggle to find buyers, and closures or sales are both possible.",
+      "one_liner": "A practitioner discussion of how liability management is increasingly structured with the next restructuring step in mind, useful for leveraged finance, private credit and CLO exposure, though with no repo or rates angle.",
+      "published": "2026-12-23T22:14:10+00:00",
+      "recap": "Jane hosts Cloud9fin's LME podcast with three Kirkland & Ellis lawyers: Paul Sandler, Steve Sarra-Giudini and Austin Witt. The theme is that liability management is often a stop along the way rather than the end.\n\nOne speaker estimates that roughly half of amend-and-extends (A&Es) work out in giving companies time to improve, with a smaller share avoiding bankruptcy with full lender repayment. Whether a second step gets hardwired depends on leverage and proximity to maturity. The panel says most post-LM restructurings are straightforward pre-packs, unlike messy cases such as Serta and Incora. Optiv is described as an outgrowth of forbearance agreements, giving runway to sell with a pre-defined path if milestones are missed, though it is not a template.\n\nRunway and documentary flexibility are wasting assets, so sponsors get better terms acting two or more years early. Time and liquidity, via new money or PIK, often matter more than discount. Newer documents are lowering some 100% consent thresholds on post-LM protections (not traditional sacred rights) to limit holdouts. Deals away, where new lenders fund outside the existing group, now involve carve-out-level diligence, and creditors test their credibility.\n\nPrivate credit norms, such as tighter governance, are migrating into syndicated markets. Bankruptcy remains for fraud, mass tort and operational cases, but filings are down. One speaker expects a slight uptick in filings in 2027 into 2028, driven by 2021-22 vintage capital structures with 2028 maturities.",
       "score": 3,
       "status": "ok",
       "tags": [
-        "private credit",
-        "leveraged finance",
-        "distressed",
-        "BDCs",
-        "private equity",
-        "healthcare",
-        "restructuring"
-      ],
-      "terms": [
-        "BDC -- Business Development Company, a US closed-end investment vehicle that lends to and invests in smaller and mid-sized companies and publicly reports its holdings and marks",
-        "Roll-up -- a strategy of acquiring many small businesses in one industry and combining them to gain scale and cost savings before exit"
-      ],
-      "tier": "credit",
-      "title": "Inside private equity\u2019s push into eating disorder care",
-      "url": "https://media.transistor.fm/da4a34da/8f4fa768.mp3",
-      "watch": [
-        "Sales or closures of clinics now controlled by lenders",
-        "Further BDC marks on eating disorder and behavioral health loans",
-        "Outcome of the lender litigation over Discovery Behavioral Health",
-        "Insurer steering toward virtual care and its effect on residential providers' revenue"
-      ]
-    },
-    "b96ce9b7-ffe5-4682-aa2f-b52801505ab6": {
-      "feed_name": "The Credit Edge",
-      "implications": "For a financing book, the warning is on collateral: CCC and stressed B- loans and bonds can gap, especially below 80, which argues for checking haircuts, concentrations and margin terms on TRS and repo against lower-rated credit and private loans. Watch CLO tranche and equity exposure to CCC buckets and forced selling; this is a distressed manager's view, not a near-dated catalyst.",
-      "key_claims": [
-        "Parker: about $1.7tn of debt matures in 2027-29, roughly half in direct lending",
-        "Parker: perhaps 70% of that $1.7tn is effectively rated B- or lower",
-        "Parker: CCC spreads are close to 1400 in high yield and, he thinks, close to 2300 in loans, about 2x single-B",
-        "Parker: US publicly quoted bonds and loans below 90 and yielding over 15% totalled $388bn as of end-November",
-        "Parker cites a statistic: 10-point-plus daily moves averaged about 20 issues a month through August and over 80 since",
-        "Parker: estimates put 2027 new issue from AI and related build-out at another $550bn",
-        "Parker: best relative value is probably US top-of-capital-structure opportunities in public and private markets"
-      ],
-      "kind": "podcast",
-      "one_liner": "An Oaktree distressed specialist sets out why the 2027-29 maturity wall, higher-for-longer rates and AI-driven supply could widen the stressed credit opportunity set, with direct relevance to HY, loans, CLOs and private credit.",
-      "published": "2026-12-23T17:00:00+00:00",
-      "recap": "Jared Parker, co-head of North America for Oaktree's global opportunity strategy, argues this maturity wall differs because much of the debt due in 2027-29 was issued in 2020-22, often in LBO structures built for near-zero base rates. Of roughly $1.7 trillion due, about half is direct lending, and he estimates perhaps 70% of the total is effectively B- or lower. With CCC spreads about twice single-B levels, much of it cannot be refinanced conventionally.\n\nHe expects more defaults, restructurings, equitizations and rescue financings, without predicting recession or a full distress cycle. He thinks tolerance for PIK and liability management exercises (LMEs) is fading: documents are tighter, lenders need to return capital and results have disappointed.\n\nSelling is becoming violent. Holders raising liquidity sell better-rated paper, adversely selecting their portfolios. Monthly issues moving more than 10 points in a day have risen from about 20 to over 80. Price declines can be gradual to 80 but severe below it, where CLO constraints bite and buyers are scarce.\n\nOaktree sees value in secured debt at the top of the capital structure, public and private, plus rescue loans, capital solutions and loan portfolios. The main risk to the thesis is that AI optimism and markets rebound, reopening funding.",
-      "score": 4,
-      "status": "ok",
-      "tags": [
         "credit",
-        "HY",
-        "leveraged loans",
-        "private credit",
-        "distressed",
-        "CLO",
-        "maturity wall",
-        "LME",
-        "rates",
-        "AI supply"
+        "leveraged finance",
+        "liability management",
+        "restructuring",
+        "private credit"
       ],
       "terms": [
-        "LBO -- leveraged buyout, an acquisition funded largely with debt",
-        "LME -- liability management exercise, an out-of-court transaction that restructures or re-ranks a borrower's debt",
-        "PIK -- payment-in-kind, interest paid by adding to principal or issuing more debt instead of cash",
-        "DIP -- debtor-in-possession financing, lending to a company during Chapter 11",
-        "SRT -- significant risk transfer, a transaction in which a bank transfers credit risk on a loan portfolio to investors to obtain capital relief",
-        "CLO -- collateralized loan obligation, a securitization backed mainly by leveraged loans",
-        "DPI -- distributions to paid-in capital, the cash a fund has returned relative to what investors contributed"
+        "LME -- liability management exercise",
+        "A&E -- amend and extend",
+        "PIK -- payment-in-kind, interest paid in additional debt rather than cash",
+        "BSL -- broadly syndicated loan",
+        "CLO -- collateralized loan obligation",
+        "DIP -- debtor-in-possession financing",
+        "1L/2L -- first lien / second lien",
+        "DQ list -- disqualified lender list"
       ],
       "tier": "credit",
-      "title": "Oaktree Gets Ready for the Biggest Debt Wall It\u2019s Ever Seen",
-      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/b96ce9b7-ffe5-4682-aa2f-b52801505ab6/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+      "title": "Jane\u2019s LME Addiction \u2014 K&E on LME 3.0, more runway and fewer mousetraps",
+      "url": "https://media.transistor.fm/7a325533/e0fd7107.mp3",
       "watch": [
-        "Refinancing progress on the 2027-29 maturities, especially B-/CCC and direct lending borrowers",
-        "CCC versus single-B spread gap in high yield and leveraged loans",
-        "Frequency of 10-point-plus one-day moves in bonds and loans",
-        "Defaults and equitizations versus further LMEs and PIK extensions",
-        "Development of a secondary market for private credit loans, alongside redemption gates",
-        "AI-related new issue supply in 2027 and any pullback in AI capex or equity valuations"
-      ]
-    },
-    "f4658b99-e57a-420d-a206-71e8d5e2d4d9": {
-      "feed_name": "Eurodollar University",
-      "implications": "The argument favours watching 2s5s across AUD, USD, EUR and GBP curves for a policy-error then easing path, rather than taking the equity rebound as an all-clear. For credit, Australian property-linked private credit is the pressure point to check for exposure, collateral valuation and fund gating risk.",
-      "key_claims": [
-        "Australian government 2s5s is about 13bp inverted, the deepest so far; it first inverted at the end of May and turned negative again in late October (host)",
-        "AMP's Shane Oliver raised recession probability from 40% to 55% (as cited by host)",
-        "AMP's Diana Mussina said Australia is in a mild recession now, with official confirmation not expected until mid-next year (as cited by host)",
-        "Unemployment rose from 4.1% at the start of the year to 4.9% in October, then 4.8% in November; 43,500 jobs were lost in October",
-        "Cotality: national home values down 8.5% from peak and 5.8% year on year in November; Sydney down almost 12% and Melbourne nearly 9%",
-        "Auction clearance was 41% in one recent week, the lowest since April 2020; other reporting put it nearer one third",
-        "Bathla Group had about A$3.3 billion of debt from more than 40 private credit funds; some funds restricted withdrawals (host)"
-      ],
-      "kind": "podcast",
-      "one_liner": "Australia's deepening 2s5s inversion, housing slump and rising unemployment are framed as an early warning for global growth, with direct links to rates curves and property-linked private credit.",
-      "published": "2026-12-23T12:00:00+00:00",
-      "recap": "The host asks whether Australia, long known for avoiding recessions, is now an early warning for the world. AMP chief economist Shane Oliver put recession risk at 40% in late November, then raised it to 55%. Deputy chief economist Diana Mussina said a mild recession is already under way, though official data would not confirm it until mid-next year.\n\nThe evidence offered: October job losses of 43,500 with only a modest November rebound, unemployment up from 4.1% to 4.9% before easing to 4.8%, and national home values 8.5% below peak in November, with weak auction clearance. The host links housing to private credit, citing developer Bathla Group's insolvency, about A$3.3 billion owed across more than 40 private credit funds, and fund withdrawal restrictions.\n\nThe market signal is the government 2s5s spread. It first inverted in late May, briefly uninverted in July, turned negative again in late October and is now about 13bp inverted, its deepest yet. The host reads this as markets allowing further near-term RBA hikes while expecting eventual reversal. Similar flat or inverted segments appear in US, German and UK curves despite the equity rebound.\n\nThe transmission channel is China: Australia's largest trading partner has weak domestic demand and relies on exports, leaving both exposed if global demand softens. The host cautions that no single signal is conclusive and recessions are only confirmed in hindsight.",
-      "score": 4,
-      "status": "ok",
-      "tags": [
-        "rates",
-        "yield curve",
-        "RBA",
-        "Australia",
-        "private credit",
-        "housing",
-        "China",
-        "commodities",
-        "macro"
-      ],
-      "terms": [
-        "RBA -- Reserve Bank of Australia, the country's central bank",
-        "2s5s -- the yield spread between five-year and two-year government bonds; negative means inverted"
-      ],
-      "tier": "plumbing",
-      "title": "Australia\u2019s Economic Crisis Is the Everything Crisis",
-      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/82768999/a826a911.mp3",
-      "watch": [
-        "Australia 2s5s spread beyond the current roughly 13bp inversion",
-        "RBA policy path and market pricing of hikes versus later cuts",
-        "Australian unemployment and employment prints over the next couple of months",
-        "Further withdrawal restrictions or defaults in Australian property private credit",
-        "2s5s inversions in US, German and UK curves",
-        "China export momentum and commodity prices"
+        "Whether filings tick up in 2027-28 as 2028 maturities approach",
+        "Refinancing or LME activity among 2021-22 vintage issuers with 2028 maturities",
+        "Spread of lower consent thresholds in post-LM credit documents",
+        "Use of deals away and possible pre-filing DIPs"
       ]
     }
   }
