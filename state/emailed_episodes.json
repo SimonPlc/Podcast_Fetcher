@@ -6061,6 +6061,37 @@
         "How the large hyperscaler capex estimate gets funded, particularly through debt issuance"
       ]
     },
+    "6b256ecd854d3b9f346fee66": {
+      "feed_name": "Unhedged",
+      "implications": "Background, not actionable. The one transferable idea is that an obligation payable only in a scarce settlement asset becomes more burdensome when that asset is hoarded or drained, a loose historical analogy for collateral or reserve squeezes (my framing, not the episode's).",
+      "key_claims": [
+        "Thatcher: the annual temple tax was a flat levy of about two days' wages, payable in high-silver-content Tyrian shekels, so other currencies had to be exchanged for a fee.",
+        "Hosts, citing a theory: a shortage of Tyrian shekels may have let money changers raise their price, increasing the real burden of a nominally fixed tax. This is speculative.",
+        "Hosts: Tiberius ran fiscal surpluses, accumulating provincial silver in the treasury, while a large trade deficit with places such as India drew silver out of the empire.",
+        "Thatcher: a silver shortage could have contributed to hardship in Judea, combined with Rome extracting revenue from people with very limited access to coin.",
+        "Thatcher: someone like Jesus may have paid 60-70% of earnings in taxes, a figure he says he has heard and finds reasonable."
+      ],
+      "kind": "podcast",
+      "one_liner": "A holiday history episode on Jesus and the Temple money changers, with a brief and speculative silver-squeeze angle but nothing on today's funding, rates or credit markets.",
+      "published": "2026-12-24T21:00:00+00:00",
+      "recap": "Unhedge is off for Christmas, so the feed carries an episode of the FT's The Story of Money, in which Gillian Tett and Robin Wigglesworth talk to Tom Thatcher, a scholar of the historical Jesus, about the cleansing of the Temple.\n\nThatcher describes a Jerusalem economy built around the Temple. Adult Jewish men paid an annual temple tax, about two days' wages, in Tyrian shekels, a high-purity silver coin. Pilgrims holding other currencies had to exchange them, for a fee. The Romans ruled through a high-priestly elite and contracted out tax collection. Thatcher suggests someone in Jesus' position may have lost 60 to 70 percent of earnings to taxes, with debt default potentially ending in slavery.\n\nThe hosts raise a market-squeeze theory: scarce shekels may have let money changers charge ever more for them, raising the real burden of a fixed tax. They add that Tiberius ran fiscal surpluses, gathering silver into the treasury, while imports from places such as India drained it abroad. Thatcher says shortage could have been part of the hardship, but had not previously considered the money-changer theory.\n\nHis own reading is that Jesus objected less to the individual money changers than to the whole institutional system. Jesus favoured a decentralised movement, treated wealth as God's and meant for good use, and would not fit a modern political label. The arrest and execution followed within a week.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "monetary history",
+        "silver",
+        "taxation",
+        "explainer",
+        "off-topic"
+      ],
+      "terms": [
+        "Tyrian shekel -- high-purity silver coin minted in Tyre, required for payment of the Jerusalem Temple tax"
+      ],
+      "tier": "credit",
+      "title": "From The Story of Money: Was Jesus an anticapitalist?",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b256ecd854d3b9f346fee66/media.mp3",
+      "watch": []
+    },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a legal-industry structural story with no money-market, rates, or credit market relevance for the reader's book.",
