@@ -1,3 +1,51 @@
 {
-  "queued": {}
+  "queued": {
+    "680836fa-0fbb-45f2-8690-e4bea19e6dfa": {
+      "feed_name": "The Julia La Roche Show",
+      "implications": "For your book, the relevant calls are higher front-end rates with a flatter curve, eventual renewed Fed securities buying, and weaker credit in CRE, corporates and consumer (especially auto) in 2027. Ginnie Mae servicer advance funding is a liquidity pressure point for non-bank counterparties, but these are opinions with little supporting data, not an immediate catalyst.",
+      "key_claims": [
+        "Whalen: the Fed will have to buy more securities as federal debt grows, despite internal debate over shrinking the balance sheet",
+        "Whalen: the short end is likely to rise, producing a flat yield curve until something breaks",
+        "Whalen: the 10-year yield is unlikely to go much higher over the next year or two, as moves above 5% have drawn buying",
+        "Whalen: residential mortgage rates likely stay around 7\u20137.5% for the time being",
+        "Whalen: mortgage volume will be under $2 trillion this year and probably $1.5\u20131.6 trillion next year, with refinancings about 25% of volume",
+        "Whalen: Ginnie Mae issuers must advance principal and interest on delinquent loans and lack a backstop; Fannie and Freddie reimburse after the fourth month",
+        "Whalen: credit will be an issue in 2027, led by CRE and corporate debt with consumers close behind, although Q3 bank credit costs were still falling slightly",
+        "Whalen: residential mortgages are only about 10% of bank assets; lending to non-depository financial institutions is the biggest growth area on bank balance sheets"
+      ],
+      "kind": "podcast",
+      "one_liner": "A retail-oriented year-end Q&A with useful views on Fed balance sheet growth, a flatter curve, 2027 credit stress and Ginnie Mae servicer liquidity, diluted by gold and stock-picking questions.",
+      "published": "2026-12-26T11:00:00+00:00",
+      "recap": "In the year's final episode of The Wrap, Chris Whalen answers viewer questions. On the Fed, he argues that Chair Kevin Warsh is an outsider facing a resistant FOMC majority who, despite strong administrative authority, must still govern by consensus. Although Warsh has raised shrinking the balance sheet, Whalen says rising federal debt will force the Fed to buy more securities. He warns of an eventual failed Treasury auction requiring emergency purchases, as in March 2020.\n\nFor 2027, he expects the short end to rise and the curve to flatten. He doubts the 10-year yield goes much higher, since buyers have tended to emerge above 5%, and sees mortgage rates around 7\u20137.5%. If something breaks, he expects the Fed to provide liquidity rather than tolerate deflation or sharply higher unemployment.\n\nOn housing finance, he explains that Ginnie Mae issuers must advance principal and interest on delinquent loans. Non-banks lack deposits to fund this, and there is no backstop comparable to the Fannie Mae and Freddie Mac reimbursement after the fourth month. Annaly, which Whalen owns, buys these securities and has no advancing obligation.\n\nOn credit, he sees stress spreading from lower-income households upward, led by commercial real estate and corporate debt, with consumers close behind. Auto loans are his clearest consumer warning sign. He also discusses counterparty risk, owner's equivalent rent, mortgage industry incomes, Argentina, gold miners and the gold standard.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "balance sheet",
+        "rates",
+        "mortgages",
+        "Ginnie Mae",
+        "mortgage REITs",
+        "credit outlook",
+        "gold"
+      ],
+      "terms": [
+        "OER -- Owners' Equivalent Rent, the CPI measure of the implied rent homeowners would pay to live in their own homes",
+        "FOMC -- Federal Open Market Committee, the Federal Reserve body that sets monetary policy",
+        "REIT -- Real Estate Investment Trust, a pass-through vehicle that must distribute at least 90% of taxable income to shareholders",
+        "Ginnie Mae -- Government National Mortgage Association, which guarantees securities backed by government-insured loans such as FHA, VA and USDA mortgages",
+        "Exposure at default -- the Basel estimate of the amount owed when a borrower defaults, including expected drawdowns of undrawn commitments"
+      ],
+      "tier": "broad",
+      "title": "#450 Chris Whalen: 2027 Stress Moves Up the K, Why I'm Buying Annaly & Gold Is Closer to the Bottom",
+      "url": "https://traffic.megaphone.fm/APO9833998058.mp3",
+      "watch": [
+        "Q4 bank earnings for a turn higher in credit costs, especially at consumer lenders",
+        "Auto loan delinquencies, plus CRE and corporate credit deterioration",
+        "Warsh's Fed task forces and any decision on balance sheet size",
+        "Liquidity strain at non-bank Ginnie Mae issuers if delinquencies rise",
+        "Demand for 10-year Treasuries if yields move above 5%"
+      ]
+    }
+  }
 }
