@@ -780,6 +780,49 @@
       "url": "https://traffic.libsyn.com/secure/macrohive/MH_w_BRANKO_.mp3?dest-id=1929056",
       "watch": []
     },
+    "19e9f06f-f57e-453d-83dd-7c8f41e136ce": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "Background, not actionable for financing, repo or credit. The nearest hooks are the panel's observation that AI risk now spills into fixed income, and portable alpha's growth as a possible source of demand for synthetic, cash-efficient beta (my inference, not discussed as a financing theme).",
+      "key_claims": [
+        "Carver: on a volatility-adjusted basis, the biggest year-to-date decliners were short-end rates, including German Schatz, three-year Italian bonds, US two-year and Fed funds.",
+        "Moore: one, three, six and twelve month crossover signals were all positive this year, with three and six months best.",
+        "Moore: short-term interest rates were profitable for trend, while EM-leaning interest rate swaps such as Polish and South African were choppier.",
+        "Baltas: carry performed well in commodities and FX, while rates carry underperformed.",
+        "Kaminski: AI risk is now affecting fixed income, energy and copper, not only equities.",
+        "Kaminski: replication tracking error to the CTA index can be cut to perhaps 3-4% at best, with about 5% realised in their research.",
+        "Moore: a 10-vol trend programme typically leaves about 80% in cash, which supports recapitalising the beta leg in portable alpha."
+      ],
+      "kind": "podcast",
+      "one_liner": "A year-end trend-following/CTA roundtable that is mainly about managed-futures performance and allocation, with only brief rates and carry colour and nothing on funding, repo or credit.",
+      "published": "2026-12-26T05:00:00+00:00",
+      "recap": "In the first of two year-end episodes, recorded on 4 December, Niels Kaastrup-Larsen and co-hosts review a year they call strong for trend following, with wide dispersion between managers driven by market selection, speed and strategy mix.\n\nSlower signals generally did better, though faster ones added diversification, including earlier entry into oil and long-dollar trends. Energy was a major driver. In rates, Rob Carver said short-end futures such as German Schatz and US two-year showed the largest volatility-adjusted declines, while carry makes fixed-income trends harder to capture. Harry Moore found short-term rates profitable but EM-leaning swaps choppier. Nick Baltas said carry worked across commodities and FX, with rates the laggard.\n\nOn whether 2026 resembles 2000, Katie Kaminski noted AI now moves bonds, energy and copper, and flagged softening commodity and equity signals. Baltas said earnings and free cash flow give more support today, and did not expect a major burst in 2027.\n\nThe panel then debated allocation size, with behavioural and tracking-error constraints keeping it small. It also covered index replication, which Kaminski put at roughly 5% realised tracking error, and risk sizing amid frequent V-shaped reversals.\n\nMoore closed by pitching portable alpha: layering trend on equity or bond exposure, using its liquidity and low cash usage to meet margin calls in drawdowns. The transcript cuts off during that discussion.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "CTA",
+        "trend following",
+        "systematic",
+        "rates",
+        "carry",
+        "portable alpha",
+        "AI bubble"
+      ],
+      "terms": [
+        "CTA -- Commodity Trading Advisor, commonly used for managed-futures and trend-following managers",
+        "QIS -- Quantitative Investment Strategies, typically bank-structured systematic strategies",
+        "Carry -- return earned from holding a position if prices are unchanged",
+        "Backwardation -- futures curve where later-dated contracts trade below nearer ones",
+        "Portable alpha -- overlaying an alpha strategy on a separately held market (beta) exposure, usually obtained with derivatives",
+        "Tracking error -- volatility of the return difference between a portfolio and its benchmark"
+      ],
+      "tier": "quant",
+      "title": "SI432: Is 2026 the New 2000? - Group Conversation Part 1",
+      "url": "https://episodes.captivate.fm/episode/19e9f06f-f57e-453d-83dd-7c8f41e136ce.mp3",
+      "watch": [
+        "Whether an AI-led equity unwind spills further into rates and commodities",
+        "Uptake of portable alpha and total portfolio approach mandates, including the rumoured large US pension allocation to trend"
+      ]
+    },
     "1a0c46bd-ef76-4ca9-8223-f22236ba2729": {
       "feed_name": "Eurodollar University",
       "implications": "Largely background macro narrative for an HK repo/credit trader, but the throughline -- that energy-driven dollar demand is tightening offshore dollar funding conditions unevenly by country -- is relevant context for cross-currency basis, EM local-currency financing costs, and gauging risk appetite in dollar funding markets rather than a direct repo/SOFR catalyst.",
