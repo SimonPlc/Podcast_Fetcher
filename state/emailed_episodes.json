@@ -1147,6 +1147,50 @@
       "title": "What Everyone Gets Wrong About the Economic Problems in Europe",
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/201de292-b347-44a2-8ad4-b4dc016defab/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83"
     },
+    "21c2926f-2f47-4027-a395-008e73f3f76e": {
+      "feed_name": "Eurodollar University",
+      "implications": "Treat SoftBank and AI-infrastructure exposure as a widening credit and counterparty theme: check SoftBank CDS and bond collateral haircuts, TRS or margin-financing exposure to AI-linked names, and lending that relies on NVIDIA backstops or terminable offtake contracts. No direct repo or rates catalyst is identified.",
+      "key_claims": [
+        "Per Bloomberg, as cited by the host, SoftBank has put SB Energy's IPO on hold pending better market conditions",
+        "NVIDIA's credit backstop for the Ohio project is up to $105 billion, linked to SB Energy's ability to finance and complete the infrastructure",
+        "The cost of insuring SoftBank debt rose to its highest since 2009, on concern over AI exposure including OpenAI, according to the host",
+        "Nscale reportedly needs at least $30 billion in debt and equity; its roughly $44.6 billion, six-year Anthropic contract can be terminated if financing or delivery conditions are not met",
+        "Nscale has paused West Virginia construction and postponed its IPO to next year",
+        "Rowan Digital Infrastructure paused a 400MW Texas data centre after a state grid audit created uncertainty over full grid connection"
+      ],
+      "kind": "podcast",
+      "one_liner": "A podcast narrative on AI data-centre financing stress (SoftBank, Nscale, NVIDIA backstops) that matters as a credit-cycle and counterparty-risk signal, though it is light on spreads, deal structures or funding-market detail.",
+      "published": "2026-12-27T19:06:20+00:00",
+      "recap": "The host argues that AI infrastructure's constraint is shifting from demand to financing. Citing Bloomberg, he says SoftBank has paused the IPO of SB Energy, which leads a massive Ohio data-centre development with a headline ambition of around half a trillion dollars. An NVIDIA credit backstop of up to $105 billion is tied to SB Energy's ability to finance and complete the infrastructure.\n\nStrain is visible elsewhere. NVIDIA-backed Nscale pushed its IPO into next year, paused construction on a West Virginia project for Anthropic, and reportedly needs at least $30 billion of debt and equity. Its Anthropic contract, about $44.6 billion over six years, is terminable if financing or delivery conditions are missed. Rowan Digital paused a 400MW Texas project after a grid audit.\n\nSoftBank's default-insurance cost has reached its highest since 2009, its bonds trade at junk, and its shares have fallen sharply. It also forfeited a substantial portion of deposits on surplus power equipment.\n\nThe argument is that spending precedes revenue, so weaker funding markets, power delays and contract exit clauses can reinforce each other. Vendor support from NVIDIA makes the system more sensitive to confidence. Caterpillar's sharp fall from its peak is offered as a real-economy proxy. The host stresses that AI may remain transformative while individual projects and investors still lose money.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "AI infrastructure",
+        "SoftBank",
+        "CDS",
+        "vendor financing",
+        "private credit",
+        "data centres"
+      ],
+      "terms": [
+        "CDS -- credit default swap, a derivative that pays out if a reference borrower suffers a credit event, used to insure or trade default risk",
+        "IPO -- initial public offering, the first sale of a company's shares to public investors",
+        "Neocloud -- a specialist provider that rents GPU computing capacity, mainly to AI developers",
+        "Vendor financing -- funding or credit support provided by a supplier to help a customer buy its products",
+        "Credit backstop -- a commitment by a third party to support a borrower's obligations if it cannot meet them"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: The World\u2019s Largest AI Data Center Can\u2019t Get Funding",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/2c83033d/e5180618.mp3",
+      "watch": [
+        "SoftBank CDS spreads and bond pricing",
+        "Whether SB Energy revives its IPO or finds alternative financing for the Ohio project",
+        "Nscale's debt and equity raise of at least $30 billion and its NVIDIA backstop arrangement",
+        "Further data-centre construction pauses and grid-connection delays",
+        "AI-related IPO market conditions and Caterpillar as a sentiment proxy"
+      ]
+    },
     "22191774-c2bd-45cf-9ecf-0cfaf566e400": {
       "feed_name": "Eurodollar University",
       "implications": "No direct repo/funding content, but the vendor-financing and bank-reluctance narrative is an early qualitative signal worth tracking for leveraged-finance and private-credit exposure to data-center/AI borrowers, and a reversing wealth effect plus weakening low-end consumer could eventually feed into HY/leveraged loan spread and credit-cycle positioning.",
@@ -7485,6 +7529,41 @@
       "tier": "macro",
       "title": "Robinhood & Lighter: Why Wall Street Is Moving Onchain",
       "url": "https://traffic.megaphone.fm/BWG4696299284.mp3"
+    },
+    "87c2503a-0230-11f2-b3f9-7bf1cfb1de7e": {
+      "feed_name": "Monetary Matters",
+      "implications": "Background, not actionable for financing or rates. The French political-risk view is an equity argument, so check OAT spreads, French bank CDS and funding levels independently before reading anything into it for credit.",
+      "key_claims": [
+        "Leo (Aurelion): French yields have risen significantly and political instability has made BNP Paribas and Societe Generale cheap; he expects the overhang to persist until the election",
+        "Leo: the two banks can grow revenue about 3-4% a year, with cost cuts and buybacks lifting earnings per share growth much higher",
+        "Leo: gold has struggled because higher rates favour bonds; Aurelion wants momentum to return before adding",
+        "Leo: oil is roughly fairly priced around $77-80; a spike toward $100 is possible if Iran issues recur"
+      ],
+      "kind": "podcast",
+      "one_liner": "Mostly a thematic equity stock-picking interview (pet drugs, offshore drilling, electronic shelf labels, uranium, space, med tech), with only a brief, qualitative angle on French political risk and bank valuations that touches your credit/rates book.",
+      "published": "2026-12-27T20:03:00+00:00",
+      "recap": "Jack of Monetary Matters interviews Leo Pierre Trudeau of Aurelion Research about trade ideas for 2027. Aurelion reports its long-only index up 108% before fees since July 2025.\n\nThe ideas are mainly equities. Pet drug makers Zoetis and Elanco are pitched on AI-assisted drug discovery and an expected industry trough in 2027. Offshore driller Transocean rests on ageing rigs, little new supply and oil reserve restocking. Aurelion has exited tankers because of heavy new-build ordering. Other picks are VusionGroup (electronic shelf labels), Cameco and Yellow Cake (utilities securing uranium), MDA Space, and Boston Scientific after a sharp selloff.\n\nThe relevant section for you is France. Leo says rising French yields and political instability have cheapened Societe Generale and BNP Paribas. He argues unrest is recurrent in France, the overhang should clear after the election that ends Macron's tenure, and the banks are diversified. Earnings growth would come from modest revenue growth, AI-enabled cost cuts and buybacks. The host notes French CDS are also rising. No spread, funding or capital analysis is offered.\n\nOn macro, Aurelion is waiting for momentum before adding to gold, citing higher rates, and sees oil as fairly priced near $80. It considers the AI semiconductor trade too hard to call.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "equities",
+        "thematic",
+        "France",
+        "European banks",
+        "commodities",
+        "healthcare"
+      ],
+      "terms": [
+        "CDS -- credit default swap, a derivative that transfers the credit risk of a reference borrower from protection buyer to protection seller",
+        "CRO -- contract (clinical) research organization, which runs drug testing and clinical trials for drug developers"
+      ],
+      "tier": "plumbing",
+      "title": "16 Trades For 2027 Beyond AI (From Stockpicking Team up 109%) | Aurelion Research\u2019s L\u00e9o-Pierre Trudel",
+      "url": "https://traffic.megaphone.fm/EWWMN7047694300.mp3",
+      "watch": [
+        "French election campaign and its effect on French sovereign yields and CDS",
+        "Funding and credit spreads of BNP Paribas and Societe Generale"
+      ]
     },
     "88dcd550-e5ec-4416-9abe-e870f27d8458": {
       "feed_name": "Eurodollar University",

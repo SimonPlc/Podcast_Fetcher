@@ -1,5 +1,49 @@
 {
   "queued": {
+    "21c2926f-2f47-4027-a395-008e73f3f76e": {
+      "feed_name": "Eurodollar University",
+      "implications": "Treat SoftBank and AI-infrastructure exposure as a widening credit and counterparty theme: check SoftBank CDS and bond collateral haircuts, TRS or margin-financing exposure to AI-linked names, and lending that relies on NVIDIA backstops or terminable offtake contracts. No direct repo or rates catalyst is identified.",
+      "key_claims": [
+        "Per Bloomberg, as cited by the host, SoftBank has put SB Energy's IPO on hold pending better market conditions",
+        "NVIDIA's credit backstop for the Ohio project is up to $105 billion, linked to SB Energy's ability to finance and complete the infrastructure",
+        "The cost of insuring SoftBank debt rose to its highest since 2009, on concern over AI exposure including OpenAI, according to the host",
+        "Nscale reportedly needs at least $30 billion in debt and equity; its roughly $44.6 billion, six-year Anthropic contract can be terminated if financing or delivery conditions are not met",
+        "Nscale has paused West Virginia construction and postponed its IPO to next year",
+        "Rowan Digital Infrastructure paused a 400MW Texas data centre after a state grid audit created uncertainty over full grid connection"
+      ],
+      "kind": "podcast",
+      "one_liner": "A podcast narrative on AI data-centre financing stress (SoftBank, Nscale, NVIDIA backstops) that matters as a credit-cycle and counterparty-risk signal, though it is light on spreads, deal structures or funding-market detail.",
+      "published": "2026-12-27T19:06:20+00:00",
+      "recap": "The host argues that AI infrastructure's constraint is shifting from demand to financing. Citing Bloomberg, he says SoftBank has paused the IPO of SB Energy, which leads a massive Ohio data-centre development with a headline ambition of around half a trillion dollars. An NVIDIA credit backstop of up to $105 billion is tied to SB Energy's ability to finance and complete the infrastructure.\n\nStrain is visible elsewhere. NVIDIA-backed Nscale pushed its IPO into next year, paused construction on a West Virginia project for Anthropic, and reportedly needs at least $30 billion of debt and equity. Its Anthropic contract, about $44.6 billion over six years, is terminable if financing or delivery conditions are missed. Rowan Digital paused a 400MW Texas project after a grid audit.\n\nSoftBank's default-insurance cost has reached its highest since 2009, its bonds trade at junk, and its shares have fallen sharply. It also forfeited a substantial portion of deposits on surplus power equipment.\n\nThe argument is that spending precedes revenue, so weaker funding markets, power delays and contract exit clauses can reinforce each other. Vendor support from NVIDIA makes the system more sensitive to confidence. Caterpillar's sharp fall from its peak is offered as a real-economy proxy. The host stresses that AI may remain transformative while individual projects and investors still lose money.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "credit",
+        "AI infrastructure",
+        "SoftBank",
+        "CDS",
+        "vendor financing",
+        "private credit",
+        "data centres"
+      ],
+      "terms": [
+        "CDS -- credit default swap, a derivative that pays out if a reference borrower suffers a credit event, used to insure or trade default risk",
+        "IPO -- initial public offering, the first sale of a company's shares to public investors",
+        "Neocloud -- a specialist provider that rents GPU computing capacity, mainly to AI developers",
+        "Vendor financing -- funding or credit support provided by a supplier to help a customer buy its products",
+        "Credit backstop -- a commitment by a third party to support a borrower's obligations if it cannot meet them"
+      ],
+      "tier": "plumbing",
+      "title": "BREAKING: The World\u2019s Largest AI Data Center Can\u2019t Get Funding",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/2c83033d/e5180618.mp3",
+      "watch": [
+        "SoftBank CDS spreads and bond pricing",
+        "Whether SB Energy revives its IPO or finds alternative financing for the Ohio project",
+        "Nscale's debt and equity raise of at least $30 billion and its NVIDIA backstop arrangement",
+        "Further data-centre construction pauses and grid-connection delays",
+        "AI-related IPO market conditions and Caterpillar as a sentiment proxy"
+      ]
+    },
     "680836fa-0fbb-45f2-8690-e4bea19e6dfa": {
       "feed_name": "The Julia La Roche Show",
       "implications": "For your book, the relevant calls are higher front-end rates with a flatter curve, eventual renewed Fed securities buying, and weaker credit in CRE, corporates and consumer (especially auto) in 2027. Ginnie Mae servicer advance funding is a liquidity pressure point for non-bank counterparties, but these are opinions with little supporting data, not an immediate catalyst.",
