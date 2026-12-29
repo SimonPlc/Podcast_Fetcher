@@ -6299,6 +6299,42 @@
       "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b256ecd854d3b9f346fee66/media.mp3",
       "watch": []
     },
+    "6b25715cad7843f3895d591f": {
+      "feed_name": "Unhedged",
+      "implications": "Background, not actionable. The only loose links are the fiscal cost of pass-through tax breaks and seller financing of baby-boomer business transfers, and the episode draws no rates or credit market conclusions from either.",
+      "key_claims": [
+        "Zidar: collective wealth of 'everywhere millionaires' is in the mid-$60 trillions at end-2025, versus about $6 trillion for the Forbes 400",
+        "Zidar: private business owners account for about half of the rise in the top 1% share",
+        "Zidar: owners' share of the pie at top-owned private firms rose from 37% in 2001 to about 50% two decades later",
+        "Zidar: productivity per worker at these firms rose from $34,000 to $52,000, with $15,000 of the gain going to owners and $3,000 to workers",
+        "Zidar: the pass-through tax cut cost about $1 trillion, cutting the effective top rate from 37% to below 30%, and was a big part of why Medicaid was cut",
+        "Zidar: the US statutory corporate rate fell from 35% to 21% in 2017; he favours the mid-to-high 20s",
+        "Zidar: only about a quarter of everywhere millionaires inherited their business"
+      ],
+      "kind": "podcast",
+      "one_liner": "A US wealth-inequality and tax-policy interview about private business owners, with no direct link to funding, rates markets or credit instruments.",
+      "published": "2026-12-29T21:00:00+00:00",
+      "recap": "This FT episode, a rebroadcast of The Economics Show with Samaya Keynes, features economist Owen Zidar discussing his book with Eric Zwick, Everywhere Millionaire. Zidar argues that the US rich are far broader than tech billionaires: owners of private businesses such as fast-food franchises or plumbing firms, usually built over decades. The typical one is a 62-year-old, college-educated, married white man, though most did not inherit the business.\n\nHe says centimillionaire business owners have quadrupled since 2000, inflation-adjusted, helped by the late-1980s tax reform that favoured pass-through structures, where profits are taxed as the owner's personal income. About half the rise in the top 1% share traces to these owners.\n\nOn policy, he argues the tax debate focuses too narrowly on billionaires when everywhere millionaires hold about ten times the Forbes 400's wealth. He proposes returning the individual income tax code to 1997 levels, raising the corporate rate to the mid-to-high 20s, possibly considering a VAT, and scrapping the pass-through deduction, which he says produced little investment or employment.\n\nThe second half covers who becomes an entrepreneur. Early career experience matters more than money on hand before founding; studying early employees at firms that went public, he found extra IPO wealth did not materially raise later founding rates. He suggests aspiring owners consider buying businesses from retiring baby boomers using seller financing.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "tax policy",
+        "pass-through businesses",
+        "wealth inequality",
+        "entrepreneurship",
+        "fiscal"
+      ],
+      "terms": [
+        "VAT -- value-added tax, a consumption tax levied on the value added at each stage of production and distribution",
+        "IPO -- initial public offering, a company's first sale of shares to the public",
+        "Pass-through business -- a business whose profits are taxed as the owners' personal income rather than at the corporate level",
+        "Seller financing -- an arrangement in which the seller of a business funds part of the purchase price and is paid over time"
+      ],
+      "tier": "credit",
+      "title": "From The Economics Show: The right way to tax the rich",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b25715cad7843f3895d591f/media.mp3",
+      "watch": []
+    },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a legal-industry structural story with no money-market, rates, or credit market relevance for the reader's book.",
