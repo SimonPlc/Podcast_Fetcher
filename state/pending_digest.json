@@ -1,89 +1,54 @@
 {
   "queued": {
-    "80669656-1f9a-4e07-a2c8-b81ed9d6019a": {
-      "feed_name": "Macro Musings",
-      "implications": "Background rather than a trade trigger, but the balance sheet task force is a medium-term risk to the ample-reserves regime. A move toward a leaner, demand-driven system could change repo pricing, front-end volatility and the value of interbank and central bank liquidity access.",
+    "746ad534-e58b-4a55-9e63-ce491b1c8567": {
+      "feed_name": "Eurodollar University",
+      "implications": "Supports testing your front-end view against a scenario where priced or signalled Fed hikes fail to materialise or are later reversed, and watching credit for further widening. It is a directional narrative from two commentators, with no repo or funding analysis and no timing signal.",
       "key_claims": [
-        "Beckworth: Warsh has already delivered a much shorter FOMC statement, a change to the number of meetings and new task forces, though the verdict on Warsh's tenure is still out.",
-        "Beckworth: the balance sheet task force brings in people from both sides of the debate; Jeremy Stein, Raghuram Rajan and Karen Dynan were named.",
-        "Beckworth: the lack of a robust US interbank market is a financial stability risk that can turn the Fed into a lender of first resort.",
-        "Beckworth: ample reserves help in a crisis, but over time encourage more short-term runnable funding and greater fragility.",
-        "Beckworth: central banks globally are moving from large floor systems toward demand-driven ones, and 2026 may prove an inflection point for the Fed.",
-        "Beckworth: liquidity regulation can impair the Fed's control of interest rates (citing Bill Nelson), and its value beyond capital and supervision is an open question.",
-        "Beckworth: inflation has stalled above target and drifted up somewhat; he sees it as the main issue for at least the first half of 2027 and worries that persistent primary deficits could be financed through inflation."
+        "Hosts: credit spreads are widening, the dollar is surging and multiple yield curves are moving toward inversion.",
+        "Jeff: the US Treasury curve is only slightly inverted around two to three years and basically flat up front; Australia's is more inverted.",
+        "Jeff: the S&P Global services PMI fell from near 60 in September to below 52 in December's preliminary reading; he treats below 53 as recession-conversation territory.",
+        "Jeff: ADP weekly employment peaked in September and has dropped off sharply over the last four to six weeks.",
+        "Jeff: Canadian GDP was negative or zero in three of the last four months and looks likely to be negative for Q4.",
+        "Jeff: European diesel demand is on pace to be worse than in 2020.",
+        "Jeff: the last BLS payroll report was negative, with private jobs barely positive.",
+        "Steve: the Fed may hike at its next meeting, and higher rates would pass into already-high credit card rates.",
+        "Steve: entry-level home demand has fallen sharply, and builders lack the construction backlog that cushioned employment after 2022."
       ],
       "kind": "podcast",
-      "one_liner": "A year-end retrospective, not a market catalyst, but its core argument about shrinking the Fed's balance sheet and changing its operating system goes directly to repo, reserves and front-end funding.",
-      "published": "2026-12-28T10:00:00+00:00",
-      "recap": "In this year-end Macro Musings, Peter Conti-Brown interviews regular host David Beckworth about 2026. Beckworth says Kevin Warsh changed the Fed faster than he expected, citing a much shorter FOMC statement, a change to the number of meetings and new task forces, while stressing that the verdict is still out.\n\nThe most relevant section covers the balance sheet. Beckworth argues that the US lacks a robust interbank market, which should be banks' first line of liquidity defence; without one, the Fed risks becoming lender of first resort. He supports QE and ample reserves in a crisis. Over the long run, however, he argues that abundant liquid assets encourage banks to fund with more short-term runnable debt, leaving the system more fragile. He sees central banks moving from large floor systems toward demand-driven ones, with the Fed now joining that conversation. The endpoint is unclear.\n\nThe discussion also covers liquidity regulation, which Beckworth says can complicate policy implementation. Drawing on work by Stephan Luck, Sergio Correia and Emil Verner, he questions how much it adds beyond capital adequacy and good supervision, since that research points toward solvency as the central problem.\n\nHe calls persistent inflation the year's main macro story and expects it to dominate at least early 2027, with projected primary deficits a further worry. Other topics include Fed independence, the regional Reserve Banks, AI, and payments, where his enthusiasm for stablecoins has cooled and tokenized deposits may matter more.",
+      "one_liner": "A cross-market growth-scare argument resting on curve inversion, widening credit spreads, a stronger dollar and rolling-over data, relevant to your rates view though light on repo and funding detail.",
+      "published": "2026-12-28T12:00:00+00:00",
+      "recap": "Jeff (apparently Jeff Snider) and Steve argue that the equity holiday bounce hides a fast loss of economic momentum that bond and commodity markets are already pricing. They cite a surging dollar, wider credit spreads and curves flattening or inverting. Australia's is more deeply inverted, while the US Treasury curve is flat up front and only slightly inverted around the two-to-three-year area. Inversion, they stress, signals rising recession probability, not timing or certainty.\n\nTheir explanation is a mini-cycle: the energy shock prompted front-loaded activity and hiring, which is now being paid back. Evidence includes ADP weekly private payrolls dropping sharply in recent weeks, the S&P Global services PMI falling from near 60 in September to below 52 in December's preliminary reading, and Canadian GDP flat or negative in three of the last four months. Falling copper and oil prices, weak European diesel demand and builds in US fuel inventories suggest demand destruction. Anecdotally, Orlando venues and roads seemed unusually quiet.\n\nHousing is the key risk. Entry-level demand has dropped, and unlike 2022, builders lack a large construction backlog to sustain employment. Indebted, job-worried consumers may retrench after the holidays, especially if Fed hikes feed into card rates and stock volatility erodes wealth effects. The open question is whether the economy merely returns to its weak prior trend or falls well below it.",
       "score": 4,
       "status": "ok",
       "tags": [
+        "rates",
+        "yield curve",
+        "growth scare",
         "Fed",
-        "balance sheet",
-        "reserves",
-        "operating system",
-        "funding",
-        "liquidity regulation",
-        "Warsh"
+        "credit spreads",
+        "housing",
+        "commodities",
+        "labor"
       ],
       "terms": [
-        "FOMC -- Federal Open Market Committee, the Fed's monetary policy-setting body",
-        "QE -- quantitative easing, central bank asset purchases that expand its balance sheet and reserves",
-        "Floor system -- an operating framework in which reserves are plentiful enough that the rate paid on reserves anchors short-term market rates",
-        "Demand-driven system -- an operating framework in which the quantity of reserves is largely set by banks' demand, typically through central bank lending or repo operations",
-        "Lender of last resort -- the central bank's role of providing emergency liquidity when other sources are unavailable"
+        "PMI -- Purchasing Managers' Index, a survey-based diffusion index of business activity",
+        "ADP -- Automatic Data Processing, a payroll firm that publishes private-sector employment estimates",
+        "BLS -- US Bureau of Labor Statistics",
+        "NBER -- National Bureau of Economic Research, which dates US recessions",
+        "Crack spread -- the price difference between crude oil and the refined products made from it",
+        "Beveridge curve -- the relationship between job vacancies and unemployment"
       ],
       "tier": "plumbing",
-      "title": "2026 Macro Musings Retrospective",
-      "url": "https://traffic.libsyn.com/secure/macromusings/MM-575-PeterConti-Brown-Podcast-Use.mp3?dest-id=865793",
+      "title": "Christmas Shopping...",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/3991347f/391ee2c0.mp3",
       "watch": [
-        "Recommendations from the Fed's balance sheet task force, including any move toward a demand-driven operating system",
-        "Fed officials' speeches on shrinking the balance sheet, including Lorie Logan's",
-        "Proposed changes to liquidity regulation that would affect banks' demand for reserves",
-        "The Fed's inflation and communication task forces",
-        "Whether inflation resumes falling in the first half of 2027",
-        "Adoption of tokenized deposits relative to stablecoins"
-      ]
-    },
-    "b05636f2-884a-4382-a25f-b52a015146f8": {
-      "feed_name": "Odd Lots",
-      "implications": "Background, not actionable. The useful habit for a financing book is to map who must deliver settlement money to whom, which assets stop behaving like cash under stress (mortgage bonds in repo in 2008), and where a central bank backstop sits.",
-      "key_claims": [
-        "Aldasoro (BIS, personal views): central bank swap lines put a floor under dollar funding costs and help keep the global dollar system together",
-        "Aldasoro: thinking through balance sheets and the settlement constraint gives an educated guess of where funding pressure will show up next",
-        "Greeley: money is hierarchical; what counts as cash differs for households (bank deposits, notes), banks (Fed reserves) and the rest of the world (Fed reserves and deposits at US banks)",
-        "A host: in 2008, assets treated as cash-like, such as mortgage bonds repoed at very small haircuts, came into doubt and lost that quality",
-        "Greeley, citing Mehrling via Zoltan Pozsar: \"liquidity kills you quick\""
-      ],
-      "kind": "podcast",
-      "one_liner": "An accessible tribute to Perry Mehrling's \"money view\", the balance-sheet framework behind much thinking on repo, dealer intermediation, central bank backstops and dollar funding: educational rather than market-moving.",
-      "published": "2026-12-28T09:00:00+00:00",
-      "recap": "Odd Lots pays tribute to economic historian Perry Mehrling, who died unexpectedly in October. His money view treats the economy as interlocking balance sheets of promises to pay, where the binding question is whether each agent can settle when payment falls due.\n\nI\u00f1aki Aldasoro of the BIS, speaking personally, says Mehrling started from money as a means of settlement rather than a store of value or medium of exchange. The framework does not dictate answers, but helps locate where pressure for settlement assets will appear next, whether in March 2020 margin calls, stablecoins or central bank swap lines, which he says put a floor under dollar funding costs and help hold the global dollar system together. He highlights The New Lombard Street and its idea of the Fed as dealer of last resort.\n\nHistorian Brendan Greeley stresses the hierarchy of money: what counts as cash depends on where you stand. Bank deposits serve households, Fed reserves serve banks, and the definition shifts over time. Money is liquidity rather than wealth, and 2008 was a moment when that liquidity vanished. Greeley also draws out Mehrling's recurring tension between scarcity and elasticity, illustrated with colonial America's workarounds to deliberately scarce money.\n\nA third segment with Nathan Tankus begins, but the supplied transcript cuts off almost immediately.",
-      "score": 4,
-      "status": "ok",
-      "tags": [
-        "money view",
-        "repo",
-        "dollar funding",
-        "central banks",
-        "swap lines",
-        "explainer"
-      ],
-      "terms": [
-        "BIS -- Bank for International Settlements, an institution owned by central banks that supports their cooperation on monetary and financial stability",
-        "Money view -- Perry Mehrling's framework analysing the economy as interlocking balance sheets and payment commitments, with liquidity and settlement at the centre",
-        "Settlement constraint -- the requirement that an agent's cash inflows and available means of payment cover its cash outflows when they fall due",
-        "Dealer of last resort -- a central bank backstopping market liquidity by standing ready to buy, or lend against, securities when private dealers will not",
-        "Central bank swap line -- an agreement between central banks to exchange currencies, allowing one to lend the other's currency to its domestic banks",
-        "Haircut -- the discount applied to collateral value when determining how much can be borrowed against it"
-      ],
-      "tier": "plumbing",
-      "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
-      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/b05636f2-884a-4382-a25f-b52a015146f8/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-      "watch": [
-        "Whether any of Mehrling's unfinished book, of which a few chapters exist, is published",
-        "How the money view is applied to stablecoins, atomic settlement and the unbundling of money and payments, which Aldasoro cites as live questions"
+        "Fed decision at the next meeting, where the hosts see a hike as a realistic possibility",
+        "Whether ADP weekly private payrolls turn negative, as Steve expects",
+        "January-February consumer spending and layoffs after the holidays",
+        "Residential construction job losses as builders finish existing homes",
+        "Further credit spread widening and deeper curve inversion",
+        "Weekly US energy inventory builds",
+        "Canadian Q4 GDP"
       ]
     }
   }

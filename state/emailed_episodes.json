@@ -6527,6 +6527,57 @@
       "title": "SI417: What Happens When AI Starts Trading the Markets ft. Rob Carver",
       "url": "https://episodes.captivate.fm/episode/74440db5-011d-46ec-8298-a746c3628802.mp3"
     },
+    "746ad534-e58b-4a55-9e63-ce491b1c8567": {
+      "feed_name": "Eurodollar University",
+      "implications": "Supports testing your front-end view against a scenario where priced or signalled Fed hikes fail to materialise or are later reversed, and watching credit for further widening. It is a directional narrative from two commentators, with no repo or funding analysis and no timing signal.",
+      "key_claims": [
+        "Hosts: credit spreads are widening, the dollar is surging and multiple yield curves are moving toward inversion.",
+        "Jeff: the US Treasury curve is only slightly inverted around two to three years and basically flat up front; Australia's is more inverted.",
+        "Jeff: the S&P Global services PMI fell from near 60 in September to below 52 in December's preliminary reading; he treats below 53 as recession-conversation territory.",
+        "Jeff: ADP weekly employment peaked in September and has dropped off sharply over the last four to six weeks.",
+        "Jeff: Canadian GDP was negative or zero in three of the last four months and looks likely to be negative for Q4.",
+        "Jeff: European diesel demand is on pace to be worse than in 2020.",
+        "Jeff: the last BLS payroll report was negative, with private jobs barely positive.",
+        "Steve: the Fed may hike at its next meeting, and higher rates would pass into already-high credit card rates.",
+        "Steve: entry-level home demand has fallen sharply, and builders lack the construction backlog that cushioned employment after 2022."
+      ],
+      "kind": "podcast",
+      "one_liner": "A cross-market growth-scare argument resting on curve inversion, widening credit spreads, a stronger dollar and rolling-over data, relevant to your rates view though light on repo and funding detail.",
+      "published": "2026-12-28T12:00:00+00:00",
+      "recap": "Jeff (apparently Jeff Snider) and Steve argue that the equity holiday bounce hides a fast loss of economic momentum that bond and commodity markets are already pricing. They cite a surging dollar, wider credit spreads and curves flattening or inverting. Australia's is more deeply inverted, while the US Treasury curve is flat up front and only slightly inverted around the two-to-three-year area. Inversion, they stress, signals rising recession probability, not timing or certainty.\n\nTheir explanation is a mini-cycle: the energy shock prompted front-loaded activity and hiring, which is now being paid back. Evidence includes ADP weekly private payrolls dropping sharply in recent weeks, the S&P Global services PMI falling from near 60 in September to below 52 in December's preliminary reading, and Canadian GDP flat or negative in three of the last four months. Falling copper and oil prices, weak European diesel demand and builds in US fuel inventories suggest demand destruction. Anecdotally, Orlando venues and roads seemed unusually quiet.\n\nHousing is the key risk. Entry-level demand has dropped, and unlike 2022, builders lack a large construction backlog to sustain employment. Indebted, job-worried consumers may retrench after the holidays, especially if Fed hikes feed into card rates and stock volatility erodes wealth effects. The open question is whether the economy merely returns to its weak prior trend or falls well below it.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "yield curve",
+        "growth scare",
+        "Fed",
+        "credit spreads",
+        "housing",
+        "commodities",
+        "labor"
+      ],
+      "terms": [
+        "PMI -- Purchasing Managers' Index, a survey-based diffusion index of business activity",
+        "ADP -- Automatic Data Processing, a payroll firm that publishes private-sector employment estimates",
+        "BLS -- US Bureau of Labor Statistics",
+        "NBER -- National Bureau of Economic Research, which dates US recessions",
+        "Crack spread -- the price difference between crude oil and the refined products made from it",
+        "Beveridge curve -- the relationship between job vacancies and unemployment"
+      ],
+      "tier": "plumbing",
+      "title": "Christmas Shopping...",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/3991347f/391ee2c0.mp3",
+      "watch": [
+        "Fed decision at the next meeting, where the hosts see a hike as a realistic possibility",
+        "Whether ADP weekly private payrolls turn negative, as Steve expects",
+        "January-February consumer spending and layoffs after the holidays",
+        "Residential construction job losses as builders finish existing homes",
+        "Further credit spread widening and deeper curve inversion",
+        "Weekly US energy inventory builds",
+        "Canadian Q4 GDP"
+      ]
+    },
     "74c40eda-7687-4cd4-a36f-b4d601465d88": {
       "feed_name": "The Credit Edge",
       "kind": "podcast",
