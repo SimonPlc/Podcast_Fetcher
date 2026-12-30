@@ -6784,6 +6784,56 @@
       "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/77d27e49-f26e-4c79-8913-b4cf01192cf5/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
       "watch": []
     },
+    "7803bcff-7392-4c6f-b89f-0351acb1ca6c": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "For your book, the thesis points to wider credit spreads, heavy refinancing and issuance supply, and a later policy pivot toward QE. It is an opinion-driven narrative with no spread levels or any repo or funding data, so treat it as a scenario to test rather than a trade signal.",
+      "key_claims": [
+        "Host: the long bond peaked at about 5.3% on 23 October and fell quickly to about 4.8% in a risk-off move, while CDS kept blowing out.",
+        "Host: debt raised in 2021 with roughly five-to-seven-year duration now needs refinancing at much higher rates, and there are not enough buyers for it plus Treasury issuance and AI build-out funding.",
+        "Host: the government and Fed will eventually have to bail out the debt bubble with QE, but only after a risk-off move large enough to make it politically acceptable.",
+        "Host: CDS on some names is widening without equity volatility following, breaking down capital-structure arbitrage strategies.",
+        "Host: the roughly 20% S&P rally in two months was unprecedented following a decline of less than 20%.",
+        "Smith: implied correlation (COR1M) hit 3.3 on 10 July, an exceptionally low level reflecting extreme dispersion.",
+        "Smith: the equal-weight S&P (RSP) was still up about 8% on the year at recording, well ahead of the cap-weighted index."
+      ],
+      "kind": "podcast",
+      "one_liner": "Mostly an equity-volatility year in review, but the closing section argues that a refinancing wall, AI-related debt supply and widening CDS could force a risk-off move and eventually QE, which bears on your credit and rates book.",
+      "published": "2026-12-30T05:00:00+00:00",
+      "recap": "The host and co-CIO Noel Smith review 2026 in roughly four phases: a grinding, low-volatility decline in the first quarter around the Iran war; a historic two-month rally of about 20%; a summer of extreme dispersion and rotation beneath a pinned index; and a late-year rollover.\n\nMost of the discussion concerns equity options. They argue that index call selling keeps S&P calls unusually cheap, while heavy dealer short-call positioning in AI and semiconductor names set up the summer reversal. Smith describes carrying VIX call spreads, partly funded by short puts, into the midterms. Both also suspect the administration actively supported markets before the vote.\n\nThe credit and rates argument comes late. Debt raised cheaply in 2021 is maturing into much higher rates, just as hyperscalers, sovereigns and others need funding and AI firms' own cash is being drawn down. The host says there are not enough buyers for all this supply, cites blowing-out CDS and a long bond that peaked near 5.3% on 23 October before falling to 4.8% in a risk-off move, and reads Fed tightening as an effort to support the dollar and draw money back into Treasuries. CDS widening without a matching rise in equity volatility is said to be hurting capital-structure arbitrage.\n\nThe host expects a larger risk-off episode, then government rescue and QE. For the final weeks of 2026, both see no crash, with possible further weakness followed by mean reversion.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "equity vol",
+        "dispersion",
+        "credit",
+        "CDS",
+        "refinancing",
+        "AI capex",
+        "Fed",
+        "QE",
+        "rates"
+      ],
+      "terms": [
+        "CDS -- credit default swap, a derivative that transfers the credit risk of a reference entity in exchange for a periodic premium",
+        "QE -- quantitative easing, central bank asset purchases that expand its balance sheet and reserves",
+        "VIX -- Cboe index of 30-day implied volatility derived from S&P 500 options",
+        "COR1M -- Cboe 1-month implied correlation index for large S&P 500 stocks",
+        "Dispersion trade -- a position on single-stock volatility relative to index volatility, typically long the former and short the latter",
+        "Skew -- the difference in implied volatility across option strikes",
+        "Volatility risk premium -- the excess of implied volatility over subsequently realised volatility",
+        "RSP -- ticker of the Invesco S&P 500 Equal Weight ETF"
+      ],
+      "tier": "quant",
+      "title": "UGO15: The Market Went Nowhere. The Risks Didn't. ft. Noel Smith Part 1",
+      "url": "https://episodes.captivate.fm/episode/7803bcff-7392-4c6f-b89f-0351acb1ca6c.mp3",
+      "watch": [
+        "CDS widening in hyperscaler and AI-linked names, and whether equity volatility in those names catches up",
+        "Refinancing of 2021-vintage debt alongside new AI capex and sovereign supply",
+        "Nvidia's capacity to keep funding AI-related circular financing",
+        "Long-end Treasury yields and any shift from Fed tightening toward QE",
+        "Whether the administration moves to support markets by the end of Q1 2027, as the host expects"
+      ]
+    },
     "783efb90-5c50-4890-8acc-bf92b8206122": {
       "feed_name": "Eurodollar University",
       "implications": "Background, not actionable for repo/funding markets directly, but the disinflation/weak-labor argument feeds into the reader's view on the Fed's rate path and front-end rates positioning; worth tracking as one input alongside official data, not a standalone catalyst.",
