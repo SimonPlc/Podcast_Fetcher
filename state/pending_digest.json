@@ -1,5 +1,51 @@
 {
   "queued": {
+    "561dfad7-4f22-41b5-8667-d09cdfaa726c": {
+      "feed_name": "Eurodollar University",
+      "implications": "For your book, the watch points are PBOC action against the government bond rally and wider risk premia on state-linked Chinese credit, especially Guangdong names, where implicit support and therefore collateral quality may deserve a fresh look. The long low-yield, flatline view is a structural thesis rather than an immediate catalyst.",
+      "key_claims": [
+        "Host: the PBOC flagged government bond market risks on December 25 after the 10-year yield fell below 1.5%, described as a first",
+        "Host: Chinese banks have kept rotating from lending into government bonds despite the PBOC's 2024 pushback",
+        "Host: average yields on Guangdong state-owned company bonds are nearly 4%, versus an average coupon of about 2.3% at issue",
+        "Host: Vanke lost nearly 9 billion yuan in Q3, contracted sales fell 48.3% year on year, and it sought to delay payments on several bonds",
+        "Host: state-owned investors held an estimated 1.5 trillion yuan in ETFs at the end of 2025",
+        "Securities industry group proposal: stabilization funds should intervene only in disorder or systemic-risk episodes, coordinated with central bank liquidity facilities",
+        "One estimate cited: the property market may not bottom until 2029 or later"
+      ],
+      "kind": "podcast",
+      "one_liner": "A China macro-credit narrative linking a PBOC bond-market warning, record-low government yields and spreading stress at state-linked borrowers, relevant to Asia rates and credit, though more thesis than new plumbing detail.",
+      "published": "2026-12-30T12:00:00+00:00",
+      "recap": "The host argues China is heading for neither global dominance nor dramatic collapse, but a Japan-style flatline. On December 25 the PBOC flagged government bond market risks, saying it would monitor major investors through a macroprudential lens, after the 10-year yield fell below 1.5%, which the host calls a first. The host reads the rally as banks rotating from lending into government bonds because they expect weak growth and low inflation. A similar PBOC pushback in 2024 did not stop it.\n\nEquities send a similar signal. A securities industry group proposed closer coordination between state stabilization funds and central bank liquidity facilities, with rules for intervention and exit.\n\nProperty is the root problem. Prices keep falling, one estimate puts the bottom in 2029 or later, and Vanke is seeking payment delays despite shareholder support. In Guangdong, rumored loan-extension talks at a state-linked borrower forced an investor call, and state-owned issuers' bond yields have climbed well above their coupons at issue.\n\nThe host describes a slow banking crisis resembling a balance sheet recession: borrowers repair finances, banks avoid lending, and extensions defer losses without restoring loan values. Several cities restricting New Year's gatherings suggest to the host that officials also fear economic discontent ahead of the 2027 Party Congress.\n\nThe longer roots, in this telling, are demographics and the post-2007 breakdown of the eurodollar system, which weakened external demand and pushed Beijing into debt-funded construction.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "China",
+        "PBOC",
+        "CGB",
+        "rates",
+        "credit",
+        "property",
+        "LGFV/SOE",
+        "banks"
+      ],
+      "terms": [
+        "PBOC -- People's Bank of China, China's central bank",
+        "Macroprudential -- policy aimed at limiting system-wide financial risk rather than the risk of individual institutions",
+        "Balance sheet recession -- a downturn in which households and firms prioritize paying down debt and saving over borrowing and spending",
+        "Politburo -- the Chinese Communist Party's top decision-making body below the Central Committee, led in practice by its Standing Committee"
+      ],
+      "tier": "plumbing",
+      "title": "The World Isn't Prepared for What's Happening in China",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/ab9da99f/9fd9e124.mp3",
+      "watch": [
+        "PBOC follow-through on its bond warning, including scrutiny of bank and other major investor positions",
+        "Whether the 10-year China government bond yield holds below 1.5%",
+        "Science City Guangzhou Investment Group loan-extension news and Guangdong SOE bond spreads",
+        "Vanke bond payment delay requests and the extent of Shenzhen Metro support",
+        "Any formal framework linking state stabilization funds to PBOC liquidity facilities",
+        "New Home price data and any concrete Politburo property measures"
+      ]
+    },
     "7803bcff-7392-4c6f-b89f-0351acb1ca6c": {
       "feed_name": "Top Traders Unplugged",
       "implications": "For your book, the thesis points to wider credit spreads, heavy refinancing and issuance supply, and a later policy pivot toward QE. It is an opinion-driven narrative with no spread levels or any repo or funding data, so treat it as a scenario to test rather than a trade signal.",
