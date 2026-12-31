@@ -2956,6 +2956,51 @@
       "title": "WTF Just Happened to the Bond Market and Credit Spreads?",
       "url": "https://pdcn.co/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/d51c5259/447c94cb.mp3"
     },
+    "446b88aa-c7ac-4a51-bb59-b530012d3d76": {
+      "feed_name": "Odd Lots",
+      "implications": "Background rather than actionable, but it reinforces watching repo behaviour for early signs of reserve scarcity instead of relying on an 'ample' label. For basis and financing books, the Stein idea is a useful framework for how a future Fed backstop might work, though nothing here suggests it is policy.",
+      "key_claims": [
+        "Crandall: the market had been signalling during 2019 that banks wanted the reserves they had, and after the September spike the Fed took about two days to respond with repo operations",
+        "Crandall: the H.15 rate used to argue Libor was understated in 2007 was scraped from an ICAP screen and overstated by construction, although he also judged Libor clearly too low",
+        "Crandall: hedge funds have 'unequivocally' improved risk management, but risk transfer is not risk reduction and may hide hotspots",
+        "Crandall, citing Jeremy Stein: during a basis-trade deleveraging the Fed could buy Treasuries and sell futures, supporting market function without taking the same P&L risk",
+        "Crandall: Chairman Warsh is unlikely to get much FOMC buy-in for a return to money-focused policy thinking"
+      ],
+      "kind": "podcast",
+      "one_liner": "A veteran money-market economist's exit interview on reserves, repo, Libor and the basis trade, more valuable as a plumbing education than as a trading catalyst.",
+      "published": "2026-12-31T09:00:00+00:00",
+      "recap": "Bloomberg's Odd Lots interviews Lou Crandall, chief economist at Wrightson ICAP, ahead of his year-end retirement. He joined the New York Fed in 1980, just after Volcker moved to reserve targeting, and helped forecast reserves by hand. He calls that framework incoherent: the Fed set reserve requirements, deliberately undersupplied reserves and forced banks to the discount window. It evolved into a shadow fed funds target.\n\nOn repo, he recalls the Drysdale collapse. Repos then margined bond value but not accrued coupon, which Drysdale exploited to raise cash; the New York Fed then tightened its documentation. On September 2019, he says markets had warned that reserves were leaving the ample range, but the Fed was slow to act. In 2007, he found that the Fed's H.15 comparison rate, used as evidence that Libor was understated, came from an ICAP screen and was biased high by construction. ICAP then launched a survey-based New York Funding Rate as an informational complement.\n\nOn current risks, he says hedge funds manage risk much better, but risk transfer is not risk reduction, and he worries about a balance-sheet bubble of exposures that are hard to manage quickly. He highlights Jeremy Stein's idea that in a basis unwind the Fed could buy Treasuries and sell futures. He doubts Chairman Warsh will win much FOMC support for reviving money-centric thinking. The transcript cuts off during a discussion of Fed communications.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "money markets",
+        "repo",
+        "reserves",
+        "Fed",
+        "Libor",
+        "basis trade",
+        "balance sheet",
+        "market history"
+      ],
+      "terms": [
+        "Non-borrowed reserves -- bank reserves supplied other than through discount window borrowing",
+        "Ample reserves regime -- framework in which the Fed supplies enough reserves that it controls short-term rates mainly through administered rates, without daily reserve management",
+        "System RP -- a Fed repurchase agreement that temporarily adds reserves to the banking system",
+        "Standing repo facility -- Fed facility offering repo to eligible counterparties on demand at a set rate",
+        "Basis trade -- here, a leveraged position long cash Treasuries and short Treasury futures, typically repo-funded",
+        "Libor -- London Interbank Offered Rate, a former benchmark based on panel banks' submitted unsecured borrowing rates",
+        "H.15 -- the Federal Reserve's statistical release of selected interest rates"
+      ],
+      "tier": "plumbing",
+      "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/446b88aa-c7ac-4a51-bb59-b530012d3d76/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": [
+        "Findings of Chairman Warsh's task forces, especially on the balance sheet and communications",
+        "Whether Stein-style buy-Treasuries, sell-futures intervention gains traction in Fed balance-sheet discussions",
+        "Repo pressure on key dates as a signal that reserves are leaving the ample range",
+        "Leverage and concentration in hedge fund Treasury basis positions"
+      ]
+    },
     "461a68a7-c4bd-4b0d-820b-28504a672614": {
       "feed_name": "The Julia La Roche Show",
       "implications": "For a repo/financing desk: the central-clearing mandate for cash Treasuries and eventually repo is a structural collateral/liquidity risk worth tracking, since Whalen argues it could shrink dealer and foreign-official demand for Treasury collateral right as issuance balloons; on the credit side, his mortgage-sector and non-bank lender liquidity warnings (MSR duration flip, refi volume collapse) are a leading indicator for MBS/ABS spread stress worth monitoring alongside HY roll risk.",
