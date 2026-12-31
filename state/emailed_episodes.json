@@ -954,6 +954,52 @@
         "Any Fed hike under Chair Warsh and market reaction"
       ]
     },
+    "1b1fc408-ecdf-48a6-aa5b-efe9680d8945": {
+      "feed_name": "Eurodollar University",
+      "implications": "Supports testing the case for receiving or adding duration and for curve flatteners, including in JPY, against the BOJ's hawkish guidance, and watching cyclical and commodity-linked credit for spillover. This is one commentator's macro thesis with no discussion of repo, basis or spreads, so treat it as context rather than a trade trigger.",
+      "key_claims": [
+        "Host: the BOJ raised its policy rate to 1.5% this month, the highest since 1995, and signalled more hikes next year.",
+        "BOJ December meeting summary, as cited: several members see yen weakness adding to inflation risk, and one said delaying a hike carried 'considerable risk'.",
+        "Host: JGB yields rose sharply into early October, then turned lower with global bond markets despite BOJ hawkishness.",
+        "Traders, as cited: the brief yen rally of up to 0.4% came from thin liquidity and year-end selling by Japanese firms, not intervention.",
+        "Host: Australia's 2s5s spread inverted at the end of May, briefly recovered in July, and has inverted more deeply since late October.",
+        "Host: Australian unemployment reached 4.9% in October, a five-year high, up from 4.1% at the start of the year.",
+        "An AMP economist, as cited, said Australia is in a mild recession now; another economist put the probability of a slump at 55%.",
+        "Host: Brazil lost nearly 13,000 formal jobs in November against an expected gain of 25,000."
+      ],
+      "kind": "podcast",
+      "one_liner": "A rates-focused macro argument that JGBs have joined a global growth-scare signal even as the BOJ keeps hiking, though it offers little on funding or credit plumbing.",
+      "published": "2026-12-31T20:27:25+00:00",
+      "recap": "The host argues that the weak yen and the turn in Japanese government bond (JGB) yields both reflect fading global growth momentum. The yen briefly strengthened as much as 0.4%, to about 162 per dollar from near 163, prompting intervention talk. Traders attributed the move to thin lunchtime liquidity and year-end selling by Japanese firms. Intervention can squeeze shorts and buy time, but the host says it cannot change investors' preference for better risk-adjusted returns elsewhere.\n\nThe BOJ raised its policy rate to 1.5% this month, the highest since 1995, and signalled more hikes. Yet the yen remains weak, and JGB yields, after rising sharply into early October, have since turned lower alongside other markets. The host reads this as bond investors doubting that higher policy rates can be sustained, so near-term hikes and a weaker longer-run outlook can coexist. Australia's 2s5s curve has re-inverted more deeply, and US, German and UK curves have inverted or are close to it.\n\nSupporting evidence includes Australian unemployment at 4.9%, an unexpected fall in Brazilian formal payrolls, soft Canadian growth and employment data, and commodities stuck near lows, with iron ore and aluminum making new ones. The host concedes that no single signal is conclusive and that curve inversion does not time a recession. The argument rests on their simultaneity, which in the host's view lowers the odds that this is just a temporary fluctuation.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "BOJ",
+        "JGB",
+        "JPY",
+        "yield curve",
+        "growth scare",
+        "commodities"
+      ],
+      "terms": [
+        "BOJ -- Bank of Japan",
+        "JGB -- Japanese government bond",
+        "Yield curve inversion -- shorter-maturity yields exceeding longer-maturity yields",
+        "Carry trade -- borrowing or funding in a low-yielding currency to invest in higher-returning assets"
+      ],
+      "tier": "plumbing",
+      "title": "Japan's Bond Market Just FLIPPED (Here's What You Must Know)",
+      "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/ad04e23a/8f706f33.mp3",
+      "watch": [
+        "Whether JGB yields keep falling despite BOJ signals of further hikes next year",
+        "USD/JPY near recent lows and any confirmed Japanese or US-Japan intervention",
+        "Australia 2s5s inversion and labour data",
+        "US, German and UK curve inversion",
+        "Brazil and Canada employment and GDP releases",
+        "Iron ore and aluminum prices for further new lows"
+      ]
+    },
     "1b5f5720-5def-48c8-a293-f145dc86305a": {
       "feed_name": "Eurodollar University",
       "implications": "For a credit/repo desk this is a case for staying cautious on private credit and lower-tier leveraged finance exposure: widening CCC spreads, shrinking BDC portfolios and elevated redemption backlogs point to tighter, pricier refinancing for weak borrowers and potential spillover into public HY technicals and dealer/bank counterparty risk (e.g. the Radiant/Glencore/Jefferies-fund trade-finance exposure); no direct repo/funding-market read-through beyond the general credit-cycle deterioration.",
@@ -2369,6 +2415,62 @@
         "Refinancing or LME activity among 2021-22 vintage issuers with 2028 maturities",
         "Spread of lower consent thresholds in post-LM credit documents",
         "Use of deals away and possible pre-filing DIPs"
+      ]
+    },
+    "394a4c93-4f75-4ac3-bca4-db7153bdd8f9": {
+      "feed_name": "Cloud 9fin",
+      "implications": "If you finance IG, ABS or CMBS paper, check aggregate AI and digital-infrastructure exposure across corporate and securitized collateral, and don't treat ABS-labelled GPU deals as vanilla securitization for haircuts. An NAIC change could reduce insurer demand for some RMBS, but it is early and likely slow.",
+      "key_claims": [
+        "Hoffman: US IG issuance passed 2020's roughly $1.7 trillion by about mid-September 2026 and is heading for about $2 trillion.",
+        "Hoffman: Alphabet, Amazon, Meta, Microsoft and Oracle issued about $207 billion in USD and about $300 billion globally. A further remark that big tech was almost half of supply does not square with these totals.",
+        "Paramount Skydance raised about $30 billion in IG bonds, and Salesforce about $25 billion to fund share buybacks.",
+        "SpaceX's financing package is $40 billion, with bank loans and about $30 billion characterized as asset-backed securities; the ABF editor called yields of 8% fairly fat for ABS.",
+        "The ABF editor said some spreads have widened around 100bp in recent months, while fiber spreads have recently narrowed.",
+        "Meta signalled USD deals about every other quarter, which Hoffman put at probably $20-25 billion each.",
+        "Oracle plans another $10 billion raise and then says it is done until 2030, despite having earlier indicated it was finished for this year.",
+        "The ABF editor cited KBRA as predicting that whole business and data-center deals will be the backbone of 2027 issuance."
+      ],
+      "kind": "podcast",
+      "one_liner": "A useful 2026 wrap and 2027 outlook on IG and asset-based finance, covering AI-driven supply, data-center and GPU securitization and insurance capital, though it has little on repo or rates.",
+      "published": "2026-12-31T20:36:14+00:00",
+      "recap": "9fin's editors argue that 2026 was a record year for US investment grade, with issuance passing 2020's roughly $1.7 trillion by mid-September and heading for about $2 trillion. Hyperscalers and the banks financing them drove it, alongside M&A such as Paramount Skydance. Heavy refinancing meant net supply was less dramatic than the gross figure. Investors show some AI fatigue and want diversification, but AI exposure now runs through industrials and banks too.\n\nIn asset-based finance, digital infrastructure dominated. Concentration is hard to measure across corporate and securitized holdings. Fiber and co-location deals have more diversified cash flows, and existing permitted data centers may benefit if new development is restricted. SpaceX's $40 billion package, including GPU financing, carries substantial corporate risk despite its ABS-style form.\n\nApollo's AMAPS 7, which repackages fund interests and direct credit, was described as the first of the series sold under 144A and rated single A.\n\nThe NAIC is at an early stage of reviewing whether some residential mortgages should carry commercial-style capital charges. CMBS is showing identifiable distress, especially in floating-rate multifamily loans from 2021.\n\nFor 2027, the speakers are watching whether hyperscalers stick to their issuance guidance, whether a smaller insurance role broadens ABF structures, and how IG, ABF and private credit continue to converge.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "IG credit",
+        "ABS",
+        "CMBS",
+        "RMBS",
+        "securitization",
+        "AI capex",
+        "insurance capital",
+        "private credit"
+      ],
+      "terms": [
+        "IG -- investment grade",
+        "ABF -- asset-based finance",
+        "ABS -- asset-backed securities",
+        "CMBS -- commercial mortgage-backed securities",
+        "RMBS -- residential mortgage-backed securities",
+        "CLO -- collateralized loan obligation",
+        "144A -- SEC rule permitting resale of privately placed securities to qualified institutional buyers",
+        "4(a)(2) -- Securities Act exemption for private placements by an issuer",
+        "NAIC -- National Association of Insurance Commissioners",
+        "Non-QM -- a residential mortgage that does not meet Qualified Mortgage standards",
+        "RTL -- residential transition loan, short-term financing such as fix-and-flip loans",
+        "Whole business securitization -- securitization backed by substantially all of an operating business's cash flows",
+        "KBRA -- Kroll Bond Rating Agency"
+      ],
+      "tier": "credit",
+      "title": "AI infrastructure financing blurs credit boundaries",
+      "url": "https://media.transistor.fm/c31c4a62/18037e79.mp3",
+      "watch": [
+        "Meta's USD issuance cadence: speakers expect no deal in Q1 2027 and a return in Q2 2027",
+        "Whether Oracle holds to no further issuance until 2030 after its additional $10 billion",
+        "NAIC review of capital charges on residential mortgages and RMBS",
+        "Data-center regulation after the election and any Senate Banking Committee inquiry into AI concentration risk",
+        "Refinancing stress in 2021-vintage floating-rate multifamily CMBS",
+        "Whole business and data-center securitization volumes in 2027"
       ]
     },
     "39d2b426-f850-11f1-9293-93cef8608139": {
@@ -5294,6 +5396,54 @@
       "title": "#435 Peter Schiff: $50 Trillion Debt in 2 Years, the Fed Is Bluffing & the Biggest QE Yet Is Coming",
       "url": "https://traffic.megaphone.fm/APO2253235390.mp3",
       "watch": []
+    },
+    "67059c28-0553-11f2-b2a7-3bc3fd9d754d": {
+      "feed_name": "Monetary Matters",
+      "implications": "For financing books, treat par marks on private-loan collateral with caution: test haircuts, cross-lender mark dispersion, collateral verification and double-pledge risk on fund-level and asset-backed lines. Redemption-driven sales of senior assets can weaken the remaining pool behind a facility, and this is one bearish research seller's view rather than a confirmed loss event.",
+      "key_claims": [
+        "Lax expects a spike in private credit redemptions in Q1 2027 and more borrowers unable to pay under higher-for-longer floating rates.",
+        "Lax estimates 80-90% of borrowers probably pay cash interest, but perhaps 50-60% earn just enough to cover it.",
+        "Lax: CCLFX had its fourth straight redemption cap (5%, against about 15% requested in an earlier quarter), a third straight dividend cut and an S&P downgrade.",
+        "Lax: CCLFX net assets were about $31.3bn in March, $30.4bn in June and about $30bn in September, with $337m of cash and short-term investments at 30 September.",
+        "Lax: CCLFX new money slowed to $2.2bn by September against $3.13bn of buybacks, and senior loans are being sold to meet redemptions.",
+        "Lax: CCLFX has about $4.6bn of undrawn loan commitments and close to $7bn of unfunded commitments to other loan vehicles, with about $1bn of its notes due by March 2027.",
+        "Lax: Medallia's lenders (Blackstone, Apollo, KKR among them) took control in June 2026, wiping out about $5bn of sponsor equity; BCRED was the largest holder at over $1.1bn at par.",
+        "Lax: eight of nine potential bankruptcy candidates identified are marked close to full value."
+      ],
+      "kind": "podcast",
+      "one_liner": "A year-end bear case on private credit covering redemption queues, adverse selection from selling good loans, inconsistent model marks and the Medallia restructuring, relevant to anyone lending against or trading BDC, fund and loan-book exposure.",
+      "published": "2026-12-31T19:50:00+00:00",
+      "recap": "Lax, a forensic accountant at Unicus Research, argues that private credit's 2026 redemption wave should spike in early 2027, joined by rising borrower distress as higher-for-longer rates hit floating-rate loans. Lax says most private loan books are weak and poorly classified by sector, and that model marks are unreliable: the same borrower is valued differently across lenders, and loans can sit near par shortly before failing. Lax estimates 80-90% of borrowers probably still pay cash interest, though perhaps only 50-60% earn just enough to cover it.\n\nCliffwater's CCLFX is the main case: a fourth straight redemption cap, a third straight dividend cut, an S&P downgrade, and senior loans sold to fund withdrawals, leaving remaining holders with weaker assets. Lax sees BCRED shrinking similarly and expects consolidation and a retail shake-out, though private credit will survive as an asset class. Lax doubts that dry powder or collateral can be taken on trust.\n\nThe Medallia example: debt serviced in PIK compounded toward $3bn, lenders refused a further PIK extension, then took the keys in June 2026, wiping out about $5bn of sponsor equity.\n\nOn trades, Lax avoids shorting cheap, high-yielding public BDCs because shorts pay the dividend. Lax prefers indirect shorts, including regional banks exposed to commercial real estate. Host Jack notes private equity, being junior, would suffer first, and sees some public BDC discounts as attractive.",
+      "score": 4,
+      "status": "ok",
+      "tags": [
+        "private credit",
+        "BDC",
+        "credit",
+        "leveraged finance",
+        "private equity",
+        "redemptions",
+        "valuation marks"
+      ],
+      "terms": [
+        "BDC -- business development company, a US fund vehicle that lends to mainly private mid-sized companies",
+        "PIK -- payment in kind; interest paid by adding to loan principal instead of cash",
+        "Non-accrual -- a loan on which the lender has stopped recognising interest income because collection is doubtful",
+        "Marked to model -- valued using an internal model rather than observable market prices",
+        "NAV -- net asset value",
+        "Dry powder -- capital committed to funds but not yet invested",
+        "ARR loan -- lending sized on a borrower's annual recurring revenue rather than earnings"
+      ],
+      "tier": "plumbing",
+      "title": "Laks Ganapathi on Private Credit Redemption Queue, Cliffwater, and BCRED",
+      "url": "https://traffic.megaphone.fm/EWWMN1644458641.mp3",
+      "watch": [
+        "Q1 2027 private credit redemption requests and gates, especially Cliffwater CCLFX, Blue Owl and Aries",
+        "Cliffwater's roughly $1bn of notes due by March 2027",
+        "PIK-to-non-accrual migration and non-income-producing loan disclosures",
+        "Refinancing talks for software borrowers such as Insight Software and MRI Software",
+        "BDC dividend cuts and asset-coverage headroom"
+      ]
     },
     "680836fa-0fbb-45f2-8690-e4bea19e6dfa": {
       "feed_name": "The Julia La Roche Show",
