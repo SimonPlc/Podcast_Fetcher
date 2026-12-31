@@ -44,6 +44,55 @@
         "Repo pressure on key dates as a signal that reserves are leaving the ample range",
         "Leverage and concentration in hedge fund Treasury basis positions"
       ]
+    },
+    "d09245ac-04f8-11f2-9da7-9b86645d284b": {
+      "feed_name": "Monetary Matters",
+      "implications": "His view supports a sticky front end and possible further curve inversion, but it is a medium-term opinion with no near-term catalyst. The long callable muni idea is a personal, tax-driven trade, though the short-dated call convexity logic is a useful refresher.",
+      "key_claims": [
+        "Bassman: 10-year yield up about 150bp in the past year, with implied inflation steady near 2.3%, which he reads as not an inflation problem",
+        "Bassman: 10-year real yield almost 3% and long real yield 3.25%; he thinks the overnight real rate might warrant only 25-50bp (after first suggesting it should be negative)",
+        "Bassman: fiscal deficit of 6-plus percent is unprecedented outside war or recession",
+        "Bassman: the Fed may hike a few more times to about 4.5%; a return of the funds rate to 5% or higher would be a shock, and early cuts are unlikely",
+        "Bassman: SOFR curve is already inverted; Treasuries carry a balance sheet cost, which is why swap rates sit below Treasury yields",
+        "Bassman: pension demand is natural around a 5% Treasury yield, and he doubts yields go to 6%",
+        "Bassman: buying AA- or better California munis, 2044-2048 maturities, callable 2029-2032, at about 96-97 and 5.25-5.35% yield, which he calls almost 10% in his tax bracket",
+        "Bassman: equities are unlikely to fall hard until unemployment exceeds 5% and slows passive 401(k) inflows"
+      ],
+      "kind": "podcast",
+      "one_liner": "Harley Bassman's rates view (fiscal-driven real yields, higher-for-longer front end, cheap long callable munis) is relevant, but repo and credit plumbing get only passing mention and much of the episode covers equities and social policy.",
+      "published": "2026-12-31T14:00:00+00:00",
+      "recap": "Harley Bassman argues that high yields reflect fiscal irresponsibility and distrust of the system more than inflation. He says the 10-year is up about 150bp over the past year, with TIPS real yields rising similarly and breakevens steady near 2.3%. He puts the deficit above 6% of GDP and blames boomer Social Security and Medicare demands that voters are unlikely to curb.\n\nOn policy, he expects higher for longer. The Fed may hike a few more times, to around 4.5%, and he thinks Warsh will want inflation back at 2% before cutting. The long end could fall and invert the Treasury curve further. He notes the SOFR curve is already inverted. He sees pension demand helping to anchor yields near 5%. Hyperscaler issuance pushes rates up, while vendor financing flatters AI-related growth.\n\nHe likes TIPS as safe real-return assets. He is buying secondary California munis rated AA- or better, maturing 2044\u20132048 and callable 2029\u20132032, yielding about 5.25\u20135.35%. He accepts short-call convexity risk for the extra yield and buys above the tax de minimis threshold.\n\nElsewhere, he is not bearish on equities because payroll-driven passive inflows ignore valuation. He thinks that breaks only when unemployment exceeds 5%. He is working with Tier 1 Alpha, which plans an ETF exploiting passive flows. He also likes oil stocks, MLPs and gold, and regards immigration as important to growth.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "rates",
+        "real yields",
+        "TIPS",
+        "fiscal",
+        "Fed",
+        "munis",
+        "convexity",
+        "hyperscaler issuance"
+      ],
+      "terms": [
+        "TIPS -- Treasury Inflation-Protected Securities, US government bonds whose principal is indexed to CPI",
+        "SOFR -- Secured Overnight Financing Rate, a benchmark for overnight borrowing collateralized by Treasuries",
+        "De minimis rule -- US tax rule under which a bond bought at a market discount of less than 0.25 point per full year to maturity has that discount taxed as capital gain; larger discounts are taxed as ordinary income",
+        "30NC10 -- a 30-year bond that cannot be called for the first 10 years",
+        "Convexity -- how a bond's duration changes as yields change",
+        "MLP -- Master Limited Partnership, a publicly traded partnership, common in energy pipelines",
+        "RMD -- Required Minimum Distribution, a mandatory annual withdrawal from US retirement accounts"
+      ],
+      "tier": "plumbing",
+      "title": "Stocks Won\u2019t Fall Until Unemployment Hits 5% (Here\u2019s Why) | Harley Bassman",
+      "url": "https://traffic.megaphone.fm/EWWMN2626781750.mp3",
+      "watch": [
+        "Unemployment moving above 5%, his trigger for passive equity flows to weaken",
+        "Whether the Fed under Warsh hikes toward 4.5% and how long it holds before cutting",
+        "Further inversion in the SOFR and Treasury curves",
+        "Hyperscaler bond supply and its effect on yields",
+        "Social Security funding and related Treasury issuance around 2032"
+      ]
     }
   }
 }
