@@ -6576,6 +6576,50 @@
       "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b25715cad7843f3895d591f/media.mp3",
       "watch": []
     },
+    "6b2574ea854d3b9f3473573c": {
+      "feed_name": "Unhedged",
+      "implications": "The one actionable angle is Armstrong's view that front-end pricing underweights a larger hiking cycle, which is worth checking against your SOFR/OIS exposure and curve positions. A hyperscaler capex cut would also be worth watching for AI-linked credit, though the episode discusses it only in equity terms.",
+      "key_claims": [
+        "Armstrong: consensus is for about 50bp of further Fed hikes, which he considers overconfident; the tail of around 100bp is underpriced",
+        "Armstrong: rates will not rise 500bp, so 2027 is not a repeat of 2022",
+        "Martin: a quick yield-curve inversion at some point in 2027 is possible",
+        "Both hosts think a hyperscaler cutting capex guidance in 2027 is likely or plausible; Martin calls it very likely and bad for equities",
+        "Bank consensus has the S&P 500 at about 8,500 by end-2027 versus about 6,900 at recording; Klement (Panmure Liberum) forecasts 5,000",
+        "Hosts: Nvidia shares have halved since their October peak, erasing about $3tn of market value",
+        "Martin: warnings about bank hacking could accidentally set off a bank run"
+      ],
+      "kind": "podcast",
+      "one_liner": "A light year-ahead chat that is mostly equities and AI, but it includes a useful view that the tail of larger Fed hikes in 2027 is underpriced, plus curve-inversion, AI capex and cyber-driven bank-run risks.",
+      "published": "2026-12-31T21:00:00+00:00",
+      "recap": "In the FT's Unhedged year-end episode, pre-recorded in mid-December, Katie Martin and Robert Armstrong question the value of annual outlooks. One-year market forecasts are close to impossible, though Armstrong argues they are useful if you revisit them and learn from your errors. Bank consensus puts the S&P 500 at about 8,500 by end-2027, against roughly 6,900 at recording. Joachim Klement of Panmure Liberum is far more bearish at 5,000.\n\nOn rates, the Fed is hiking, having confounded expectations a year earlier for cuts. A bullish path needs better inflation data so the Fed can stop; Armstrong thinks only a really nasty equity correction would otherwise take hikes off the table. The bear case is accelerating inflation, with stocks and bonds falling together. Armstrong rejects a repeat of 2022, but says consensus of about 50bp of further hikes is too confident and the risk of something like 100bp is underpriced. Martin would not be surprised by a brief yield-curve inversion, signalling slowing growth while the Fed is still tightening.\n\nThey also expect a hyperscaler to cut capex guidance, which Martin thinks would be very bad for equities. Nvidia's share price has halved since October. They disagree on whether OpenAI lists in 2027.\n\nFinally, they discuss a major cyber attack, and Martin raises the possibility that warnings about bank hacks accidentally trigger a run. Armstrong notes that modern runs move deposits from weak banks to strong ones.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "Fed",
+        "rates",
+        "yield curve",
+        "2027 outlook",
+        "AI capex",
+        "equities",
+        "cyber risk"
+      ],
+      "terms": [
+        "Yield curve inversion -- when shorter-dated yields are higher than longer-dated yields",
+        "Hyperscaler -- a very large cloud computing provider operating data centres at massive scale",
+        "Capex -- capital expenditure",
+        "Basis point -- one hundredth of a percentage point"
+      ],
+      "tier": "credit",
+      "title": "Brace yourselves for 2027",
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b2574ea854d3b9f3473573c/media.mp3",
+      "watch": [
+        "US inflation data, and whether Fed pricing moves beyond about 50bp of further hikes",
+        "Yield-curve inversion while the Fed is still tightening",
+        "Capex guidance cuts from Alphabet, Microsoft, Amazon or Meta",
+        "Whether an equity correction forces the Fed to back off",
+        "Major cyber incidents at financial institutions and any resulting deposit flight to stronger banks"
+      ]
+    },
     "6c3646fe-afa0-45cf-8682-b500015998ac": {
       "feed_name": "Odd Lots",
       "implications": "Background, not actionable -- this is a legal-industry structural story with no money-market, rates, or credit market relevance for the reader's book.",
