@@ -1,7 +1,37 @@
-feedparser
-pyyaml
-python-dateutil
-requests
-faster-whisper
-faster-whisper
-av<17
+# Exact versions, so that a broken or compromised new release cannot enter a run that holds our tokens.
+# Taken from the successful run of 2027-01-01. How to raise them: README.md, "Raising the pinned versions".
+
+# Used directly (av must stay below 17)
+feedparser==6.0.14
+pyyaml==6.0.5
+python-dateutil==4.0.0
+requests==2.34.2
+faster-whisper==1.2.1
+av==16.1.0
+
+# Needed by the packages above
+anyio==4.17.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+ctranslate2==4.9.5
+feedparser-sgmllib==2.2.0
+filelock==4.7.0
+flatbuffers==26.12.11
+fsspec==2026.9.0
+h11==0.16.0
+hf-xet==1.8.2
+httpcore2==2.18.4
+httpx2==2.18.4
+huggingface-hub==2.9.0
+idna==3.22
+numpy==2.6.0
+onnxruntime==1.32.0
+packaging==26.4
+protobuf==7.37.1
+tokenizers==0.23.3
+tqdm==4.70.2
+truststore==0.10.5
+typing-extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.1

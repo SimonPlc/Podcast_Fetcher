@@ -197,6 +197,16 @@ All via environment variables, all with working defaults:
 | `DISCOVERY_BATCH_SIZE` | `25` | Candidates scored per Claude call |
 | `CLAUDE_MODEL` | `sonnet` (in CI) | Extraction model. Pinned to Sonnet in the workflow so the background job stays off the shared weekly Opus allowance and extraction quality is predictable; unset locally falls back to the CLI default |
 
+## Raising the pinned versions
+
+Every run holds the Claude and Gmail tokens, so it installs exact versions only: Python packages in `requirements.txt`, the Claude
+Code CLI and the GitHub actions (by commit) in `.github/workflows/pipeline.yml`. Nothing updates by itself. Raise them every few
+months, or when a run fails because Claude Code is too old:
+
+1. Choose versions that are at least a week old, so that a bad release has had time to be noticed.
+2. Change the numbers, install them in a clean environment, and run `pytest` and `mypy`.
+3. Push, start a manual `collect` run, and check that it succeeds.
+
 ## Development
 
 ```
