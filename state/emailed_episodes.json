@@ -2654,6 +2654,44 @@
       "title": "Ex-Goya COO on the $1.4 Trillion Family Business Opportunity in Three Consumer Sectors | Andy Unanue",
       "url": "https://traffic.megaphone.fm/EWWMN2087135294.mp3"
     },
+    "3dc33065-7659-4cdc-879d-b53000a9d44a": {
+      "feed_name": "Money Stuff: The Podcast",
+      "implications": "Background, not actionable. The useful lesson is that a business with little financial debt can still suffer a run when the people or capital behind it can leave at will, a framework that also applies to hedge fund redemption risk.",
+      "key_claims": [
+        "Morley: a firm can collapse without meaningful debt and with rising profits if its profitability is falling relative to peers",
+        "Morley: Weil's profit-per-partner rank fell from about 9th in 2020 to about 20th in 2025 (he hedged the latter figure)",
+        "Morley: partners typically receive 50% or more of annual pay around January, and Weil partners are unlikely to receive that portion after the collapse",
+        "Morley: winding down quickly limited Weil partners' fraudulent transfer exposure, and he thinks a bankruptcy filing will probably not be needed",
+        "Morley: landlords are likely to be by far the largest category of creditors, with possible claims for years of remaining rent",
+        "Morley: Kirkland, with roughly $10bn in annual revenue, has announced about $500m of AI investment over five years"
+      ],
+      "kind": "podcast",
+      "one_liner": "This is mainly a law-firm governance story about Weil Gotshal's collapse, relevant to you only as an explainer on confidence runs and on how ownership structure affects whether a business survives distress.",
+      "published": "2027-01-01T10:00:00+00:00",
+      "recap": "Odd Lots asks Yale law professor John Morley why Weil Gotshal, a roughly 95-year-old elite firm known for bankruptcy work, collapsed. His answer is that partnerships are prone to runs. When a rainmaker leaves, revenue goes faster than costs such as leases, so remaining partners earn less. As owners, they also risk having profit distributions clawed back as fraudulent transfers if the firm fails. That gives each one a growing reason to leave first.\n\nMorley argues a firm can fail with little debt and rising profits if it falls behind peers. Weil slid from about ninth to about twentieth in profit-per-partner rankings between 2020 and 2025, caught between giant platforms and small premium firms. Ethics rules bar non-compete agreements and, in most states, non-lawyer ownership. Private investors get around the latter through managed service organizations that own the non-legal functions.\n\nHe contrasts Australia's listed Slater and Gordon. After a disastrous acquisition left it insolvent, lenders wiped out equity, converted junior debt and kept the business running, because lawyers' pay did not depend on ownership and shareholders could not withdraw capital.\n\nHe adds that partnership shares vanish at retirement, which discourages long-term investment. He therefore expects most firms to rent AI rather than build it. He says hedge funds and other businesses with redeemable or temporary equity share similar run vulnerabilities.",
+      "score": 2,
+      "status": "ok",
+      "tags": [
+        "law firms",
+        "run dynamics",
+        "bankruptcy",
+        "ownership structure",
+        "private equity"
+      ],
+      "terms": [
+        "MSO -- managed service organization: a separate, investor-eligible entity that provides non-legal services to a law firm for a fee",
+        "Fraudulent transfer -- a transfer by an insolvent debtor, such as a distribution to owners, that creditors can have voided or clawed back",
+        "Lockstep -- partner compensation set by seniority rather than individual revenue generation",
+        "Eat what you kill -- compensation tied to each partner's own productivity and client origination"
+      ],
+      "tier": "credit",
+      "title": "Why a $2 Billion Law Firm Suddenly Collapsed",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/ee4336cb-155f-4488-90e0-b1400134e40e/3dc33065-7659-4cdc-879d-b53000a9d44a/audio.mp3?utm_source=Podcast&in_playlist=77e6a3a7-290d-4a82-8164-b14001353ef2",
+      "watch": [
+        "Weil's wind-down, including whether it stays out of bankruptcy and how landlord claims are handled",
+        "Whether private equity investment in law firms through managed service organizations holds up when partners can still leave"
+      ]
+    },
     "3e31d459-2991-4de6-ac88-db9b3246fa52": {
       "feed_name": "Top Traders Unplugged",
       "implications": "Background, not actionable \u2014 this is trend-following philosophy and market-structure theory aimed at CTA/systematic allocators, with only passing, non-analytical references to Fed/BoE decisions and yield levels that a rates/credit desk would already be tracking through primary sources.",
@@ -7969,6 +8007,39 @@
         "Return of hyperscaler issuance to the USD market",
         "LBO and take-private pipeline, including software"
       ]
+    },
+    "8336609b-08ab-4c38-956a-b530012d52a6": {
+      "feed_name": "Odd Lots",
+      "implications": "Background, not actionable. The remarks on term premium and insurers' private credit exposure are brief opinions with no new data.",
+      "key_claims": [
+        "Alloway: the term premium has been rising in recent years alongside US debt, a sign some investors are getting nervous",
+        "Alloway: a lot of private credit and AI-related risk is ending up on insurers' balance sheets",
+        "Australian listener: the country's pension funds are piling into private credit, much of it in speculative property development",
+        "Alloway: oil spiked less than many expected after the Iran war began and has since been declining"
+      ],
+      "kind": "podcast",
+      "one_liner": "A listener call-in holiday show with only passing mentions of term premium, private credit on insurer balance sheets and money-market reading, so there is little for a financing, credit or rates book.",
+      "published": "2027-01-01T09:00:00+00:00",
+      "recap": "In Odd Lots' annual Christmas call-in episode, Tracy Alloway and Joe Weisenthal answer listener questions, mostly on non-market topics. On the year's most overhyped story, Alloway picks oil: after the Iran war began, prices spiked less than many expected despite the closure of the Strait of Hormuz, and have since been falling. She suggests China's reliance on strategic reserves and quick pipeline adjustments helped. Weisenthal cites early-year fears about chip depreciation, noting that even old chips had gained value until recently.\n\nAlloway wants to do more on insurance, including how private credit and AI risk are ending up on insurers' balance sheets. On government debt, Weisenthal questions why politicians would ever prioritise it. Alloway takes it more seriously, arguing that debt crises tend to arrive suddenly and that a rising term premium in recent years shows some investor nervousness. An Australian listener raises inflation and pension fund exposure to private credit tied to speculative property, though the hosts do not examine either in depth.\n\nThe rest covers careers, AI risks, post-AI labour, park exercise bars and book recommendations. Among the books are Homer and Sylla's A History of Interest Rates and Stigum's Money Market, which Alloway calls a classic on financial plumbing.",
+      "score": 1,
+      "status": "ok",
+      "tags": [
+        "call-in",
+        "US debt",
+        "term premium",
+        "private credit",
+        "insurers",
+        "off-topic"
+      ],
+      "terms": [
+        "Term premium -- the extra compensation investors require for holding longer-term debt rather than rolling over short-term debt",
+        "GFC -- Global Financial Crisis",
+        "Basel III -- the international bank capital and liquidity standards developed after the global financial crisis"
+      ],
+      "tier": "plumbing",
+      "title": "The Odd Lots 2026 AMA Episode",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/8336609b-08ab-4c38-956a-b530012d52a6/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "watch": []
     },
     "8354e0ec-c86f-4277-92fa-f97dd89cd92e": {
       "feed_name": "Cloud 9fin",
