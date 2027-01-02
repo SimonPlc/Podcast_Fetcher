@@ -1,5 +1,55 @@
 {
   "queued": {
+    "5eb9a59e-b202-4c16-aa62-04485a95637a": {
+      "feed_name": "Top Traders Unplugged",
+      "implications": "Largely background rather than a catalyst. The points to keep in view for your book are a higher term premium, less dependable bond-equity hedging, and the risk that hedge fund leverage unwinds into thinner liquidity than market size suggests, though the episode offers no repo or funding data.",
+      "key_claims": [
+        "Dunne: the Treasury buyer base has shifted towards more price-sensitive buyers, including hedge funds in the basis trade, and term premium has been rising.",
+        "Dunne: a less negative, now positive, bond-equity correlation reduces bonds' diversification value and raises the term premium investors require; current levels are not unusual against the 1980s-90s.",
+        "Rzepczynski: prime brokers are more than happy to lend to hedge funds, and the resulting leverage can greatly magnify market moves in ways not well understood.",
+        "Rzepczynski: trend followers are liquidity takers, and liquidity is scarcer than market size implies.",
+        "Karsan: global public and private equity rose from about $250tn to $300tn over April-May, creating about $50tn of new collateral, compared with about $10tn of COVID-era QE.",
+        "Karsan: a 1% daily market move takes roughly $75bn-125bn of incremental flow.",
+        "Karsan: the administration and Treasury are deliberately using market positioning to steer outcomes; other panellists only partly agree.",
+        "Beer: trend followers have struggled in equities, and his firm's review found it had made no money there in 10 years."
+      ],
+      "kind": "podcast",
+      "one_liner": "Mostly a trend-following roundtable, but it has useful discussion of Treasury safety, term premium, stock-bond correlation, hedge fund leverage and liquidity, and policy intervention in markets.",
+      "published": "2027-01-02T05:00:00+00:00",
+      "recap": "Niels Kaastrup-Larsen's year-end panel, recorded 4 December, asks why trend following works. Andrew Beer argues it supplies tactical positioning that largely static portfolios lack. Mark Rzepczynski stresses behavioural biases and a long-straddle, positive-convexity payoff, while Alan Dunne and Cem Karsan point to momentum, complex-system dynamics and positioning.\n\nKarsan argues that markets now drive the economy through wealth and collateral, and that the administration is actively exploiting systematic positioning, pushing markets down to squeeze them higher. Others reply that intervention is old, and Beer doubts CTAs are big enough to matter. Rzepczynski adds that trend followers consume liquidity and that hedge fund leverage, readily supplied by prime brokers, can magnify moves.\n\nOn Treasuries, Rzepczynski questions their safe-asset status, citing convenience yield. Dunne links higher term premium to more price-sensitive buyers, including hedge funds active in the basis trade, and to bonds being less reliable equity hedges. Higher yields raise borrowing costs economy-wide and could threaten debt sustainability if they exceed growth, though he does not think that point has arrived. Beer sees the fiscal path as widely viewed as unsustainable, with little political will to fix it. Karsan argues reserve-currency status, ultimately resting on US power, is what matters, and that losing it remains distant.\n\nThe closing discussion covers resilient portfolios: trend allocations, distribution-based risk management and AI widening access to sophisticated tools.",
+      "score": 3,
+      "status": "ok",
+      "tags": [
+        "trend following",
+        "Treasuries",
+        "term premium",
+        "leverage",
+        "market structure",
+        "Fed",
+        "systematic"
+      ],
+      "terms": [
+        "CTA -- Commodity Trading Advisor; commonly used for managed futures and trend-following managers",
+        "Convenience yield -- the yield investors forgo to hold an asset such as Treasuries for its safety and liquidity",
+        "Term premium -- the extra yield investors require to hold a longer-term bond rather than roll over short-term instruments",
+        "Basis trade -- a relative value trade between a cash bond and its futures contract, typically repo-financed in Treasuries",
+        "QE -- quantitative easing; central bank asset purchases that expand its balance sheet",
+        "Straddle -- a call and a put with the same strike and expiry, which profits from large moves in either direction",
+        "Risk parity -- a portfolio approach that allocates so that each asset class contributes similar risk",
+        "Vol targeting -- adjusting exposure to keep portfolio volatility near a set level",
+        "r > g -- interest rate above the economy's growth rate, a condition that makes debt harder to stabilise"
+      ],
+      "tier": "quant",
+      "title": "SI433: Can Trend Following Survive a Managed Market? - Group Conversation Part 2",
+      "url": "https://episodes.captivate.fm/episode/5eb9a59e-b202-4c16-aa62-04485a95637a.mp3",
+      "watch": [
+        "Term premium and Treasury convenience yield as gauges of safe-asset demand",
+        "Signs of hedge fund deleveraging, including in the Treasury basis trade, especially around month- and quarter-end",
+        "Whether bonds hedge the next equity sell-off",
+        "Treasury and Fed actions aimed at influencing market prices (Karsan expects Fed involvement in the year ahead)",
+        "French government bonds as a test of returning bond vigilantes"
+      ]
+    },
     "6b2574ea854d3b9f3473573c": {
       "feed_name": "Unhedged",
       "implications": "The one actionable angle is Armstrong's view that front-end pricing underweights a larger hiking cycle, which is worth checking against your SOFR/OIS exposure and curve positions. A hyperscaler capex cut would also be worth watching for AI-linked credit, though the episode discusses it only in equity terms.",
