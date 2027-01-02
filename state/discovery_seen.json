@@ -100,6 +100,11 @@
       "name": "The Master Investor Podcast with Wilfred Frost",
       "term": "interest rates"
     },
+    "https://feeds.acast.com/public/shows/649948e4db3d690011987638": {
+      "feed_url": "https://feeds.acast.com/public/shows/649948e4db3d690011987638",
+      "name": "bto \u2013 der \u00d6konomie-Podcast von Dr. Daniel Stelter",
+      "term": "central banking"
+    },
     "https://feeds.acast.com/public/shows/69baf105723e626074167196": {
       "feed_url": "https://feeds.acast.com/public/shows/69baf105723e626074167196",
       "name": "Excalibur Fixed Income Podden",
@@ -135,6 +140,11 @@
       "name": "The Federal Reserve Podcast with Fexingo: Interest Rates, FOMC Meetings, and Monetary Policy",
       "term": "interest rates"
     },
+    "https://feeds.megaphone.fm/blm4409767076": {
+      "feed_url": "https://feeds.megaphone.fm/BLM4409767076",
+      "name": "FICC Focus",
+      "term": "SOFR"
+    },
     "https://feeds.megaphone.fm/macrohorizons": {
       "feed_url": "https://feeds.megaphone.fm/macrohorizons",
       "name": "Macro Horizons",
@@ -164,6 +174,11 @@
       "feed_url": "https://feeds.simplecast.com/o_K8X5mK",
       "name": "Moody's Talks - Securitization Spotlight",
       "term": "securitization"
+    },
+    "https://feeds.simplecast.com/y2219riv": {
+      "feed_url": "https://feeds.simplecast.com/Y2219Riv",
+      "name": "The Bitcoin Layer",
+      "term": "repo market"
     },
     "https://feeds.soundcloud.com/users/soundcloud:users:200948432/sounds.rss": {
       "feed_url": "https://feeds.soundcloud.com/users/soundcloud:users:200948432/sounds.rss",
@@ -239,6 +254,11 @@
       "feed_url": "https://rss.buzzsprout.com/2083502.rss",
       "name": "Interest Rates with Mates",
       "term": "interest rates"
+    },
+    "https://rss.buzzsprout.com/2505976.rss": {
+      "feed_url": "https://rss.buzzsprout.com/2505976.rss",
+      "name": "GEMCAST - Where Emerging Markets and Credit Meet",
+      "term": "credit markets"
     },
     "https://rss.buzzsprout.com/2666660.rss": {
       "feed_url": "https://rss.buzzsprout.com/2666660.rss",
